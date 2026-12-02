@@ -7,7 +7,7 @@
 # Reproducibility
 set.seed(445)
 
-# Load raw data
+# Load raw data CHANGE THIS TO THE INDEPENDENT CLEANING DATA
 cars <- read.csv("data/raw/unclean_cars.csv")
 
 # Basic dataset information

@@ -1,0 +1,17 @@
+Rows: 1218
+Columns: 11
+
+Variables:
+Company Names <chr>
+Cars Names <chr>
+Engines <chr>
+CC/Battery Capacity <chr>
+HorsePower <chr>
+Total Speed <chr>
+Performance <chr>
+Cars Prices <chr>
+Fuel Types <chr>
+Seats <chr>
+Torque <chr>
+new names: clean_data
+company_names, cars_names, engines, cc_battery_capacity, horse_power, total_speed, performance_0_100_km_h, cars_prices, fuel_types, seats, torque

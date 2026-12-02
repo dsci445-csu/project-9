@@ -1,0 +1,904 @@
+"company_names","cars_names","engines","cc_battery_capacity","horse_power","total_speed","performance","cars_prices","fuel_types","seats","torque","capacity_unit","capacity_value"
+"Volkswagen","Polo","1.0L Turbo I3 / 1.6L Diesel","999 cc / 1598 cc",140,190,9.5,18000,"Petrol",5,175,"cc",1298.5
+"Ford","F-150 Limited","Turbocharged V6","3,500 cc",450,190,6.1,84910,"Petrol",5,678,"cc",3500
+"Nissan","PATHFINDER","V6","3,498 cc",284,225,6.5,35000,"Petrol",7,351,"cc",3498
+"Chevrolet","Bolt EV Premier","Single Electric Motor","66 kWh",200,150,6.5,31700,"Electric",5,360,"kWh",66
+"Rolls Royce","CULLINAN BLACK BADGE","V12","6,749 cc",563,250,5.1,350000,"Petrol",5,850,"cc",6749
+"Mazda","BT-50","3.2L Turbo Diesel","3,200 cc",200,180,10,31000,"Diesel",5,470,"cc",3200
+"Audi","S4 SEDAN","V6","2,995 cc",349,250,4.7,59000,"Petrol",5,500,"cc",2995
+"Rolls Royce","DAWN BLACK BADGE ADAMAS","V12","6,592 cc",563,250,4.8,439000,"Petrol",4,840,"cc",6592
+"Porsche","911 Carrera 4","3.0L Twin-Turbo Flat-6","2981 cc",379,293,4.4,113300,"Petrol",4,450,"cc",2981
+"Mitsubishi","Colt CZC Convertible","1.5L Turbocharged","1,500 cc",147,200,9.5,27500,"Petrol",4,210,"cc",1500
+"Volkswagen","Golf R","2.0L Turbo I4","1984 cc",315,250,4.6,44640,"Petrol",5,420,"cc",1984
+"Bmw","120i M SPORT","I4","1,998 cc",178,230,7.1,39000,"Petrol",5,300,"cc",1998
+"Mitsubishi","Space Runner","1.8L MIVEC","1,800 cc",140,185,10.5,21500,"Petrol",5,170,"cc",1800
+"Mitsubishi","Lancer Evolution X","2.0L Turbocharged","2,000 cc",291,240,5,45000,"Petrol",5,407,"cc",2000
+"Aston Martin","VANTAGE","V8","3,996 cc",503,313,3.6,142000,"Petrol",2,685,"cc",3996
+"Nissan","Rogue Platinum","1.5L Turbo Inline-3","1497 cc",201,180,8.2,38000,"Petrol",5,300,"cc",1497
+"Kia","EV6 GT Performance","Electric Motor","77.4 kWh",577,260,3.5,65000,"Electric",5,740,"kWh",77.4
+"Nissan","Sunny NISMO Edition","1.6L Turbo Inline-4","1598 cc",190,200,7.5,24000,"Petrol",5,240,"cc",1598
+"Lamborghini","URUS GRAPHITE CAPSULE","V8","3,998 cc",641,305,3.3,253000,"Petrol",5,850,"cc",3998
+"Nissan","Latio","1.5L Inline-4","1498 cc",102,175,11.5,13000,"Petrol",5,139,"cc",1498
+"Porsche","Macan","2.0L I4 Turbo","1984 cc",261,232,6.2,60000,"Petrol",5,400,"cc",1984
+"Gmc","Acadia AT4","3.6L V6 Gasoline","3600 cc",310,210,7.6,41400,"Petrol",6,366,"cc",3600
+"Rolls Royce","PHATOM TRANQUILITY","V12","6,749 cc",563,250,5.3,475000,"Petrol",5,900,"cc",6749
+"Chevrolet","Bolt EV 2LT","Single Electric Motor","66 kWh",200,150,6.7,28795,"Electric",5,360,"kWh",66
+"Volvo","S90","I6","1,969 cc",295,250,5.9,60000,"Petrol/Diesel",5,400,"cc",1969
+"Chevrolet","Spark","1.4L Inline-4 Gasoline","1400 cc",98,180,10.7,14595,"Petrol",5,127,"cc",1400
+"Tata Motors","Punch","1.2L Revotron Petrol","1199 cc",86,160,16,10500,"Petrol",5,113,"cc",1199
+"Mitsubishi","ASX Dynamic","2.0L MIVEC","2,000 cc",148,190,10,26500,"Petrol",5,197,"cc",2000
+"Ford","Ranger Raptor","2.7L Twin-Turbo V6","2,700 cc",392,200,6,45000,"Petrol",5,583,"cc",2700
+"Acura","MDX SH-AWD w/Technology Package","V6","3,500 cc",290,190,6,55000,"Petrol",7,362,"cc",3500
+"Porsche","Taycan","Dual Electric Motors","79.2 kWh",402,230,5.4,86700,"Electric",4,344,"kWh",79.2
+"Jaguar Land Rover","Jaguar F-PACE Prestige AWD","I4 Petrol / V6 Petrol","1999 cc I4 / 2995 cc V6",340,250,5.4,65000,"Petrol",5,480,"cc",1251
+"Porsche","Macan T","2.0L I4 Turbo","1984 cc",261,232,6.2,65000,"Petrol",5,400,"cc",1984
+"Tata Motors","Altroz DCA","1.2L Revotron 3-cylinder Petrol","1199 cc",86,170,12.5,11300,"Petrol",5,113,"cc",1199
+"Nissan","X-Trail Tekna","1.5L Turbo Hybrid","1497 cc",204,190,8,43000,"Hybrid",5,305,"cc",1497
+"Rolls Royce","CULLINAN SUV","V12","6,749 cc",563,250,5.2,320000,"Petrol",5,850,"cc",6749
+"Nissan","Rasheen","1.5L Inline-4","1497 cc",105,165,13,10000,"Petrol",5,135,"cc",1497
+"Kia","SPORTAGE NIGHTFALL EDITION","I4","2,480 cc",187,200,8,33000,"Petrol",5,350,"cc",2480
+"Hyundai","Tiburon","2.0L Inline-4","2,000 cc",160,200,8.2,19000,"Petrol",4,320,"cc",2000
+"Honda","CIVIC HATCHBACK","I4","1,498 cc",180,220,6.8,26350,"Petrol",5,300,"cc",1498
+"Aston Martin","VALKYRIE","V12","6,496 cc",1160,402,2.5,3200000,"Hybrid",2,900,"cc",6496
+"Ford","F-450 Super Duty","Turbocharged V8 Diesel","6,700 cc",475,165,8.5,61625,"Diesel",4,1424,"cc",6700
+"Kia","Carnival MPV EX","3.5L V6","3500 cc",290,220,8,43500,"Petrol",8,355,"cc",3500
+"Toyota","4Runner (6th Gen)","2.4L Turbo I4 (i-FORCE MAX Hybrid)","2393 cc +",326,180,6.8,50000,"Hybrid",7,630,"cc",2393
+"Mitsubishi","Grandis","2.4L MIVEC","2,400 cc",165,190,11,27500,"Petrol",7,217,"cc",2400
+"Kia","Sorento X-Pro Hybrid","1.6L Hybrid Turbocharged 4-Cylinder","1591 cc",227,200,7.8,49000,"Hybrid",7,352,"cc",1591
+"Volkswagen","Scirocco GTS","2.0L I4 Turbo","1984 cc",220,246,6.5,35000,"Petrol",4,350,"cc",1984
+"Bugatti","Divo","8.0L Quad-Turbo W16","7993 cc",1500,380,2.4,5800000,"Petrol",2,1600,"cc",7993
+"Nissan","Stanza","1.8L Inline-4","1796 cc",120,175,11,18500,"Petrol",5,170,"cc",1796
+"Aston Martin","LAGONDA TARAF","V12","5,935 cc",540,314,4.2,1100000,"Petrol",4,630,"cc",5935
+"Volkswagen","T-Cross R-Line","1.0L I3 Turbo / 1.5L I4 Turbo","999 cc / 1498 cc",132.5,200,8.5,27000,"Petrol",5,250,"cc",1248.5
+"Mazda","323F","1.6L Inline-4","1,600 cc",105,180,10.5,16000,"Petrol",5,145,"cc",1600
+"Gmc","Sierra 1500 Elevation","2.7L Turbo engine","2,713 cc",310,180,7,52000,"Petrol",5,569,"cc",2713
+"Volkswagen","Scirocco","2.0L Turbo I4","1984 cc",202.5,233,6,35000,"Petrol",4,350,"cc",1984
+"Mahindra","THAR","2.0L,4-CYLINDER,INLINE-4(I4)","1,997 cc",150,180,10.5,20400,"Petrol/Diesel",4,320,"cc",1997
+"Gmc","Acadia Denali Ultimate","3.6L V6 engine","3,564 cc",310,210,6.5,60000,"Petrol",7,366,"cc",3564
+"Lamborghini","AVENTADOR ULTIMAE","V12","6,498 cc",769,355,2.8,545000,"Petrol",2,720,"cc",6498
+"Mazda","Familia Astina","1.8L Inline-4","1,800 cc",135,200,8.5,21000,"Petrol",5,170,"cc",1800
+"Chevrolet","Camaro ZL1","6.2L Supercharged V8 Gasoline","6200 cc",650,318,3.5,67300,"Petrol",4,881,"cc",6200
+"Kia","Seltos EX","2.0L 4-Cylinder","1999 cc",146,190,9,23500,"Petrol",5,179,"cc",1999
+"Volkswagen","Polo GTI R5","1.6L Turbocharged Rally Engine","1598 cc",272,200,4.1,45000,"Petrol",5,400,"cc",1598
+"Volkswagen","Tiguan","2.0L Turbo I4","1984 cc",190,209,8.5,28505,"Petrol, Hybrid",7,300,"cc",1984
+"Volkswagen","T-Roc","2.0L Turbo I4","1984 cc",207.5,205,7.2,30000,"Petrol",5,320,"cc",1984
+"Acura","RDX Turbo SH-AWD","Turbocharged I4","1,500 cc",272,210,6.6,42000,"Petrol",5,400,"cc",1500
+"Mazda","Carol","660cc Inline-3","660 cc",63,140,15.5,10500,"Petrol",4,90,"cc",660
+"Gmc","Hummer EV Omega Edition","Electric motors with up to 11,500 lb-ft torque","200 kWh",1000,170,3,112700,"Electric",5,15590,"kWh",200
+"Volkswagen","Passat Alltrack TDI","2.0L Diesel I4","1968 cc",190,220,8,40000,"Diesel",5,400,"cc",1968
+"Ford","Expedition","3.5L EcoBoost / 5.4L V8","3,500 - 5,400 cc",387.5,180,6.5,62500,"Petrol",8,725,"cc",4450
+"Kia","Carnival Special Edition","3.5L V6","3500 cc",290,220,8,45500,"Petrol",8,355,"cc",3500
+"Rolls Royce","CULLINAN","V12","6,749 cc",563,250,5.2,325000,"Petrol",5,850,"cc",6749
+"Nissan","370Z","V6","3,696 cc",332,250,4.7,30000,"Petrol",2,366,"cc",3696
+"Bmw","118i URBAN LINE","I3","1,499 cc",136,213,8.5,35000,"Petrol",5,250,"cc",1499
+"Tata Motors","Nexon","1.2L Turbo Petrol / 1.5L Diesel","1199 cc / 1497 cc",114,180,10,14000,"Petrol/Diesel",5,215,"cc",1348
+"Rolls Royce","PHANTOM EXTENDED","V12","6,749 cc",563,250,5.3,5e+05,"Petrol",5,900,"cc",6749
+"Lamborghini","AVENTADOR LP 780-4 ULTIMATE","V12","6,498 cc",769,355,2.8,545000,"Petrol",2,720,"cc",6498
+"Tata Motors","Manza","1.3L Quadrajet Diesel / 1.4L Petrol","1248 cc / 1368 cc",82.5,160,14,9000,"Diesel/Petrol",5,157.5,"cc",1308
+"Kia","Sorento X-Line","2.5L Turbocharged 4-Cylinder","2500 cc",277,220,7,42000,"Petrol",7,421,"cc",2500
+"Jeep","Wagoneer","5.7L V8 Gasoline with eTorque","5700 cc",392,190,7.4,63595,"Petrol",8,548,"cc",5700
+"Nissan","Pathfinder Hybrid","2.5L Inline-4 Hybrid","2488 cc",250,190,7.7,42500,"Hybrid",7,329,"cc",2488
+"Nissan","200SX","2.0L Turbo Inline-4","1998 cc",200,225,7,25000,"Petrol",4,260,"cc",1998
+"Porsche","718 Cayman GT4 RS","4.0L Naturally Aspirated Flat-6","3996 cc",493,315,3.2,141700,"Petrol",2,450,"cc",3996
+"Porsche","911 Carrera 4","3.0L Twin-Turbo Flat-6","2981 cc",379,293,4.2,106500,"Petrol",4,450,"cc",2981
+"Bmw","118D SPORT LINE","I4","1,995 cc",150,216,8.4,36000,"Diesel",5,380,"cc",1995
+"Gmc","Hummer EV Pickup Edition 1","Electric motors with up to 11,500 lb-ft torque","200 kWh",1000,170,3,96550,"Electric",5,15590,"kWh",200
+"Hyundai","I20","1.4L,4-CYLINDER,INLINE-4(I4)","1,396 cc",99,180,10.5,15400,"Petrol/Hybrid",5,250,"cc",1396
+"Bmw","I8 ROADSTER","ELECTRIC MOTOR","11.6 kWh",369,250,4.4,165000,"Hybrid",2,570,"kWh",11.6
+"Volkswagen","Transporter","2.0L I4 Turbo Diesel","1968 cc",153,180,12.2,35000,"Diesel",9,340,"cc",1968
+"Kia","Telluride SX Prestige","3.8L V6","3778 cc",291,240,7,52000,"Petrol",7,355,"cc",3778
+"Jaguar Land Rover","Jaguar I-PACE EV400 HSE","Electric (Dual Motor)","90 kWh",400,200,4.5,85000,"Electric",5,696,"kWh",90
+"Mitsubishi","Dion","2.0L 4-Cylinder","2,000 cc",135,180,11.5,16500,"Petrol",7,181,"cc",2000
+"Porsche","Cayenne Platinum Edition","3.0L Turbocharged V6","2995 cc",335,245,5.8,79000,"Petrol",5,450,"cc",2995
+"Bugatti","La Voiture Noire","8.0L Quad-Turbo W16","7993 cc",1500,420,2.5,1.8e+07,"Petrol",2,1600,"cc",7993
+"Jaguar Land Rover","Jaguar XJ Supercharged","V8 Petrol","5000 cc V8",510,280,4.2,90000,"Petrol",5,625,"cc",2504
+"Gmc","Sierra Denali CarbonPro","6.2L V8 engine","6,162 cc",420,200,5.8,65000,"Petrol",5,624,"cc",6162
+"Rolls Royce","PHANTOM COUPE","V12","6,749 cc",563,250,5.3,450000,"Petrol",4,870,"cc",6749
+"Volkswagen","Arteon R-Line","2.0L I4 Turbo","1984 cc",235,250,5.6,50000,"Petrol",5,420,"cc",1984
+"Bmw","114i","I4","1,598 cc",102,195,11.2,26000,"Petrol",5,200,"cc",1598
+"Lamborghini","HURACAN  PERFORMANTE SPYDER","V10","5,204 cc",640,325,3.1,308000,"Petrol",2,600,"cc",5204
+"Porsche","911 GT3 Touring","4.0L Naturally Aspirated Flat-6","3996 cc",502,318,3.9,170000,"Petrol",2,470,"cc",3996
+"Porsche","Cayenne S","2.9L V6 Twin Turbo","2894 cc",434,265,5,95000,"Petrol",5,550,"cc",2894
+"Porsche","Panamera Platinum Edition","2.9L V6 Twin Turbo","2894 cc",330,270,5.4,102000,"Petrol",4,450,"cc",2894
+"Chevrolet","Tahoe RST","5.3L V8 Gasoline","5300 cc",355,180,7.4,64100,"Petrol",7,519,"cc",5300
+"Volkswagen","Touareg V8","4.0L V8 Turbo Diesel","3956 cc",421,250,4.9,70000,"Petrol",5,770,"cc",3956
+"Nissan","Rogue Sport","2.0L Inline-4","1997 cc",141,190,9.8,24960,"Petrol",5,199,"cc",1997
+"Mercedes","BENZ S-CLASS S 580","V8","3,982 cc",496,250,4.4,116000,"Petrol",5,700,"cc",3982
+"Peugeot","508 Allure","Inline-4","1,499 cc",180,225,8,35000,"Petrol",5,250,"cc",1499
+"Porsche","718 Cayman","2.0L Turbocharged Flat-4","1988 cc",300,275,4.9,63400,"Petrol",2,380,"cc",1988
+"Kia","Telluride LX","3.8L V6","3778 cc",291,240,7,41500,"Petrol",7,355,"cc",3778
+"Chevrolet","Blazer RS","3.6L V6 Gasoline","3600 cc",308,220,6.6,48900,"Petrol",5,366,"cc",3600
+"Mazda","Mazda3 Hatchback","2.5L SkyActiv-G","2,500 cc",186,210,8.3,26000,"Petrol",5,252,"cc",2500
+"Jaguar Land Rover","Jaguar XF Portfolio AWD","I4 Petrol / V6 Petrol","1999 cc I4 / 2995 cc V6",340,250,5.4,60000,"Petrol",5,450,"cc",1251
+"Chevrolet","Tahoe Premier","6.2L V8 Gasoline","6200 cc",420,200,6.8,71600,"Petrol",7,624,"cc",6200
+"Porsche","911 RSR (Motorsport Edition)","4.2L Naturally Aspirated Flat-6","4194 cc",515,296,3.1,750000,"Petrol",1,480,"cc",4194
+"Gmc","Sierra Denali","6.2L V8 Gasoline","6200 cc",420,190,6.7,66800,"Petrol",6,624,"cc",6200
+"Rolls Royce","CULLINAN RED DIAMOND","V12","6,749 cc",563,250,5.1,421000,"Petrol",5,850,"cc",6749
+"Mazda","Protegé","1.8L Inline-4","1,800 cc",125,185,9,16500,"Petrol",5,170,"cc",1800
+"Mazda","CX-60","2.5L Inline-4","2,500 cc",187,200,8.5,42500,"Petrol/Diesel",5,250,"cc",2500
+"Hyundai","ELANTRA","2.0L,4-CYLINDER,INLINE-4(I4)","1,999 cc",147,200,9.5,18400,"Petrol/Hybrid",5,250,"cc",1999
+"Ford","KA+","1.2L Petrol","1,200 cc",77.5,165,10.5,13500,"Petrol",5,120,"cc",1200
+"Gmc","Acadia Black Edition","3.6L V6 engine","3,564 cc",310,210,6.5,45000,"Petrol",7,366,"cc",3564
+"Bmw","118i M SPORT","I3","1,499 cc",136,213,8.5,37000,"Petrol",5,250,"cc",1499
+"Peugeot","e-2008","Electric Motor","50 kWh",136,150,8.5,38000,"Electric",5,260,"kWh",50
+"Porsche","Cayenne S Coupe","2.9L Twin-Turbo V6","2894 cc",434,263,4.7,94300,"Petrol",4,550,"cc",2894
+"Jaguar Land Rover","Jaguar XF R-Dynamic","I4 Petrol / V6 Petrol","1999 cc I4 / 2995 cc V6",340,250,5.4,65000,"Petrol",5,480,"cc",1251
+"Mazda","Etude","1.6L Inline-4","1,598 cc",105,170,10,15000,"Petrol",5,135,"cc",1598
+"Kia","K5 GT-Line","1.6L Turbocharged 4-Cylinder","1591 cc",180,220,7.8,29000,"Petrol",5,264,"cc",1591
+"Toyota","FORTUNER GR SPORT","2.8L,TURBO,DIESEL","2,755 cc",204,175,10.5,55000,"Diesel/Petrol",7,500,"cc",2755
+"Chevrolet","Malibu","1.5L Turbo Inline-4 Gasoline","1500 cc",160,210,8,25000,"Petrol",5,250,"cc",1500
+"Ferrari","ROMA SPIDER","V8","3,900 cc",612,320,3.4,240000,"Petrol",4,760,"cc",3900
+"Chevrolet","Tahoe Sport Edition","6.2L V8 Gasoline","6200 cc",420,200,6.8,70000,"Petrol",7,624,"cc",6200
+"Kia","Telluride SX","3.8L V6","3778 cc",291,240,7,50000,"Petrol",7,355,"cc",3778
+"Volkswagen","Golf Variant Alltrack","2.0L Diesel I4","1968 cc",175,220,7.8,35000,"Petrol",5,320,"cc",1968
+"Tata Motors","Tiago","1.2L Revotron 3-cylinder Petrol","1199 cc",86,170,13,8200,"Petrol",5,113,"cc",1199
+"Jeep","Grand Cherokee","3.6L V6 Pentastar Gasoline","3600 cc",293,209,7,41530,"Petrol",5,352,"cc",3600
+"Nissan","Titan XD","5.6L V8","5552 cc",400,195,6.9,55000,"Petrol",6,560,"cc",5552
+"Peugeot","308","Inline-4","1,598 cc",130,200,8,28000,"Petrol",5,230,"cc",1598
+"Mercedes","BENZ GT 53","V6","2,996 cc",429,250,4.5,99000,"Petrol",5,700,"cc",2996
+"Gmc","Canyon SLT","2.5L I4 engine","2,488 cc",200,175,8.6,38000,"Petrol",5,259,"cc",2488
+"Jaguar Land Rover","Jaguar XJ","V6 Petrol","2995 cc V6",300,250,6,85000,"Petrol",5,400,"cc",1500.5
+"Volkswagen","ID. Buzz Cargo Pro","Electric","77 kWh",204,145,10.2,55000,"Electric",2,310,"kWh",77
+"Porsche","911 Dakar Sport","3.0L Twin-Turbo Flat-6","2981 cc",473,240,3.5,233000,"Petrol",4,570,"cc",2981
+"Jaguar Land Rover","Jaguar F-PACE P400e Plug-in Hybrid","I4 Petrol + Electric Motor","1999 cc I4 + Electric",398,220,5.1,75000,"Plug-in Hybrid",5,640,"cc",1001.5
+"Mitsubishi","Lancer SE Limited","2.0L MIVEC","2,000 cc",148,200,10,22500,"Petrol",5,197,"cc",2000
+"Ford","Focus","1.0L EcoBoost / 1.5L / 2.0L","1,000 - 2,000 cc",210,220,6.5,25000,"Petrol",5,275,"cc",1500
+"Jeep","Wrangler Rubicon","2.0L Turbo I4 Gasoline","2000 cc",270,180,7.1,42100,"Petrol",4,400,"cc",2000
+"Audi","E-TRON","ELECTRIC","95 kWh",402,200,5.5,75000,"Electric",5,664,"kWh",95
+"Volvo","XC90","I6","1,969 cc",247,200,6.5,60000,"Petrol/Diesel",7,400,"cc",1969
+"Ford","Explorer Hybrid","3.3L V6 + Electric","3,300 cc",318,180,7.5,52500,"Hybrid",7,500,"cc",3300
+"Kia","Forte FE","2.0L 4-Cylinder","1999 cc",147,190,9.2,18500,"Petrol",5,179,"cc",1999
+"Ford","Transit Chassis Cab","EcoBlue Turbo Diesel","2,000 cc",170,160,11.5,37000,"Diesel",2,405,"cc",2000
+"Nissan","R390 GT1 Road Car","3.5L Twin-Turbo V8","3495 cc",550,354,3.3,1e+06,"Petrol",2,637,"cc",3495
+"Gmc","Hummer EV Adventure Series","Electric motors with up to 11,500 lb-ft torque","200 kWh",830,170,3.6,105000,"Electric",5,15590,"kWh",200
+"Porsche","Panamera 4 E-Hybrid Sport Turismo","2.9L V6 + Electric Motor","17.9 kWh",455,280,4.4,120000,"Hybrid (Petrol)",4,700,"kWh",17.9
+"Bmw","M4 GTS","I6","2,993 cc",493,305,3.7,133000,"Petrol",4,600,"cc",2993
+"Volkswagen","ID.5","Electric","77 kWh",236.5,180,8.4,45000,"Electric",5,310,"kWh",77
+"Gmc","Terrain All-Terrain Edition","1.5L Turbocharged I4 engine","1,490 cc",170,200,9.3,35000,"Petrol",5,275,"cc",1490
+"Volkswagen","ID.4","Electric","77 kWh",251.5,160,7.8,39735,"Electric",5,310,"kWh",77
+"Mitsubishi","Outlander SEL","2.5L 4-Cylinder","2,500 cc",181,190,9.5,32500,"Petrol",7,245,"cc",2500
+"Peugeot","208 Allure Premium","Inline-4","1,199 cc",130,200,9.5,28000,"Petrol",5,230,"cc",1199
+"Chevrolet","Silverado 1500 Trail Boss","5.3L V8 Gasoline","5300 cc",355,180,7,55895,"Petrol",6,519,"cc",5300
+"Volkswagen","Polo Vivo","1.4L I4 Gas / 1.6L I4 Gas","1390 cc / 1598 cc",95,170,10.8,14000,"Petrol",5,132,"cc",1494
+"Cadillac","CT5-V Blackwing","6.2L Supercharged V8 Gasoline","6200 cc",668,320,3.4,92000,"Petrol",5,893,"cc",6200
+"Kia","Telluride EX","3.8L V6","3778 cc",291,240,7,44000,"Petrol",7,355,"cc",3778
+"Kia","Carnival LXS","3.5L V6","3500 cc",290,220,8,39500,"Petrol",8,355,"cc",3500
+"Nissan","280ZX","2.8L Inline-6","2753 cc",145,205,9.5,35000,"Petrol",2,210,"cc",2753
+"Ford","Fiesta ST","1.5L Turbo Inline-3","1,500 cc",200,230,6.5,23000,"Petrol",5,290,"cc",1500
+"Mazda","Autozam AZ-1","657cc Turbocharged Inline-3","657 cc",63,140,11,15000,"Petrol",2,85,"cc",657
+"Volkswagen","ID.2","Electric","50 kWh",170,160,8,25000,"Electric",5,220,"kWh",50
+"Nissan","Infiniti FX50*","5.0L V8","5026 cc",390,250,5.6,61750,"Petrol",5,500,"cc",5026
+"Chevrolet","Colorado WT","2.7L Turbo Inline-4 Gasoline","2700 cc",310,190,6.9,29200,"Petrol",5,583,"cc",2700
+"Ford","Mustang Mach-E","Electric Motor","68-98 kWh",385,180,3.5,52000,"Electric",5,430,"kWh",83
+"Gmc","Sierra 1500 SLT","5.3L V8 engine","5,327 cc",355,180,6.8,56000,"Petrol",5,519,"cc",5327
+"Porsche","Taycan Cross Turismo 4","Dual Electric Motors","93.4 kWh",375,240,5.1,94800,"Electric",4,500,"kWh",93.4
+"Porsche","Macan GTS","2.9L Twin-Turbo V6","2894 cc",434,272,4.3,82900,"Petrol",5,550,"cc",2894
+"Acura","NSX GT3 (Track Version)","Twin-Turbo V6 Hybrid","3,493 cc",500,300,3,150000,"Hybrid",2,600,"cc",3493
+"Toyota","HILUX GR SPORT","2.8L,TURBO,DIESEL","2,755 cc",224,170,10,50000,"Petrol/Diesel",5,500,"cc",2755
+"Peugeot","Expert L2H1","Inline-4","1,997 cc",120,160,13,30000,"Diesel",3,320,"cc",1997
+"Rolls Royce","DAWN BLACK BADGE VOLANTE","V12","6,592 cc",563,250,4.8,398000,"Petrol",4,840,"cc",6592
+"Ford","Explorer","2.3L EcoBoost / 3.0L V6","2,300 - 3,000 cc",350,200,6,45000,"Petrol",7,460,"cc",2650
+"Nissan","Patrol Super Safari","4.8L Inline-6","4750 cc",280,190,8.2,55000,"Petrol",7,451,"cc",4750
+"Acura","TLX V6 Advance","V6","3,500 cc",290,250,5.7,46000,"Petrol",5,362,"cc",3500
+"Porsche","Cayenne Turbo GT","4.0L Twin-Turbo V8","3996 cc",631,300,3.3,182150,"Petrol",4,850,"cc",3996
+"Nissan","GT-R LM NISMO","3.0L Twin-Turbo V6 Hybrid","3000 cc",500,320,3,6e+05,"Hybrid",2,650,"cc",3000
+"Nissan","Serena e-Power","1.2L Hybrid","1198 cc",134,160,12,35000,"Hybrid",7,320,"cc",1198
+"Porsche","Panamera GTS","4.0L V8 Twin Turbo","3996 cc",473,300,3.9,130000,"Petrol",4,620,"cc",3996
+"Hyundai","Elantra","2.0L Inline-4","2,000 cc",147,210,8.3,19950,"Petrol/Hybrid",5,250,"cc",2000
+"Chevrolet","Silverado 1500","5.3L V8 Gasoline","5300 cc",355,180,7,42795,"Petrol",6,519,"cc",5300
+"Kia","Seltos LX","2.0L 4-Cylinder","1999 cc",146,190,9.2,23000,"Petrol",5,179,"cc",1999
+"Chevrolet","Equinox","1.5L Turbo Inline-4 Gasoline","1500 cc",170,200,8.9,26600,"Petrol",5,275,"cc",1500
+"Audi","Q5","I4","1,984 cc",248,240,6.3,43000,"Petrol",5,500,"cc",1984
+"Kia","Rio","1.6L 4-Cylinder","1591 cc",120,180,10.3,17000,"Petrol",5,151,"cc",1591
+"Hyundai","IONIQ 6","Electric Motor","53.6 kWh / 77.4 kWh",320,185,5.2,41450,"Electric",5,350,"kWh",65.5
+"Nissan","Kicks","1.6L Inline-4","1598 cc",122,180,10.7,20000,"Petrol",5,154,"cc",1598
+"Maruti Suzuki","BREZZA","1.5L,4-CYLINDER,INLINE(I4)","1,462 cc",103,180,11.5,14400,"Petrol",5,200,"cc",1462
+"Mazda","Eunos 500","2.0L Inline-4","1,998 cc",135,200,9,26500,"Petrol",5,170,"cc",1998
+"Hyundai","Elantra GT","1.6L Turbo GDI 4-cylinder","2,000 cc",160,200,8.3,22000,"Petrol",5,320,"cc",2000
+"Jaguar Land Rover","Jaguar F-PACE R-Dynamic","I4 Petrol / V6 Petrol","1999 cc I4 / 2995 cc V6",340,250,5.4,65000,"Petrol",5,480,"cc",1251
+"Bmw","116i","I3","1,499 cc",109,200,10.9,28000,"Petrol",5,200,"cc",1499
+"Nissan","Cube","1.8L Inline-4","1798 cc",122,175,10.6,14500,"Petrol",5,171,"cc",1798
+"Volkswagen","ID.4 Pro S","Electric","77 kWh",201,180,7.8,45000,"Electric",5,310,"kWh",77
+"Mazda","CX-7","2.3L Turbocharged","2,300 cc",244,210,7.9,30500,"Petrol",5,350,"cc",2300
+"Porsche","911 Turbo","3.8L Twin-Turbo Flat-6","3745 cc",572,320,2.7,197200,"Petrol",4,750,"cc",3745
+"Peugeot","508 PSE (Peugeot Sport Engineered)","Hybrid I4","1,598 cc petrol + Electric Motor",360,250,5.2,55000,"Hybrid",5,520,"cc",1598
+"Ford","E-Series Cutaway","V8 Gasoline Engine","7,300 cc",350,140,13,36000,"Petrol",2,569,"cc",7300
+"Peugeot","5008 Allure Premium","Inline-4","1,499 cc",130,190,10.2,35000,"Petrol",7,240,"cc",1499
+"Chevrolet","Colorado","2.7L Turbo Inline-4 Gasoline","2700 cc",310,190,6.8,30695,"Petrol",5,583,"cc",2700
+"Mazda","Biante","2.0L Inline-4","2,000 cc",150,185,10,24000,"Petrol",7,200,"cc",2000
+"Kia","SPORTAGE PHEV","I4 + ELECTRIC","1,600 cc / 13.8 kWh",261,180,8,41000,"Plug-in Hybrid",5,350,"cc",806.9
+"Mazda","MX-3","1.6L Inline-4","1,598 cc",130,190,8.5,20000,"Petrol",4,140,"cc",1598
+"Toyota","GR COROLLA","1.6L,TURBOCHARGED INLINE-3","1,618 cc",300,230,2.5,36995,"Petrol",5,370,"cc",1618
+"Ford","KA+","1.2L Petrol","1,200 cc",77.5,165,10.5,13500,"Petrol",5,120,"cc",1200
+"Kia","EV6 AWD GT-Line","Electric Motor","77.4 kWh",320,230,5,60000,"Electric",5,450,"kWh",77.4
+"Chevrolet","Traverse LT","3.6L V6 Gasoline","3600 cc",310,210,7.1,37200,"Petrol",7,360,"cc",3600
+"Nissan","Qashqai","1.3L Turbocharged Inline-4","1332 cc",156,195,8.9,26000,"Petrol",5,260,"cc",1332
+"Jaguar Land Rover","Jaguar I-PACE Electric Performance","Electric (Dual Motor)","90 kWh",400,200,4.5,85000,"Electric",5,696,"kWh",90
+"Mazda","CX-30","2.5L SkyActiv-G","2,500 cc",186,204,8.7,25500,"Petrol",5,252,"cc",2500
+"Mercedes","GT 63 S","V8","3,982 cc",630,250,3.2,161000,"Petrol",4,900,"cc",3982
+"Nissan","SENTRA","I4","1,998 cc",149,200,8.2,20000,"Petrol",5,240,"cc",1998
+"Porsche","911 GT2 RS","3.8L Twin-Turbo Flat-6","3745 cc",700,340,2.8,293200,"Petrol",2,750,"cc",3745
+"Rolls Royce","GHOST EXTENDED","V12","6,592 cc",591,250,4.8,370000,"Petrol",5,850,"cc",6592
+"Porsche","Panamera","2.9L V6 Twin Turbo","2894 cc",330,270,5.6,88000,"Petrol",4,450,"cc",2894
+"Rolls Royce","DAWN SILVER BULLET","V12","6,592 cc",563,250,4.8,418000,"Petrol",4,840,"cc",6592
+"Bmw","114D","I3","1,496 cc",95,185,12.2,27000,"Diesel",5,270,"cc",1496
+"Nissan","Hardbody Truck","2.4L Inline-4","2389 cc",134,160,10.6,25000,"Petrol",5,206,"cc",2389
+"Kia","Niro SX Touring","1.6L 4-Cylinder Hybrid","1591 cc",139,180,10.5,34500,"Hybrid",5,265,"cc",1591
+"Gmc","Canyon Denali Black Edition","3.6L V6 engine","3,564 cc",308,180,6.9,44000,"Petrol",5,373,"cc",3564
+"Peugeot","Expert","Diesel I4","1,997 cc",120,180,10,30000,"Diesel",3,300,"cc",1997
+"Porsche","911 Turbo Cabriolet","3.8L Twin-Turbo Flat-6","3745 cc",572,320,2.9,184100,"Petrol",4,750,"cc",3745
+"Porsche","Panamera E-Hybrid","2.9L V6 + Electric Motor","17.9 kWh",455,280,4.4,115000,"Hybrid (Petrol)",4,700,"kWh",17.9
+"Peugeot","3008 Plug-In Hybrid","Hybrid I4 + Electric Motor","1,598 cc petrol + Electric Motor",225,210,7,42000,"Hybrid",5,360,"cc",1598
+"Volkswagen","Golf Sportsvan","1.5L Turbo I4","1498 cc",140,210,8.9,30000,"Petrol",5,250,"cc",1498
+"Nissan","Infiniti M45*","4.5L V8","4494 cc",325,250,5.8,50000,"Petrol",5,451,"cc",4494
+"Toyota","INNOVA HYCROSS","2.0L HYBRID","1,987 cc",184,165,9.5,40000,"Hybrid",7,250,"cc",1987
+"Jeep","Compass 4xe","1.3L Turbo PHEV","11.4 kWh",240,200,7.3,46500,"Hybrid",5,270,"kWh",11.4
+"Volvo","Volvo FH16","16.1L I6 Turbo Diesel","16100 cc",750,120,14.5,160000,"Diesel",2,3500,"cc",16100
+"Volkswagen","Touareg","3.0L V6 Turbo Diesel / 4.0L V8","2967 cc / 3956 cc",365.5,235,5.9,55000,"Petrol, Diesel",5,600,"cc",3461.5
+"Nissan","Almera","1.0L Turbocharged Inline-3","999 cc",100,185,10.7,14500,"Petrol",5,160,"cc",999
+"Toyota","YARIS","I4","1,496 cc",106,180,11.2,18400,"Petrol",5,150,"cc",1496
+"Mazda","Bongo Friendee","2.5L Inline-4","2,500 cc",115,160,12.5,22000,"Petrol/Diesel",7,160,"cc",2500
+"Peugeot","3008 GT Line","Inline-4","1,598 cc",180,210,8.5,35000,"Petrol",5,250,"cc",1598
+"Acura","TLX 3.5L V6","V6","3,500 cc",290,250,5.7,50000,"Petrol",5,362,"cc",3500
+"Nissan","Patrol Desert Edition","5.6L V8","5552 cc",428,210,6.5,95000,"Petrol",7,560,"cc",5552
+"Peugeot","508","Inline-4","1,998 cc",180,235,8,35500,"Petrol",5,300,"cc",1998
+"Nissan","Ariya Premiere","Dual Electric Motors","87 kWh",389,200,5.1,67000,"Electric",5,600,"kWh",87
+"Volkswagen","Golf Variant TDI","2.0L Diesel I4","1968 cc",167,220,7.8,30000,"Diesel",5,350,"cc",1968
+"Nissan","Datsun 510 (Classic)","1.6L Inline-4","1595 cc",96,175,10.2,25000,"Petrol",4,135,"cc",1595
+"Mitsubishi","Town Box","0.7L 3-Cylinder","660 cc",48,120,16,11000,"Petrol",4,60,"cc",660
+"Porsche","Taycan Base","Dual Electric Motors","79.2 kWh",321,230,5.4,86700,"Electric",4,345,"kWh",79.2
+"Volkswagen","Polo Beats","1.0L I3 Turbo","999 cc",95,187,9.5,22000,"Petrol",5,175,"cc",999
+"Ford","Maverick","2.5L Hybrid / 2.0L EcoBoost","2,500 - 2,000 cc",220.5,180,7.25,26000,"Hybrid/Petrol",5,315,"cc",2250
+"Lamborghini","HURACAN SPYDER","V10","5,204 cc",610,325,3.4,287000,"Petrol",2,600,"cc",5204
+"Porsche","911 Turbo Cabriolet Lightweight","3.8L Twin-Turbo Flat-6","3745 cc",572,318,3,191300,"Petrol",4,750,"cc",3745
+"Tata Motors","Altroz iTurbo","1.2L Turbocharged Petrol","1199 cc",110,180,10,12000,"Petrol",5,140,"cc",1199
+"Nissan","Stanza Wagon","2.4L Inline-4","2389 cc",138,160,12,22000,"Petrol",7,205,"cc",2389
+"Volkswagen","Golf Alltrack","2.0L Turbo Diesel I4","1968 cc",173.5,210,7.1,35000,"Petrol",5,350,"cc",1968
+"Nissan","Rogue Midnight Edition","1.5L Turbo Inline-3","1497 cc",201,180,8.2,39000,"Petrol",5,300,"cc",1497
+"Porsche","Cayenne Turbo S E-Hybrid","4.0L V8 + Electric Motor","17.9 kWh",670,295,3.6,170000,"Hybrid (Petrol)",5,900,"kWh",17.9
+"Mitsubishi","Outlander","2.5L 4-Cylinder","2,500 cc",181,190,9.5,31500,"Petrol",7,245,"cc",2500
+"Volkswagen","Golf 4MOTION","2.0L Diesel I4","1968 cc",167,250,4.9,40000,"Petrol",5,400,"cc",1968
+"Cadillac","XT6","3.6L V6 Gasoline","3600 cc",310,210,6.9,48595,"Petrol",7,366,"cc",3600
+"Volkswagen","Passat Alltrack","2.0L Turbo Diesel I4","1968 cc",215,220,7.8,36000,"Diesel",5,400,"cc",1968
+"Porsche","911 Carrera S","3.0L Twin-Turbo Flat-6","2981 cc",443,308,3.5,131300,"Petrol",4,528,"cc",2981
+"Peugeot","3008 Allure","Inline-4","1,499 cc",180,210,8,30000,"Petrol",5,250,"cc",1499
+"Ford","Transit Custom","EcoBlue Turbo Diesel","2,000 cc",130,160,12.5,35000,"Diesel",5,385,"cc",2000
+"Volkswagen","Golf Cabriolet","1.2L I4 Turbo / 2.0L I4 Turbo","1197 cc / 1984 cc",157.5,217,8.4,30000,"Petrol",4,200,"cc",1590.5
+"Lamborghini","HURACAN EVO","V10","5,204 cc",640,325,2.9,261000,"Petrol",2,600,"cc",5204
+"Nissan","Leopard J. Ferie","3.0L V6 Turbo","2960 cc",255,215,6.5,45000,"Petrol",5,340,"cc",2960
+"Bmw","X3 M COMPETITION","I6","2,993 cc",503,285,4.1,69000,"Petrol",5,650,"cc",2993
+"Hyundai","SANTA FE","1.6L PETROL + PLUG IN HYBRID SYSTEM","1,600 cc",253,180,9.3,50000,"Petrol/Hybrid",7,420,"cc",1600
+"Porsche","Panamera Platinum Edition","2.9L Twin-Turbo V6","2894 cc",325,265,5.6,98300,"Petrol",4,450,"cc",2894
+"Mazda","1200","1.2L Inline-4","1,200 cc",60,130,16,11000,"Petrol",4,90,"cc",1200
+"Mitsubishi","Montero GLX","2.4L Diesel Turbo","2,400 cc",181,180,11,37500,"Diesel",7,430,"cc",2400
+"Rolls Royce","PHANTOM CELESTIAL","V12","6,749 cc",563,250,5.3,515000,"Petrol",5,900,"cc",6749
+"Gmc","Hummer EV SUV Edition 1","Electric motors with up to 11,500 lb-ft torque","200 kWh",830,170,3.5,96550,"Electric",5,15590,"kWh",200
+"Volkswagen","Arteon 280 TSI","2.0L I4 Turbo","1984 cc",280,250,5.6,50000,"Petrol",5,350,"cc",1984
+"Rolls Royce","DAWN BLACK BADGE","V12","6,592 cc",624,250,4.8,390000,"Petrol",4,870,"cc",6592
+"Porsche","911 Carrera GTS Lightweight","3.0L Twin-Turbo Flat-6","2981 cc",473,311,3.2,145300,"Petrol",4,570,"cc",2981
+"Volkswagen","Amarok V8","4.0L V8 Turbo Diesel","3996 cc",325,210,7.4,70000,"Diesel",5,580,"cc",3996
+"Chevrolet","Bolt EUV","Single Electric Motor","66 kWh",200,150,7,28795,"Electric",5,360,"kWh",66
+"Ford","Fiesta","1.0L EcoBoost / 1.5L","1,000 - 1,500 cc",142.5,200,7,20000,"Petrol",5,210,"cc",1250
+"Mercedes","BENZ GLC 43","V6","2,996 cc",402,250,4.7,54000,"Petrol",5,520,"cc",2996
+"Acura","RDX Turbo AWD","Inline-4 Turbocharged","1,500 cc",272,210,6.6,45000,"Petrol",5,400,"cc",1500
+"Volkswagen","Polo BlueMotion","1.2L Diesel I3","1199 cc",85,190,10.5,20000,"Diesel",5,210,"cc",1199
+"Chevrolet","Traverse","3.6L V6 Gasoline","3600 cc",310,210,7,35915,"Petrol",7,360,"cc",3600
+"Gmc","Canyon Elevation","2.5L I4 engine","2,488 cc",200,175,8.5,36300,"Petrol",5,259,"cc",2488
+"Jeep","Jeep Cherokee X Edition","3.2L V6 Pentastar Gasoline","3200 cc",271,195,7.6,41295,"Petrol",5,324,"cc",3200
+"Toyota","GR SUPRA","I4","2,998 cc",382,250,4.1,53900,"Petrol",2,500,"cc",2998
+"Tata Motors","Aria","2.2L Dicor Diesel","2179 cc",138,162,13,19000,"Diesel",7,320,"cc",2179
+"Lamborghini","AVENTADOR SV","V12","6,498 cc",740,350,2.8,493000,"Petrol",2,690,"cc",6498
+"Jeep","Compass","2.0L Turbo Gasoline","2000 cc",200,200,7.8,31590,"Petrol",5,320,"cc",2000
+"Porsche","Cayenne Coupe","3.0L V6 Turbo","2995 cc",335,245,6,85000,"Petrol",5,450,"cc",2995
+"Acura","ILX Special Edition","Inline-4","2,400 cc",201,200,6.6,30000,"Petrol",5,180,"cc",2400
+"Volkswagen","Bora","1.6L I4 Gas / 1.9L I4 Diesel","1598 cc / 1896 cc",125,200,9.4,20000,"Petrol",5,220,"cc",1747
+"Volkswagen","Polo TDI","1.4L I4 Diesel / 1.6L Diesel","1390 cc / 1598 cc",90,190,9.9,20000,"Diesel",5,250,"cc",1494
+"Mitsubishi","Xpander","1.5L MIVEC","1,500 cc",105,170,13.5,22500,"Petrol",7,141,"cc",1500
+"Audi","A4","I4","1,984 cc",248,240,6.5,39000,"Petrol",5,400,"cc",1984
+"Volkswagen","Golf Variant","1.5L Turbo I4 / 2.0L Diesel I4","1498 cc / 1968 cc",140,220,7.5,32000,"Petrol",5,320,"cc",1733
+"Chevrolet","Malibu Premier","2.0L Turbo Inline-4 Gasoline","2000 cc",250,240,5.8,34500,"Petrol",5,353,"cc",2000
+"Chevrolet","Silverado 2500HD","6.6L V8 Gasoline","6600 cc",401,170,8,41500,"Petrol",6,629,"cc",6600
+"Jaguar Land Rover","Jaguar XE R-Dynamic","I4 Petrol","1999 cc I4",340,250,5.4,60000,"Petrol",5,450,"cc",1001.5
+"Nissan","NV1500","4.0L V6","3954 cc",261,160,9.5,33000,"Petrol",12,385,"cc",3954
+"Peugeot","5008 GT","Inline-4","1,598 cc",180,210,8.2,40000,"Petrol",7,250,"cc",1598
+"Ford","GT","3.5L Twin-Turbo V6","3,500 cc",660,348,3,5e+05,"Petrol",2,746,"cc",3500
+"Cadillac","Escalade V","6.2L Supercharged V8 Gasoline","6200 cc",682,200,4.4,149990,"Petrol",7,885,"cc",6200
+"Mitsubishi","Pajero Sport","2.4L Diesel Turbo","2,400 cc",181,180,11,37500,"Diesel",7,430,"cc",2400
+"Bugatti","Bolide","8.0L Quad-Turbo W16","7993 cc",1850,500,2.2,4500000,"Petrol",2,1600,"cc",7993
+"Mitsubishi","Eclipse Cross Black Edition","1.5L Turbo","1,500 cc",152,180,9.8,29000,"Petrol",5,250,"cc",1500
+"Mitsubishi","Outlander ES","2.5L 4-Cylinder","2,500 cc",181,190,9.5,29000,"Petrol",7,245,"cc",2500
+"Peugeot","Boxer L2H2","Inline-4","2,200 cc",130,140,14,35000,"Diesel",3,350,"cc",2200
+"Ford","F-350 Super Duty","6.7L Turbo-Diesel / 7.3L V8","6,700 - 7,300 cc",462.5,180,7.5,60000,"Diesel",5,1125,"cc",7000
+"Toyota","MIRAI","I4","1,798 cc",151,180,9.2,52400,"Hydrogen",5,335,"cc",1798
+"Mitsubishi","Outlander Black Edition","2.5L 4-Cylinder","2,500 cc",181,190,9.5,33500,"Petrol",7,245,"cc",2500
+"Mazda","1500","1.5L Inline-4","1,500 cc",85,145,14,13500,"Petrol",5,120,"cc",1500
+"Nissan","Infiniti Q60*","3.0L V6 Twin-Turbo","2997 cc",300,250,5,41750,"Petrol",4,400,"cc",2997
+"Volkswagen","Up! e-up!","Electric","32.3 kWh",83,130,11.9,23000,"Electric",4,210,"kWh",32.3
+"Toyota","PROACE VERSO ELECTRIC","ELECTRIC MOTOR","75 kWh",136,130,13.5,55000,"Electric",7,280,"kWh",75
+"Hyundai","KONA Electric","Electric Motor","39.2 kWh",200,200,6.1,40000,"Electric",5,395,"kWh",39.2
+"Lamborghini","HURACAN EVO RWD","V10","5,204 cc",610,325,3.3,258000,"Petrol",2,560,"cc",5204
+"Mazda","RX-3","1.2L Rotary","1,200 cc",110,180,8.9,17500,"Petrol",4,145,"cc",1200
+"Nissan","Sunny California","1.6L Inline-4","1597 cc",110,170,11,18000,"Petrol",5,140,"cc",1597
+"Mitsubishi","Lancer GLX","1.6L MIVEC","1,600 cc",115,190,11.5,18500,"Petrol",5,154,"cc",1600
+"Chevrolet","Corvette Stingray","6.2L V8 Gasoline","6200 cc",495,312,3,65895,"Petrol",2,637,"cc",6200
+"Tata Motors","Tiago EV","Permanent Magnet Synchronous","24 kWh",74,120,5.7,11000,"Electric",5,114,"kWh",24
+"Mazda","Premacy","2.0L Inline-4","2,000 cc",138,190,9.8,21000,"Petrol",7,180,"cc",2000
+"Porsche","911 Carrera Base","3.0L Twin-Turbo Flat-6","2981 cc",379,293,4.2,106100,"Petrol",4,450,"cc",2981
+"Gmc","Yukon Denali Performance","6.2L V8 engine","6,162 cc",420,210,6,76805,"Petrol",8,624,"cc",6162
+"Porsche","Panamera Turbo S","4.0L V8 Twin Turbo","3996 cc",620,315,3.1,180000,"Petrol",4,820,"cc",3996
+"Gmc","Hummer EV SUV","Dual-Motor Electric","212 kWh",625,170,3.5,105600,"Electric",5,1000,"kWh",212
+"Volkswagen","Passat Variant","1.5L I4 Turbo / 2.0L Diesel","1498 cc / 1968 cc",195,220,8.5,30000,"Petrol",5,280,"cc",1733
+"Jeep","Renegade 4xe","1.3L Turbo PHEV","11.4 kWh",240,200,7.5,44500,"Hybrid",5,270,"kWh",11.4
+"Toyota","HIGHLANDER","V6","3,456 cc",295,220,7.2,38400,"Petrol/Hybrid",7,370,"cc",3456
+"Mazda","Bongo Truck","2.0L Inline-4","1,998 cc",120,130,15,16500,"Petrol",2,150,"cc",1998
+"Acura","RDX Platinum Elite","I4 Turbocharged","1,500 cc I4",272,210,6.6,55000,"Petrol",5,400,"cc",752
+"Chevrolet","Suburban LT","5.3L V8 Gasoline","5300 cc",355,180,5.1,64400,"Petrol",8,519,"cc",5300
+"Hyundai","I10","1.2L,4-CYLINDER,INLINE-4(I4)","1,197 cc",87,160,12.2,12400,"Petrol",5,120,"cc",1197
+"Volkswagen","Up! GTI","1.0L Turbo I3","999 cc",115,196,8.8,20000,"Petrol",4,200,"cc",999
+"Nissan","Silvia","2.0L Turbo Inline-4","1998 cc",247,235,5.9,45000,"Petrol",4,275,"cc",1998
+"Aston Martin","DB11","V12","5,204 cc",600,322,3.9,208000,"Petrol",4,700,"cc",5204
+"Mazda","Atenza","2.5L SkyActiv-G","2,500 cc",192,210,8.5,25000,"Petrol",5,252,"cc",2500
+"Peugeot","508 Saloon","Inline-4","1,598 cc",180,210,8.6,37000,"Petrol",5,300,"cc",1598
+"Bmw","118i SPORTLINE","I3","1,499 cc",136,213,8.5,35000,"Petrol",5,250,"cc",1499
+"Acura","MDX Sport Hybrid","V6 Hybrid","3,500 cc",321,190,6,52000,"Hybrid",7,335,"cc",3500
+"Nissan","Wingroad","1.8L Inline-4","1798 cc",125,175,10.8,18000,"Petrol",5,168,"cc",1798
+"Audi","SQ5","V6","2,995 cc",349,250,5.4,62000,"Petrol",5,500,"cc",2995
+"Jaguar Land Rover","Jaguar XE","I4 Petrol","1999 cc I4",250,250,6.5,45000,"Petrol",5,365,"cc",1001.5
+"Mazda","Titan (Truck)","3.0L Inline-4","3,000 cc",130,120,15,27500,"Diesel",2,300,"cc",3000
+"Bmw","114D SPORT LINE","I3","1,496 cc",95,185,12.2,28000,"Diesel",5,270,"cc",1496
+"Ford","Expedition King Ranch","Turbocharged V6","3,500 cc",440,210,6.8,79560,"Petrol",6,691,"cc",3500
+"Kia","Forte EX Premium","2.0L 4-Cylinder","1999 cc",147,190,9.2,22500,"Petrol",5,179,"cc",1999
+"Volkswagen","Jetta Hybrid","1.4L I4 Turbo + Electric Motor","1395 cc",170,210,8.6,28000,"Hybrid",5,250,"cc",1395
+"Tesla","Model 3","Single Electric Motor (RWD)","60 kWh",283,225,5.8,40240,"Electric",5,420,"kWh",60
+"Jaguar Land Rover","Jaguar E-PACE R-Dynamic","I4 Petrol","1999 cc I4",246,230,6.8,55000,"Petrol",5,430,"cc",1001.5
+"Peugeot","508 PSE (Peugeot Sport Engineered)","Hybrid I4 + Electric Motor","1,599 cc petrol + Electric Motor",360,250,5.2,55000,"Hybrid",5,520,"cc",1599
+"Mitsubishi","Grand Lancer","1.8L MIVEC","1,800 cc",138,190,11.5,22500,"Petrol",5,173,"cc",1800
+"Rolls Royce","DAWN","V12","6,592 cc",624,250,4.9,360000,"Petrol",4,870,"cc",6592
+"Ford","Escape (Kuga)","1.5L EcoBoost / 2.5L Hybrid","1,500 - 2,500 cc",190.5,190,7.5,31500,"Petrol/Hybrid",5,215,"cc",2000
+"Mercedes","BENZ GLE 450","V6","2,996 cc",362,250,5.5,63000,"Petrol",5,500,"cc",2996
+"Rolls Royce","GHOST MYSORE","V12","6,749 cc",563,250,4.9,375000,"Petrol",5,900,"cc",6749
+"Volkswagen","Golf GTE","Plug-in Hybrid (1.4L I4 Turbo)","1395 cc + Electric Motor",204,222,7.6,40000,"Hybrid",5,350,"cc",1395
+"Kia","SPORTAGE 2024(X-PRO)","I4","2,480 cc",187,200,8.1,36000,"Petrol",5,400,"cc",2480
+"Jeep","Grand Cherokee L","3.6L V6 Pentastar Gasoline","3600 cc",293,209,7.2,43530,"Petrol",7,352,"cc",3600
+"Rolls Royce","WRAITH LUMINARY","V12","6,592 cc",623,250,4.5,389000,"Petrol",4,800,"cc",6592
+"Toyota","PRIUS PRIME","2.0L,4-CYLINDER,WITH HYBRID SYSTEM","1,998 cc",220,180,6.7,31100,"Plug-in Hybrid",5,220,"cc",1998
+"Toyota","MIRAI","HYDROGEN FUEL CELL,ELECTRIC MOTOR","1.24 kWh",152,180,9,49500,"Hydrogen",5,335,"kWh",1.24
+"Tesla","Roadster 2","Quad Electric Motors","200 kWh",1288,402,1.9,2e+05,"Electric",4,10000,"kWh",200
+"Audi","A8","V6","2,995 cc",335,250,5.7,86000,"Petrol",5,600,"cc",2995
+"Chevrolet","Silverado 2500HD LTZ","6.6L V8 Diesel","6600 cc",445,160,8.4,56400,"Diesel",6,1234,"cc",6600
+"Rolls Royce","WRAITH KRYPTOS","V12","6,592 cc",623,250,4.5,369000,"Petrol",4,800,"cc",6592
+"Mazda","Sentia Hardtop Coupe","2.5L V6","2,500 cc",160,210,8,32500,"Petrol",4,220,"cc",2500
+"Bmw","125D","I4","1,995 cc",224,240,6.3,44000,"Diesel",5,400,"cc",1995
+"Volkswagen","Scirocco 16V","1.8L I4 Gas","1781 cc",137,220,7.1,35000,"Petrol",4,230,"cc",1781
+"Acura","RDX Hybrid","Inline-4 Hybrid","1,500 cc",247,210,6.6,50000,"Hybrid",5,400,"cc",1500
+"Chevrolet","Bolt EV","Single Electric Motor","66 kWh",200,150,6.5,27495,"Electric",5,360,"kWh",66
+"Volkswagen","Passat CC","2.0L I4 Turbo","1984 cc",240,240,7.3,40000,"Petrol",5,280,"cc",1984
+"Chevrolet","Equinox LT","1.5L Turbo Inline-4 Gasoline","1500 cc",170,200,8.9,28400,"Petrol",5,275,"cc",1500
+"Nissan","Ariya","Dual Electric Motors","87 kWh",389,200,5.1,58950,"Electric",5,600,"kWh",87
+"Porsche","Taycan Cross Turismo","Dual Electric Motors","93.4 kWh",469,220,4.8,97700,"Electric",5,500,"kWh",93.4
+"Gmc","Sierra 2500HD","6.6L V8 Diesel","6600 cc",401,175,7.5,43900,"Diesel",6,629,"cc",6600
+"Mazda","T2000","2.0L Inline-4","2,000 cc",110,170,12.5,19000,"Petrol",2,160,"cc",2000
+"Volkswagen","Vento","1.6L I4 Gas / Diesel","1598 cc",107.5,186,11.7,18000,"Petrol",5,153,"cc",1598
+"Volkswagen","Scirocco R","2.0L Turbo I4","1984 cc",280,250,5.5,40000,"Petrol",4,350,"cc",1984
+"Mazda","RX-2","1.3L Inline-2 (Wankel)","1,308 cc",130,185,8.5,22500,"Petrol",4,220,"cc",1308
+"Nissan","Cherry","1.4L Inline-4","1397 cc",67,145,14,14000,"Petrol",5,110,"cc",1397
+"Volkswagen","Amarok","3.0L V6 Turbo Diesel","2967 cc",210.5,180,7.9,40000,"Diesel",5,550,"cc",2967
+"Audi","S5 COUPE","V6","2,995 cc",349,250,4.8,64000,"Petrol",4,500,"cc",2995
+"Tata Motors","Nexon EV Max","Permanent Magnet Synchronous","40.5 kWh",143,140,9,25000,"Electric",5,250,"kWh",40.5
+"Nissan","Armada","5.6L V8","5552 cc",400,210,6.5,51000,"Petrol",8,560,"cc",5552
+"Mazda","Cosmo Sport (110S)","1.0L Inline-2 (Wankel)","1,000 cc",110,170,10,32500,"Petrol",2,150,"cc",1000
+"Mazda","Luce","1.8L Rotary","1,800 cc",135,180,10.5,17500,"Petrol",5,170,"cc",1800
+"Jeep","Wrangler 392","6.4L V8 HEMI Gasoline","6400 cc",470,160,4.5,82495,"Petrol",4,637,"cc",6400
+"Kia","SPORTAGE 2024(HYBRID AWD)","I4 + ELECTRIC","1,600 cc / 1.49 kWh",227,180,8,37000,"Hybrid",5,350,"cc",800.745
+"Porsche","Taycan Turbo S","Dual Electric Motors","93.4 kWh",750,260,2.8,185000,"Electric",4,1050,"kWh",93.4
+"Gmc","Yukon XL Denali Ultimate","6.2L V8 Gasoline","6200 cc",420,200,6.7,93800,"Petrol",8,624,"cc",6200
+"Porsche","Cayenne E-Hybrid","3.0L V6 + Electric Motor","2995 cc",455,253,4.8,91000,"Hybrid",5,700,"cc",2995
+"Gmc","Acadia SLE","3.6L V6 engine","3,564 cc",310,210,6.6,40000,"Petrol",7,366,"cc",3564
+"Nissan","Presea","1.8L Inline-4","1838 cc",115,170,11.5,17500,"Petrol",5,161,"cc",1838
+"Mitsubishi","RVR SE","2.0L MIVEC","2,000 cc",148,190,10.5,24000,"Petrol",5,197,"cc",2000
+"Nissan","Hardbody SUV","2.5L Inline-4","2498 cc",158,175,11,18500,"Petrol",5,225,"cc",2498
+"Kia","SPORTAGE SX TURBO","I4","1,998 cc",240,210,6.7,36000,"Petrol",5,400,"cc",1998
+"Nissan","Skyline NISMO","3.0L Twin-Turbo V6","2997 cc",420,270,4.7,55000,"Petrol",5,475,"cc",2997
+"Chevrolet","Tahoe LS","5.3L V8 Gasoline","5300 cc",355,180,7.5,56995,"Petrol",8,519,"cc",5300
+"Ford","Flex","Naturally Aspirated V6","3,500 cc",287,200,7.9,31000,"Petrol",7,345,"cc",3500
+"Hyundai","Tucson","2.5L Inline-4","2,500 cc",187,180,6.1,30500,"Petrol/Hybrid",5,400,"cc",2500
+"Cadillac","CT5-V","3.0L Twin-Turbo V6 Gasoline","3000 cc",360,250,4.6,50995,"Petrol",5,550,"cc",3000
+"Ferrari","F8 SPIDER","V8","3,900 cc",710,340,2.9,280000,"Petrol",2,770,"cc",3900
+"Volkswagen","ID.3 Pro","Electric","58 kWh",204,160,7.3,35000,"Electric",5,310,"kWh",58
+"Acura","NSX Carbon Edition","Twin-Turbo V6 Hybrid","3,493 cc",537,307,2.9,157000,"Hybrid",2,666,"cc",3493
+"Nissan","Versa","1.6L Inline-4","1598 cc",122,180,10.4,16700,"Petrol",5,154,"cc",1598
+"Nissan","NX Coupe","2.0L Inline-4","1998 cc",140,200,9,22000,"Petrol",4,180,"cc",1998
+"Mazda","RX-7","1.3L Rotary Twin-Turbo","1,300 cc",276,250,5.5,40000,"Petrol",4,314,"cc",1300
+"Volkswagen","Sharan Business","2.0L Diesel I4","1968 cc",167,200,8.3,35000,"Diesel",7,350,"cc",1968
+"Toyota","COROLLA SEDAN HYBRID","1.8L,HYBRID","1,798 cc",134,180,10,24000,"Hybrid",5,300,"cc",1798
+"Porsche","Cayenne Turbo S E-Hybrid Coupe","4.0L Twin-Turbo V8 + Electric Motor","3996 cc",670,295,3.6,167800,"Hybrid",4,900,"cc",3996
+"Hyundai","Sonata","2.5L Inline-4","2,500 cc",191,240,8,25000,"Petrol/Hybrid",5,250,"cc",2500
+"Porsche","911 GT4 RS","4.0L Naturally Aspirated Flat-6","3996 cc",500,315,3.4,222000,"Petrol",2,450,"cc",3996
+"Mahindra","XUV500","2.2L,4-CYLINDER,INLINE-4(I4)","2,179 cc",155,180,10.5,18400,"Diesel",7,400,"cc",2179
+"Mitsubishi","Eclipse Cross","1.5L Turbo","1,500 cc",152,180,9.8,26500,"Petrol",5,250,"cc",1500
+"Porsche","911 Dakar","3.0L Twin-Turbo Flat-6","2981 cc",473,240,3.4,222000,"Petrol",2,570,"cc",2981
+"Cadillac","CT4","2.0L Turbo Inline-4 Gasoline","2000 cc",237,250,6,34395,"Petrol",5,350,"cc",2000
+"Porsche","Cayenne Diesel (Regional Markets)","3.0L Turbo Diesel V6","2967 cc",262,221,7.3,69000,"Diesel",5,580,"cc",2967
+"Gmc","Sierra 2500HD Denali","6.6L V8 Diesel","6600 cc",401,175,7.5,72200,"Diesel",6,1234,"cc",6600
+"Mazda","Roadpacer AP","1.3L Rotary","1,300 cc",130,170,11.5,22500,"Petrol",5,165,"cc",1300
+"Nissan","Sylphy","1.8L Inline-4","1798 cc",137,190,9.6,18000,"Petrol",5,174,"cc",1798
+"Nissan","Micra","1.0L Turbocharged Inline-3","999 cc",100,175,10.8,15500,"Petrol",5,160,"cc",999
+"Nissan","Atlas","3.0L Inline-4 Diesel","2999 cc",130,130,18,35000,"Diesel",3,300,"cc",2999
+"Peugeot","3008 Active","Inline-4","1,499 cc",130,200,10,30000,"Petrol",5,240,"cc",1499
+"Toyota","Corolla Cross","2.0L Gas / 2.0L Hybrid","1987 cc / Hybrid batt",182.5,190,8.6,27172.5,"Gas / Hybrid",5,200,"cc",1987
+"Bentley","Continental GT Azure","V8","3,996 cc",550,318,4,311000,"Petrol",4,900,"cc",3996
+"Hyundai","Veloster","2.0L Inline-4","2,000 cc",275,220,6,25000,"Petrol",4,264,"cc",2000
+"Gmc","Canyon","2.7L Turbo 4-cylinder","2700 cc",310,190,7.6,36900,"Petrol",5,583,"cc",2700
+"Cadillac","XT5 Sport","3.6L V6 Gasoline","3600 cc",310,210,6.5,51095,"Petrol",5,366,"cc",3600
+"Cadillac","Escalade ESV","6.2L V8 Gasoline","6200 cc",420,205,6.9,82295,"Petrol",7,624,"cc",6200
+"Porsche","718 Cayman S","2.5L Turbocharged Flat-4","2497 cc",350,285,4.4,75400,"Petrol",2,420,"cc",2497
+"Hyundai","Genesis","3.8L V6","3,800 cc",291,240,6.3,52000,"Petrol",5,400,"cc",3800
+"Acura","TLX A-Spec Sedan","V6","3,500 cc V6",290,250,5.7,50000,"Petrol",5,362,"cc",1753
+"Bmw","M3 COMPETITION","I6","2,993 cc",503,285,3.5,76000,"Petrol",5,650,"cc",2993
+"Peugeot","5008 Allure","Inline-4","1,499 cc",180,200,8.5,33000,"Petrol",7,250,"cc",1499
+"Tata Motors","Sumo Gold","3.0L CR4 Diesel","2956 cc",85,125,17.6,15000,"Diesel",7,250,"cc",2956
+"Lamborghini","SIAN","V12","6,498 cc",819,350,2.8,2800000,"Hybrid",2,720,"cc",6498
+"Kia","SPORTAGE 2024(BASE FWD)","I4","2,480 cc",187,200,8.5,26500,"Petrol",5,250,"cc",2480
+"Mazda","Familia Sedan","1.5L Inline-4","1,500 cc",100,175,11,14000,"Petrol",5,135,"cc",1500
+"Peugeot","Boxer","Diesel I4","2,200 cc",140,160,11,32000,"Diesel",3,340,"cc",2200
+"Mahindra","SCORPIO","2.2L,4-CYLINDER,INLINE-4(I4)","2,179 cc",140,160,11.2,16400,"Diesel",7,280,"cc",2179
+"Mazda","Sentia","3.0L V6","3,000 cc",200,200,9,25000,"Petrol",5,265,"cc",3000
+"Toyota","C-HR+","1.8L / 2.0L Hybrid","1798 / 1987 cc + batt",169,180,9.2,33000,"Hybrid",5,197.5,"cc",1892.5
+"Mazda","Xedos 6","2.5L V6","2,500 cc",170,215,8.5,27500,"Petrol",5,230,"cc",2500
+"Ferrari","PORTOFINO M","V8","3,900 cc",612,320,3.2,220000,"Petrol",4,760,"cc",3900
+"Gmc","Hummer EV Pickup","Dual-Motor Electric","212 kWh",625,170,3,108700,"Electric",5,1000,"kWh",212
+"Nissan","TITAN","V8","5,598 cc",400,200,5.9,40000,"Petrol",5,560,"cc",5598
+"Volkswagen","Volkswagen Lupo 3L","1.2L Diesel I3","1199 cc",61,165,14.5,20000,"Diesel",4,140,"cc",1199
+"Mazda","929","3.0L V6","3,000 cc",205,220,8,27500,"Petrol",5,270,"cc",3000
+"Bmw","118i SHADOW LINE","I3","1,499 cc",136,213,8.5,36000,"Petrol",5,250,"cc",1499
+"Acura","MDX Advance","V6","3,500 cc V6",290,190,6,60000,"Petrol",7,362,"cc",1753
+"Mitsubishi","Mirage","1.2L MIVEC","1,200 cc",78,170,12,17000,"Petrol",5,100,"cc",1200
+"Porsche","Taycan Sport Turismo","Dual Electric Motors","79.2 kWh",509,240,4.1,104000,"Electric",5,650,"kWh",79.2
+"Nissan","Silvia S15 Spec-R","2.0L Turbo Inline-4","1998 cc",250,240,5.6,35000,"Petrol",4,300,"cc",1998
+"Cadillac","XT4 Sport","2.0L Turbo Inline-4 Gasoline","2000 cc",235,220,7.4,41390,"Petrol",5,350,"cc",2000
+"Jeep","Grand Cherokee Summit Reserve","5.7L V8 Gasoline","5700 cc",357,190,7.3,66575,"Petrol",5,529,"cc",5700
+"Nissan","X-Terra Pro-4X","2.5L Inline-4","2498 cc",190,175,10.8,40000,"Petrol",7,240,"cc",2498
+"Ford","Mustang","5.0L V8","5,000 cc",450,250,4.3,55000,"Petrol",4,530,"cc",5000
+"Nissan","Cima","4.1L V8","4130 cc",270,210,8,60000,"Petrol",5,390,"cc",4130
+"Mazda","CX-50","2.5L Turbocharged","2,500 cc",256,220,6.9,32500,"Petrol",5,434,"cc",2500
+"Bmw","128ti","I4","1,998 cc",261,250,6.1,42000,"Petrol",5,400,"cc",1998
+"Porsche","Taycan Cross Turismo GTS","Dual Electric Motors","93.4 kWh",590,250,3.8,139400,"Electric",4,620,"kWh",93.4
+"Mercedes","BENZ CLA 45 AMG","I4","1991 cc",382,250,4.1,53000,"Petrol",5,500,"cc",1991
+"Peugeot","308 GTI","Inline-4","1,598 cc",270,250,6,35000,"Petrol",5,330,"cc",1598
+"Tesla","Model X Plaid","Tri Electric Motors","100 kWh",1020,262,2.6,113490,"Electric",6,1400,"kWh",100
+"Peugeot","308 Saloon","Inline-4","1,199 cc",130,200,9,28000,"Petrol",5,230,"cc",1199
+"Bugatti","Chiron Noire","8.0L Quad-Turbo W16","7993 cc",1500,420,2.5,3300000,"Petrol",2,1600,"cc",7993
+"Jeep","Grand Wagoneer","6.4L V8 Gasoline","6400 cc",471,190,6,91495,"Petrol",8,617,"cc",6400
+"Porsche","718 Boxster GTS","4.0L Naturally Aspirated Flat-6","3995 cc",394,293,4.3,90300,"Petrol",2,430,"cc",3995
+"Nissan","Lucino","1.6L Inline-4","1597 cc",115,185,10.5,12000,"Petrol",5,150,"cc",1597
+"Nissan","Skyline 50th Anniversary","3.0L Twin-Turbo V6","2997 cc",400,250,4.5,75000,"Petrol",5,475,"cc",2997
+"Acura","TLX A-Spec","V6","3,500 cc V6",290,250,5.7,50000,"Petrol",5,362,"cc",1753
+"Gmc","Sierra 3500HD","6.6L V8 Diesel","6600 cc",445,175,7.4,49000,"Diesel",6,1234,"cc",6600
+"Porsche","Panamera Turbo S Exclusive Series","4.0L Twin-Turbo V8","3996 cc",570,310,3.8,290000,"Petrol",4,800,"cc",3996
+"Audi","RS7 SPORTBACK","V8","3,993 cc",591,305,3.6,114000,"Petrol",5,800,"cc",3993
+"Volkswagen","Golf Variant GTD","2.0L Diesel I4","1968 cc",184,230,7.5,38000,"Diesel",5,380,"cc",1968
+"Mazda","Mazda3","2.0L SkyActiv-G","2,000 cc",155,200,8.9,24000,"Petrol",5,213,"cc",2000
+"Porsche","911 Carrera 4 GTS","3.0L Twin-Turbo Flat-6","2981 cc",473,311,3.3,137000,"Petrol",4,570,"cc",2981
+"Ferrari","SF90 STRADALE","V8","3990 cc",963,340,2.5,1100000,"plug in hyrbrid",2,800,"cc",3990
+"Bmw","120i","I4","1,998 cc",178,230,7.1,37000,"Petrol",5,300,"cc",1998
+"Chevrolet","Suburban","5.3L V8 Gasoline","5300 cc",355,190,7.6,59900,"Petrol",8,519,"cc",5300
+"Kia","Stinger Scorpion Edition","2.5L Turbocharged 4-Cylinder","2500 cc",300,270,5,55000,"Petrol",5,422,"cc",2500
+"Nissan","Cabstar","2.5L Inline-4 Diesel","2488 cc",130,145,14.8,27000,"Diesel",3,350,"cc",2488
+"Volkswagen","Santana","1.5L I4 Gas","1498 cc",110,190,12.9,15000,"Petrol",5,145,"cc",1498
+"Kia","Sorento Hybrid SX Prestige","1.6L Hybrid Turbocharged 4-Cylinder","1591 cc",227,200,7.9,47000,"Hybrid",7,352,"cc",1591
+"Tata Motors","Indica eV2","1.4L CR4 Diesel","1396 cc",70,155,16,6200,"Diesel",5,140,"cc",1396
+"Chevrolet","Silverado 1500 High Country","5.3L V8 Gasoline","5300 cc",355,180,7,61595,"Petrol",6,519,"cc",5300
+"Tata Motors","Sumo Grande","2.2L Dicor Diesel","2179 cc",118,140,15,16500,"Diesel",7,250,"cc",2179
+"Toyota","AVALON","V6","3,456 cc",301,220,6.9,41400,"Petrol",5,400,"cc",3456
+"Acura","MDX Elite","V6","3,500 cc",290,190,6,58000,"Petrol",7,362,"cc",3500
+"Rolls Royce","CULLINAN FUX ORANGE","V12","6,749 cc",563,250,5.1,401000,"Petrol",5,850,"cc",6749
+"Jeep","Cherokee","2.4L I4 Tigershark Gasoline","2400 cc",180,195,8.5,37695,"Petrol",5,230,"cc",2400
+"Hyundai","Santa Cruz","2.5L Turbocharged Inline-4","2,500 cc",281,215,6.5,40799,"Petrol",5,400,"cc",2500
+"Nissan","Mistral","2.7L Turbo Diesel","2663 cc",125,160,12.5,25000,"Diesel",7,260,"cc",2663
+"Volkswagen","Taos","1.5L I4 Turbo","1498 cc",158,193,8.4,24000,"Petrol",5,250,"cc",1498
+"Aston Martin","VANQUISH","V12","5,935 cc",580,324,3.6,294000,"Petrol",2,630,"cc",5935
+"Chevrolet","Silverado 3500HD High Country","6.6L V8 Diesel","6600 cc",445,160,8.5,75700,"Diesel",6,1234,"cc",6600
+"Mazda","Luce Rotary Coupe","1.3L Wankel Rotary Engine","1,308 cc",135,175,12,27500,"Petrol",4,180,"cc",1308
+"Nissan","Leopard","3.0L V6","2960 cc",210,200,8.4,32000,"Petrol",5,265,"cc",2960
+"Porsche","Cayenne GTS Coupe","4.0L Twin-Turbo V8","3996 cc",453,270,4.5,111200,"Petrol",4,620,"cc",3996
+"Jeep","Gladiator Mojave Edition","3.6L V6 Pentastar Gasoline","3600 cc",285,177,8.6,51570,"Petrol",5,353,"cc",3600
+"Porsche","911 Sport Turismo","3.0L Twin-Turbo Flat-6","2981 cc",379,293,4.4,116000,"Petrol",4,450,"cc",2981
+"Volkswagen","Golf","1.5L Turbo I4 / Electric","1498 cc / 40 - 58 kWh",215,210,8.5,23000,"Petrol",5,250,"cc",532
+"Bmw","118i XDRIVE","I3","1,499 cc",136,211,8.9,34000,"Petrol",5,250,"cc",1499
+"Nissan","Maxima Platinum","3.5L V6","3498 cc",300,220,6.2,45000,"Petrol",5,353,"cc",3498
+"Volkswagen","Beetle","2.0L Turbo I4","1984 cc",157.5,205,7,20000,"Petrol",4,240,"cc",1984
+"Porsche","Cayenne Base","3.0L Turbocharged V6","2995 cc",335,245,5.9,72200,"Petrol",5,450,"cc",2995
+"Chevrolet","Equinox Premier","1.5L Turbo Inline-4 Gasoline","1500 cc",170,200,8.8,33400,"Petrol",5,275,"cc",1500
+"Jaguar Land Rover","Jaguar F-Type R-Dynamic","I4 Petrol / V6 Petrol","1999 cc I4 / 2995 cc V6",300,250,5.1,70000,"Petrol",2,400,"cc",1251
+"Peugeot","2008 Active","Inline-4","1,199 cc",100,190,11.2,22000,"Petrol",5,205,"cc",1199
+"Peugeot","5008 Active","Inline-4","1,499 cc",130,190,10.5,33000,"Petrol",7,240,"cc",1499
+"Rolls Royce","WRAITH","V12","6,592 cc",624,250,4.4,330000,"Petrol",4,870,"cc",6592
+"Chevrolet","Malibu Premier","2.0L Turbo Inline-4 Gasoline","2000 cc",250,240,5.8,33500,"Petrol",5,353,"cc",2000
+"Lamborghini","AVENTADOR S","V12","6,498 cc",740,350,2.9,421000,"Petrol",2,690,"cc",6498
+"Mercedes","BENZ GLC 350","I4","1,991 cc",255,250,6.1,46000,"Petrol",5,500,"cc",1991
+"Cadillac","CT4-V Blackwing","3.6L Twin-Turbo V6 Gasoline","3600 cc",472,290,3.9,60495,"Petrol",5,603,"cc",3600
+"Mazda","818","1.6L Inline-4","1,600 cc",100,170,12.5,16000,"Petrol",5,130,"cc",1600
+"Volkswagen","Tiguan eHybrid","1.4L I4 Turbo + Electric Motor","1395 cc +",245,200,7.5,42000,"Hybrid",5,400,"cc",1395
+"Volkswagen","ID. Buzz Pro","Electric","77 kWh",204,145,10.2,60000,"Electric",7,310,"kWh",77
+"Volkswagen","Jetta GLI","2.0L I4 Turbo","1984 cc",228,250,6.5,31000,"Petrol",5,350,"cc",1984
+"Tata Motors","Indica V2 Xeta","1.2L MPFI Petrol","1193 cc",65,140,16,5000,"Petrol",5,100,"cc",1193
+"Nissan","Infiniti QX80*","5.6L V8","5552 cc",400,210,6.5,70600,"Petrol",7,560,"cc",5552
+"Nissan","ALTIMA","I4","2,488 cc",188,225,7.3,25000,"Petrol",5,380,"cc",2488
+"Mazda","Bongo Van","2.0L Inline-4","2,000 cc",100,160,14,20000,"Petrol/Diesel",3,140,"cc",2000
+"Mazda","Mazda6","2.5L Turbocharged","2,500 cc",250,240,6.4,31000,"Petrol",5,420,"cc",2500
+"Kia","Forte Limited Edition","2.0L 4-Cylinder","1999 cc",147,190,9.2,22500,"Petrol",5,179,"cc",1999
+"Porsche","Taycan Turbo S Cross Turismo","Dual Electric Motors","93.4 kWh",750,260,2.9,190000,"Electric",4,1050,"kWh",93.4
+"Nissan","GT-R V-Spec","3.8L Twin-Turbo V6","3799 cc",600,330,2.8,175000,"Petrol",2,652,"cc",3799
+"Kia","SPORTAGE LX","I4","2,480 cc",187,200,8,27000,"Petrol",5,250,"cc",2480
+"Mitsubishi","Pajero SWB (Short Wheel Base)","3.2L Diesel Turbo","3,200 cc",189,180,10.5,47500,"Diesel",5,441,"cc",3200
+"Honda","ACCORD","I4","1,498 cc",192,201,7.1,29400,"Petrol",5,370,"cc",1498
+"Volkswagen","Golf TGI","1.5L I4 CNG","1498 cc",130,220,8.8,30000,"Petrol",5,200,"cc",1498
+"Porsche","Macan Base","2.0L Turbo Inline-4","1984 cc",265,232,6.4,58000,"Petrol",5,400,"cc",1984
+"Audi","E-TRON SPORTBACK","ELECTRIC","95 kWh",402,200,5.5,78000,"Electric",5,664,"kWh",95
+"Volkswagen","Fox","1.2L I4 Gas / 1.4L I4 Gas","1198 cc / 1390 cc",65,148,17.5,12000,"Petrol",5,93,"cc",1294
+"Gmc","Acadia Denali","3.6L V6 engine","3,564 cc",310,210,6.5,54300,"Petrol",7,366,"cc",3564
+"Porsche","Macan S","2.9L V6 Twin Turbo","2894 cc",375,259,4.8,75000,"Petrol",5,520,"cc",2894
+"Bmw","M4 COMPETITION","I6","2,993 cc",503,290,3.8,81000,"Petrol",4,650,"cc",2993
+"Gmc","Canyon Denali","2.7L Turbo 4-cylinder","2700 cc",310,190,7.5,48000,"Petrol",5,583,"cc",2700
+"Nissan","200SX","2.0L Turbo Inline-4","1998 cc",200,240,7.2,30000,"Petrol",4,265,"cc",1998
+"Kia","Stinger GT-Line","2.5L Turbocharged 4-Cylinder","2500 cc",300,270,5,50000,"Petrol",5,422,"cc",2500
+"Cadillac","Lyriq Launch Edition","Single Electric Motor","100 kWh",340,190,5.7,59990,"Electric",5,440,"kWh",100
+"Porsche","Macan GTS","2.9L V6 Twin Turbo","2894 cc",434,272,4.5,85000,"Petrol",5,550,"cc",2894
+"Mazda","Tribute","3.0L V6","3,000 cc",200,190,9,27000,"Petrol",5,270,"cc",3000
+"Hyundai","Kona","1.6L PETROL","1,591 cc",147,185,7.5,20500,"Petrol/EV",5,400,"cc",1591
+"Hyundai","Azera","3.3L V6","3,300 cc",278,240,6.5,55000,"Petrol",5,250,"cc",3300
+"Nissan","Figaro","1.0L Turbo Inline-4","987 cc",76,170,12.8,20000,"Petrol",4,103,"cc",987
+"Jaguar Land Rover","Jaguar F-PACE S AWD","I4 Petrol / V6 Petrol","1999 cc I4 / 2995 cc V6",340,250,5.4,65000,"Petrol",5,480,"cc",1251
+"Peugeot","208 Sedan","Inline-4","1,199 cc",100,190,11.2,22000,"Petrol",5,205,"cc",1199
+"Tata Motors","Indigo eCS","1.4L CR4 Diesel","1396 cc",70,155,16.5,6500,"Diesel",5,140,"cc",1396
+"Kia","Seltos X-Line Turbo","1.6L Turbocharged 4-Cylinder","1591 cc",175,210,7.5,30000,"Petrol",5,264,"cc",1591
+"Nissan","Bluebird Sylphy","2.0L Inline-4","1997 cc",133,185,10.5,18500,"Petrol",5,191,"cc",1997
+"Bmw","118i","I3","1,499 cc",136,213,8.5,32000,"Petrol",5,220,"cc",1499
+"Mazda","Spiano","660cc Inline-3","660 cc",54,130,16,9000,"Petrol",4,80,"cc",660
+"Mazda","MX-5 Miata RF","2.0L SkyActiv-G","2,000 cc",181,225,6.5,36500,"Petrol",2,205,"cc",2000
+"Mazda","MX-6","2.5L V6","2,500 cc",164,210,8.8,21000,"Petrol",4,215,"cc",2500
+"Acura","ILX Premium","I4","2,400 cc I4",201,200,6.6,30000,"Petrol",5,180,"cc",1202
+"Bugatti","Chiron Sport","8.0L Quad-Turbo W16","7993 cc",1500,420,2.4,3300000,"Petrol",2,1600,"cc",7993
+"Porsche","911 GT3 RS","4.0L Naturally Aspirated Flat-6","3996 cc",518,296,3.2,241300,"Petrol",2,465,"cc",3996
+"Porsche","911 Turbo S Coupe","3.8L Twin-Turbo Flat-6","3745 cc",640,330,2.7,207000,"Petrol",4,800,"cc",3745
+"Volkswagen","ID. Buzz","Electric","77 kWh",204,145,10.2,59995,"Electric",7,310,"kWh",77
+"Nissan","Patrol Super Safari Y61","4.8L Inline-6","4750 cc",280,190,8.2,58000,"Petrol",7,451,"cc",4750
+"Toyota","TOYOTA  GR86","BOXER-4","2,387 cc",228,226,5.6,30000,"Petrol",4,250,"cc",2387
+"Jaguar Land Rover","Jaguar F-Type Heritage Edition","V8 Petrol","5000 cc V8",550,300,3.9,110000,"Petrol",2,680,"cc",2504
+"Gmc","Yukon Trailering Edition","5.3L V8 engine","5,327 cc",355,210,7.5,78000,"Petrol",8,519,"cc",5327
+"Chevrolet","Tahoe Midnight Edition","5.3L V8 Gasoline","5300 cc",355,180,7.5,65500,"Petrol",8,519,"cc",5300
+"Nissan","180SX","2.0L Turbo Inline-4","1998 cc",205,240,6.8,35000,"Petrol",4,275,"cc",1998
+"Bugatti","Chiron Pur Sport","8.0L Quad-Turbo W16","7993 cc",1500,350,2.3,3300000,"Petrol",2,1600,"cc",7993
+"Bmw","X5 M COMPETITION","V8","4,935 cc",523,285,4.1,114000,"Petrol",5,750,"cc",4935
+"Bmw","118D","I4","1,995 cc",150,216,8.4,34000,"Diesel",5,380,"cc",1995
+"Rolls Royce","GHOST","V12","6,592 cc",591,250,4.8,332000,"Petrol",5,850,"cc",6592
+"Toyota","C-HR","I4","1,986 cc",144,200,10.2,24400,"Petrol/Hybrid",5,250,"cc",1986
+"Nissan","Patrol","5.6L V8","5552 cc",400,210,7.3,77000,"Petrol",7,560,"cc",5552
+"Nissan","370Z Roadster","3.7L V6","3696 cc",332,250,5.5,41820,"Petrol",2,366,"cc",3696
+"Mitsubishi","eK X","0.7L 3-Cylinder","660 cc",64,140,13.5,13500,"Petrol",4,94,"cc",660
+"Porsche","Cayenne Turbo","4.0L V8 Twin Turbo","3996 cc",541,286,4,130000,"Petrol",5,770,"cc",3996
+"Mazda","626","2.0L Inline-4","2,000 cc",140,190,9.5,20000,"Petrol",5,180,"cc",2000
+"Volkswagen","Jetta","1.5L Turbo I4","1498 cc",189,210,7.7,21995,"Petrol",5,250,"cc",1498
+"Bmw","M135i XDRIVE","I4","1,998 cc",302,250,4.8,30000,"Petrol",5,450,"cc",1998
+"Kia","SPORTAGE GT-LINE","I4","2,480 cc",187,200,8,32000,"Petrol",5,350,"cc",2480
+"Bmw","125i","I4","1,998 cc",224,240,6.1,42000,"Petrol",5,400,"cc",1998
+"Ferrari","MONZA SP2","V12","6,496 cc",789,340,2.9,1700000,"Petrol",2,719,"cc",6496
+"Chevrolet","Blazer","3.6L V6 Gasoline","3600 cc",308,220,6.6,44000,"Petrol",5,366,"cc",3600
+"Mazda","Xedos 9","3.0L V6","3,000 cc",200,220,7.5,32500,"Petrol",5,260,"cc",3000
+"Tata Motors","Indigo Marina","1.4L CR4 Diesel / 1.4L Petrol","1396 cc",77.5,150,17,8300,"Diesel/Petrol",5,125,"cc",1396
+"Toyota","HIGHLANDER HYBRID","V6","3,456 cc",240,220,8.2,40400,"Hybrid",7,350,"cc",3456
+"Gmc","Acadia","2.0L Turbo 4-cylinder","2000 cc",228,200,7.8,36800,"Petrol",7,350,"cc",2000
+"Cadillac","Lyriq EV Premium","Dual Electric Motors","100 kWh",500,210,4.5,64990,"Electric",5,620,"kWh",100
+"Mazda","Millenia","2.3L Miller Cycle V6","2,300 cc",210,215,8.2,27500,"Petrol",5,280,"cc",2300
+"Chevrolet","Traverse RS","3.6L V6 Gasoline","3600 cc",310,210,7,43700,"Petrol",7,360,"cc",3600
+"Porsche","911 Carrera S Cabriolet","3.0L Twin-Turbo Flat-6","2981 cc",443,304,3.9,129900,"Petrol",4,530,"cc",2981
+"Audi","Q3","I4","1,984 cc",248,230,7.3,35000,"Petrol",5,400,"cc",1984
+"Kia","SPORTAGE X-LINE","I4","2,480 cc",187,200,8,32500,"Petrol",5,350,"cc",2480
+"Mazda","Cronos","2.5L V6","2,500 cc",160,190,8.5,20000,"Petrol",5,210,"cc",2500
+"Jaguar Land Rover","Jaguar F-Type SVR","V8 Petrol","5000 cc V8",575,320,3.7,120000,"Petrol",2,700,"cc",2504
+"Toyota","BZ4X","ELECTRIC","64.8 kWh ,72.8 kWh",218,200,7.5,43400,"Electric",5,330,"kWh",68.8
+"Mitsubishi","Triton GLX-R","2.4L Diesel Turbo","2,400 cc",181,177,10.5,31000,"Diesel",5,430,"cc",2400
+"Nissan","Terrano II","2.7L Inline-4 Diesel","2664 cc",125,160,12.9,28000,"Diesel",5,278,"cc",2664
+"Acura","TLX 2.4L","Inline-4","2,400 cc",206,210,6,35000,"Petrol",5,247,"cc",2400
+"Audi","A6","V6","2,995 cc",335,250,5.7,58000,"Petrol",5,600,"cc",2995
+"Mitsubishi","Colt","1.1L / 1.5L MIVEC","1,100 - 1,500 cc",112.5,180,10.5,17500,"Petrol",5,140,"cc",1300
+"Toyota","TOYOTA LAND CRUISER","V8","5,663 cc",381,220,6.7,85000,"Diesel",7,500,"cc",5663
+"Volkswagen","Phaeton","3.0L V6 Diesel / 6.0L W12 Gas","2967 cc / 5998 cc",345,250,6.1,85000,"Petrol",5,560,"cc",4482.5
+"Peugeot","3008 GT","Inline-4","1,598 cc",200,220,7.5,35000,"Petrol",5,280,"cc",1598
+"Bmw","530i","I4","1,998 cc",248,250,5.9,57000,"Petrol",5,400,"cc",1998
+"Nissan","Magnite","1.0L Turbocharged Inline-3","999 cc",100,160,13,12000,"Petrol",5,160,"cc",999
+"Acura","RDX Technology","I4 Turbocharged","1,500 cc I4",272,210,6.6,45000,"Petrol",5,400,"cc",752
+"Honda","CR-V","I4","1,498 cc",190,186,8.2,30000,"Petrol/Hybrid",5,400,"cc",1498
+"Nissan","Primera","2.0L Inline-4","1998 cc",140,200,9.6,20000,"Petrol",5,190,"cc",1998
+"Hyundai","Palisade","3.8L V6","3,800 cc",291,240,6.3,52000,"Petrol",7,355,"cc",3800
+"Mazda","AZ-Offroad","1.3L Inline-4","1,298 cc",85,145,12,16500,"Petrol",5,130,"cc",1298
+"Mitsubishi","ASX (Outlander Sport)","2.0L MIVEC","2,000 cc",148,190,10,24500,"Petrol",5,197,"cc",2000
+"Kia","SPORTAGE 2024(BASE MODEL)","I4","2,480 cc",187,200,8,26000,"Petrol",5,250,"cc",2480
+"Ferrari","PORTOFINO","V8","3,900 cc",592,320,3.2,210000,"Petrol",4,760,"cc",3900
+"Toyota","CAMRY","V6","3,500 cc",301,220,6,27000,"Petrol/Hybrid",5,250,"cc",3500
+"Mazda","Capella Cargo","2.0L Inline-4","2,000 cc",115,180,12,20000,"Petrol",4,160,"cc",2000
+"Chevrolet","Tahoe LT","5.3L V8 Gasoline","5300 cc",355,180,7.4,62495,"Petrol",8,519,"cc",5300
+"Cadillac","XT4","2.0L Turbo Inline-4 Gasoline","2000 cc",235,220,7.6,37490,"Petrol",5,350,"cc",2000
+"Peugeot","208 PSE (Peugeot Sport Engineered)","Hybrid I4","1,598 cc petrol + Electric Motor",225,250,5.5,45000,"Hybrid",5,360,"cc",1598
+"Ford","Ranger (2024)","I4 Turbo Diesel","2,000 cc",210,180,8,40000,"Diesel",5,500,"cc",2000
+"Gmc","Yukon AT4","5.3L V8 engine","5,327 cc",355,210,7.1,71505,"Petrol",8,519,"cc",5327
+"Audi","S8","V8","3,993 cc",563,305,4.3,101000,"Petrol",5,800,"cc",3993
+"Tata Motors","Tiago NRG","1.2L Revotron 3-cylinder Petrol","1199 cc",86,170,13.5,9200,"Petrol",5,113,"cc",1199
+"Nissan","Xterra","4.0L V6","3954 cc",261,200,7.8,35000,"Petrol",7,381,"cc",3954
+"Ford","Everest","Turbocharged Inline-4","2,000 cc",210,190,10.5,52000,"Diesel",7,500,"cc",2000
+"Mitsubishi","Montero Sport","2.4L Diesel Turbo","2,400 cc",181,180,11,37500,"Diesel",7,430,"cc",2400
+"Porsche","Macan EV","Dual Electric Motors","95 kWh",603,240,4,85000,"Electric",5,750,"kWh",95
+"Honda","CIVIC TYPE R","I4","1,996 cc",315,272,5.7,44000,"Petrol",5,400,"cc",1996
+"Bugatti","Mistral","8.0L Quad-Turbo W16","7993 cc",1600,420,2.4,5e+06,"Petrol",2,1600,"cc",7993
+"Tesla","Model X","Dual Electric Motors (AWD)","100 kWh",670,250,3.8,98490,"Electric",7,967,"kWh",100
+"Ford","Taurus","3.5L V6 / 2.0L EcoBoost","2,000 - 3,500 cc",282.5,220,6.5,37500,"Petrol",5,400,"cc",2750
+"Nissan","X-Trail","1.5L Turbocharged Inline-3","1498 cc",201,200,8,29000,"Hybrid",5,305,"cc",1498
+"Nissan","Patrol NISMO","5.6L V8","5552 cc",428,210,6.5,105000,"Petrol",7,560,"cc",5552
+"Mercedes","BENZ GLA 45","I4","1,991 cc",382,250,4.3,48000,"Petrol",5,500,"cc",1991
+"Gmc","Hummer EV SUV Extreme Off-Road","Electric motors with up to 11,500 lb-ft torque","200 kWh",830,170,3.6,110000,"Electric",5,15590,"kWh",200
+"Nissan","Violet","1.8L Inline-4","1770 cc",85,155,13.8,18000,"Petrol",5,130,"cc",1770
+"Lamborghini","AVENTADOR SVJ ROADSTER","V12","6,498 cc",759,350,2.9,573000,"Petrol",2,720,"cc",6498
+"Gmc","Terrain SLT","1.5L Turbocharged I4 engine","1,490 cc",170,200,9.4,31000,"Petrol",5,275,"cc",1490
+"Toyota","TUNDRA HYBRID","V6","3,456 cc",344,220,6.2,43400,"Hybrid",5,650,"cc",3456
+"Ford","Mustang Shelby GT350","Naturally Aspirated V8","5,200 cc",526,280,4,59140,"Petrol",2,582,"cc",5200
+"Volkswagen","T-Cross","1.0L Turbo I3 / 1.5L Turbo I4","999 cc / 1498 cc",122.5,200,10.2,25000,"Petrol",5,250,"cc",1248.5
+"Aston Martin","DBS SUPERLEGGERA","V12","5,204 cc",715,340,3.4,316000,"Petrol",2,900,"cc",5204
+"Chevrolet","Tahoe High Country","6.2L V8 Gasoline","6200 cc",420,200,6.7,76700,"Petrol",7,624,"cc",6200
+"Kia","Soul EX Designer Edition","2.0L 4-Cylinder","1999 cc",147,190,9.5,23500,"Petrol",5,179,"cc",1999
+"Porsche","Taycan 4S","Dual Electric Motors","79.2 kWh",522,250,4,103800,"Electric",4,640,"kWh",79.2
+"Kia","Forte GT-Line","1.6L Turbocharged 4-Cylinder","1591 cc",201,200,6.5,25000,"Petrol",5,264,"cc",1591
+"Toyota","TACOMA","I4","2,694 cc",159,180,9.5,26400,"Petrol",5,400,"cc",2694
+"Tata Motors","Nano GenX","624cc MPFI","624 cc",37,105,29,4000,"Petrol",4,51,"cc",624
+"Aston Martin","VANTAGE F1","V8","3,982 cc",656,314,3.6,193440,"Petrol",2,685,"cc",3982
+"Mitsubishi","Delica D:5","2.2L Diesel Turbo","2,200 cc",145,175,11,37500,"Diesel",7,360,"cc",2200
+"Bmw","M2 CS","I6","2,993 cc",444,280,4,83000,"Petrol",4,550,"cc",2993
+"Bugatti","Centodieci","8.0L Quad-Turbo W16","7993 cc",1600,380,2.4,9e+06,"Petrol",2,1600,"cc",7993
+"Porsche","Cayenne GTS","4.0L V8 Twin Turbo","3996 cc",453,270,4.5,110000,"Petrol",5,620,"cc",3996
+"Toyota","HILUX REVO ROCCO","2.8L,TURBO,DIESEL","2,755 cc",204,175,10,50000,"Diesel",5,500,"cc",2755
+"Kia","SPORTAGE 2024(X-PRO PRESTIGE)","I4","2,480 cc",187,200,8.1,38000,"Petrol",5,400,"cc",2480
+"Nissan","Datsun 240Z (Classic)","2.4L Inline-6","2393 cc",151,210,8,45000,"Petrol",2,198,"cc",2393
+"Mazda","Parkway","1.8L Inline-4","1,800 cc",115,160,12.5,22500,"Petrol",5,155,"cc",1800
+"Toyota","TUNDRA","V8","5,663 cc",381,220,6.7,39900,"Petrol",5,650,"cc",5663
+"Kia","Sorento LX","2.5L 4-Cylinder","2500 cc",191,210,8.5,35500,"Petrol",7,246,"cc",2500
+"Porsche","911 Targa 4 Lightweight","3.0L Twin-Turbo Flat-6","2981 cc",379,289,4.3,135500,"Petrol",4,450,"cc",2981
+"Ford","Mustang (2024)","V8 Gasoline Engine","5,000 cc",450,250,4.5,60000,"Petrol",4,570,"cc",5000
+"Aston Martin","VALHALLA","V8","3,996 cc",1000,362,2.5,1100000,"Hybrid",2,1000,"cc",3996
+"Volkswagen","Polo BlueMotion","1.2L Diesel I3","1199 cc",85,190,10.5,22000,"Diesel",5,250,"cc",1199
+"Chevrolet","Silverado 1500 Custom","4.3L V6 Gasoline","4300 cc",285,180,8.6,34900,"Petrol",6,413,"cc",4300
+"Nissan","Ariya Lounge Edition","Dual Electric Motors","87 kWh",389,200,5.1,63000,"Electric",5,600,"kWh",87
+"Nissan","X-Trail Hybrid","2.0L Inline-4 Hybrid","1997 cc",179,180,9.4,28500,"Hybrid",5,207,"cc",1997
+"Chevrolet","Silverado Custom","4.3L V6 Gasoline","4300 cc",285,180,8.5,33900,"Petrol",6,413,"cc",4300
+"Peugeot","208 GTI","Inline-4","1,598 cc",208,230,6.5,28000,"Petrol",5,300,"cc",1598
+"Chevrolet","Blazer LT","2.5L Inline-4 Gasoline","2500 cc",193,200,9,36100,"Petrol",5,255,"cc",2500
+"Nissan","Prairie","2.0L Inline-4","1998 cc",120,175,11,18000,"Petrol",5,170,"cc",1998
+"Peugeot","508 Hybrid4","Hybrid I4 + Electric Motor","1,598 cc petrol + Electric Motor",300,235,6,47000,"Hybrid",5,520,"cc",1598
+"Mitsubishi","Attrage","1.2L MIVEC","1,200 cc",78,170,12.5,16000,"Petrol",5,100,"cc",1200
+"Bmw","116i EFFICIENTDYNAMICS","I4","1,598 cc",109,195,10.9,29000,"Petrol",5,200,"cc",1598
+"Mitsubishi","i-MiEV (Electric)","Electric Motor","16 kWh",66,130,15,24500,"Electric",4,196,"kWh",16
+"Nissan","Navara","2.3L Inline-4 Diesel","2298 cc",190,180,10.2,32000,"Diesel",5,450,"cc",2298
+"Jaguar Land Rover","Jaguar XJ LWB (Long Wheelbase)","V6 Petrol","2995 cc V6",300,250,6,90000,"Petrol",5,400,"cc",1500.5
+"Volkswagen","Tiguan R-Line","2.0L I4 Turbo","1984 cc",210,250,4.9,45000,"Petrol",5,420,"cc",1984
+"Mitsubishi","Lancer EX","1.6L MIVEC / 2.0L","1,600 - 2,000 cc",132.5,200,10,22500,"Petrol",5,175.5,"cc",1800
+"Porsche","911 Targa 4","3.0L Twin-Turbo Flat-6","2981 cc",379,289,4.4,121300,"Petrol",4,450,"cc",2981
+"Nissan","Terrano","1.5L Inline-4 Diesel","1461 cc",110,168,13.5,15500,"Diesel",5,248,"cc",1461
+"Gmc","Terrain Denali","1.5L Turbo 4-cylinder","1500 cc",175,190,9.5,38600,"Petrol",5,275,"cc",1500
+"Kia","Telluride Nightfall Edition","3.8L V6","3778 cc",291,240,7,51000,"Petrol",7,355,"cc",3778
+"Acura","TLX Type S PMC Edition","Turbocharged V6","3,000 cc",355,250,5.1,54000,"Petrol",5,480,"cc",3000
+"Mazda","Premacy Hydrogen RE Hybrid","1.3L Wankel + Electric","1,308 cc",200,180,9.5,42500,"Hybrid",5,260,"cc",1308
+"Toyota","TOYOTA 86","BOXER-4","1,998 cc",205,226,6.4,27000,"Petrol",4,205,"cc",1998
+"Nissan","Titan Warrior","5.6L V8","5552 cc",400,180,7,55000,"Petrol",5,560,"cc",5552
+"Peugeot","2008 GT","Inline-4","1,199 cc",130,200,9.3,25000,"Petrol",5,230,"cc",1199
+"Kia","Stinger GT","3.3L Turbocharged V6","3300 cc",365,270,4.7,51500,"Petrol",5,510,"cc",3300
+"Toyota","4RUNNER","V6","3,956 cc",270,200,7.5,37400,"Petrol",5,400,"cc",3956
+"Toyota","AYGO X","1.0L,INLINE-3","998 cc",71,160,14.8,18000,"Petrol",4,93,"cc",998
+"Mazda","Eunos Cosmo","2.0L Twin-Rotor Turbo","2,000 cc",280,240,6,45000,"Petrol",4,300,"cc",2000
+"Tata Motors","Tigor","1.2L Revotron 3-cylinder Petrol","1199 cc",86,170,13,9400,"Petrol",5,113,"cc",1199
+"Volkswagen","Tiguan Allspace","2.0L Turbo I4","1984 cc",207,215,7.6,35000,"Petrol",7,320,"cc",1984
+"Nissan","Cedric","2.0L Inline-6","1998 cc",150,190,10.5,22000,"Petrol",5,190,"cc",1998
+"Kia","Carnival SX Prestige","3.5L V6","3500 cc",290,220,8,47000,"Petrol",8,355,"cc",3500
+"Porsche","Taycan Sport Turismo Base","Dual Electric Motors","79.2 kWh",375,230,5.4,90500,"Electric",4,500,"kWh",79.2
+"Porsche","Panamera 4","2.9L V6 Twin Turbo","2894 cc",330,270,5.4,92000,"Petrol",4,450,"cc",2894
+"Volvo","XC60","I6","1,969 cc",247,220,6.4,55000,"Petrol/Diesel",5,400,"cc",1969
+"Gmc","Sierra 1500 AT4X","6.2L V8 engine","6,162 cc",420,200,5.9,82000,"Petrol",5,624,"cc",6162
+"Nissan","NV400","2.3L Inline-4 Diesel","2298 cc",135,150,15,40000,"Diesel",3,360,"cc",2298
+"Nissan","Murano CrossCabriolet","3.5L V6","3498 cc",260,195,7.6,47000,"Petrol",4,325,"cc",3498
+"Nissan","Laurel","2.8L Inline-6 Diesel","2825 cc",94,160,12.5,22000,"Diesel",5,184,"cc",2825
+"Jaguar Land Rover","Jaguar F-Type V6 S Convertible","V6 Petrol","2995 cc V6",380,280,4.8,80000,"Petrol",2,460,"cc",1500.5
+"Peugeot","5008 GT Hybrid","Hybrid I4","1,598 cc petrol + Electric Motor",300,210,6.5,48000,"Hybrid",7,400,"cc",1598
+"Volkswagen","Polo GTI Plus","2.0L I4 Turbo","1984 cc",207,237,6.7,30000,"Petrol",5,320,"cc",1984
+"Nissan","Silvia S13","1.8L Turbo Inline-4","1809 cc",175,215,6.8,20000,"Petrol",4,230,"cc",1809
+"Toyota","CENTURY SUV","3.5L,V6,PLUG IN HYBRID","3,456 cc",406,200,6,170000,"Petrol",5,500,"cc",3456
+"Gmc","Sierra 3500HD Pro","6.6L V8 engine","6,600 cc",401,170,7.8,62000,"Petrol",3,629,"cc",6600
+"Volkswagen","Touareg V6","3.0L V6 Turbo Diesel / Gasoline","2967 cc",285.5,235,7.5,60000,"Petrol",5,450,"cc",2967
+"Ford","Bronco","2.3L EcoBoost / 2.7L V6","2,300 - 2,700 cc",292.5,200,7.5,42500,"Petrol",4,500,"cc",2500
+"Rolls Royce","WRAITH COUPE","V12","6,592 cc",624,250,4.4,330000,"Petrol",4,870,"cc",6592
+"Jaguar Land Rover","Jaguar XE P300 R-Dynamic","I4 Petrol","1999 cc I4",300,250,5.5,55000,"Petrol",5,400,"cc",1001.5
+"Peugeot","3008 PSE","Hybrid I4","1,598 cc petrol + Electric Motor",300,235,6,50000,"Hybrid",5,400,"cc",1598
+"Hyundai","NEXO","Electric Motor","1.56 kWh",161,180,7.8,38000,"Hydrogen",5,400,"kWh",1.56
+"Volvo","Volvo FM","12.8L I6 Turbo Diesel","12800 cc",460,110,16,1e+05,"Diesel",2,2200,"cc",12800
+"Toyota","COROLLA HATCHBACK XSE","2.0L,INLINE-4","1,987 cc",169,190,8.2,25390,"Petrol",5,250,"cc",1987
+"Volkswagen","Crafter","2.0L Turbo Diesel I4","1968 cc",139.5,160,13,40000,"Diesel",3,410,"cc",1968
+"Peugeot","308 Allure","Inline-4","1,199 cc",130,205,9.3,25000,"Petrol",5,230,"cc",1199
+"Nissan","Infiniti G37*","3.7L V6","3696 cc",328,250,5.5,42000,"Petrol",5,365,"cc",3696
+"Volkswagen","Passat B8","1.5L I4 Turbo / 2.0L Diesel","1498 cc / 1968 cc",215,210,8.7,28000,"Petrol",5,250,"cc",1733
+"Nissan","Skyline GT-R R34","2.6L Twin-Turbo Inline-6","2568 cc",276,250,5.6,70000,"Petrol",4,392,"cc",2568
+"Volkswagen","Touareg R","Plug-in Hybrid V6","2995 cc",462,250,5.1,70000,"Hybrid",5,700,"cc",2995
+"Lamborghini","VENENO ROADSTER","V12","6,498 cc",750,356,2.9,4500000,"Petrol",2,690,"cc",6498
+"Mazda","CX-4","2.0L SkyActiv-G","2,000 cc",158,190,9.6,25000,"Petrol",5,202,"cc",2000
+"Mazda","MX-5 Superlight Concept","1.8L Inline-4","1,798 cc",143,200,7.5,32500,"Petrol",2,160,"cc",1798
+"Kia","Rio S","1.6L 4-Cylinder","1591 cc",120,180,10.3,17500,"Petrol",5,151,"cc",1591
+"Acura","RDX SH-AWD","I4 Turbocharged","1,500 cc I4",272,210,6.6,50000,"Petrol",5,400,"cc",752
+"Chevrolet","Sonic","1.4L Turbo Inline-4 Gasoline","1400 cc",138,190,8.5,16720,"Petrol",5,200,"cc",1400
+"Chevrolet","Camaro","2.0L Turbo Inline-4 Gasoline","2000 cc",275,240,5.4,26400,"Petrol",4,400,"cc",2000
+"Mazda","Persona","1.5L Inline-4","1,497 cc",92,160,13.5,14500,"Petrol",5,130,"cc",1497
+"Mazda","Savanna RX-7","1.3L Inline-2 (Wankel)","1,308 cc",165,230,7.5,30000,"Petrol",2,230,"cc",1308
+"Nissan","Tiida","1.6L Inline-4","1598 cc",126,190,10.1,14500,"Petrol",5,154,"cc",1598
+"Bmw","M5 CS","V8","4,395 cc",627,305,3,142000,"Petrol",5,750,"cc",4395
+"Lamborghini","HURACAN STO EVO","V10","5,204 cc",640,325,3,342000,"Petrol",2,565,"cc",5204
+"Jeep","Wrangler","3.6L V6 Pentastar Gasoline","3600 cc",285,180,6.8,35195,"Petrol",4,353,"cc",3600
+"Kia","Niro Touring","1.6L 4-Cylinder Hybrid","1591 cc",139,180,10.5,33000,"Hybrid",5,265,"cc",1591
+"Gmc","Yukon XL Elevation","5.3L V8 engine","5,327 cc",355,210,7.4,75000,"Petrol",8,519,"cc",5327
+"Kia","Soul S","2.0L 4-Cylinder","1999 cc",147,190,9.5,20500,"Petrol",5,179,"cc",1999
+"Nissan","Patrol Black Edition","5.6L V8","5552 cc",400,200,6.5,85000,"Petrol",7,560,"cc",5552
+"Porsche","718 Boxster","2.0L Turbo Flat-4","1988 cc",300,275,4.9,65500,"Petrol",2,380,"cc",1988
+"Mercedes","BENZ E-CLASS E 350","I4","1,991 cc",255,250,5.7,49000,"Petrol",5,500,"cc",1991
+"Hyundai","Accent","1.6L Inline-4","1,600 cc",120,180,9.8,15000,"Petrol",5,151,"cc",1600
+"Nissan","Ariya E-4ORCE","Dual Electric Motors","87 kWh",389,200,5.1,60000,"Electric",5,600,"kWh",87
+"Mitsubishi","Delica Space Gear","2.4L Petrol","2,400 cc",145,170,13,32500,"Petrol",7,206,"cc",2400
+"Kia","SPORTAGE 2024(BASE AWD)","I4","2,480 cc",187,200,8.3,29000,"Petrol/AWD",5,250,"cc",2480
+"Lamborghini","AVENTADOR LP 780-4 ULTIMATE ROADSTER","V12","6,498 cc",769,355,2.8,573000,"Petrol",2,720,"cc",6498
+"Ford","Maverick Hybrid","I4 Hybrid","2,500 cc petrol + Electric Motor",191,180,7.8,25000,"Hybrid",5,210,"cc",2500
+"Mercedes","BENZ GLE 63 S","V8","3,982 cc",603,250,4.2,113000,"Petrol",5,850,"cc",3982
+"Tesla","Model S","Dual Electric Motors","100 kWh",670,250,3.1,88490,"Electric",5,967,"kWh",100
+"Peugeot","3008 Allure Premium","Inline-4","1,499 cc",130,200,9.8,32000,"Petrol",5,240,"cc",1499
+"Rolls Royce","CULLINAN BLACK BADGE SUV","V12","6,749 cc",563,250,5.1,381000,"Petrol",5,850,"cc",6749
+"Peugeot","508 GT","Inline-4","1,598 cc",225,235,6.8,40000,"Petrol",5,300,"cc",1598
+"Jeep","Wagoneer S (Electric)","Dual Electric Motors","100 kWh",600,177,4.5,80000,"Electric",5,850,"kWh",100
+"Gmc","Sierra 2500HD Pro","6.6L V8 engine","6,600 cc",401,170,7.7,60000,"Petrol",3,629,"cc",6600
+"Porsche","Cayenne","3.0L V6 Turbo","2995 cc",335,245,5.9,80000,"Petrol",5,450,"cc",2995
+"Audi","R8 V10 PLUS","V10","5,204 cc",610,330,3.2,194000,"Petrol",2,560,"cc",5204
+"Mitsubishi","Airtrek","2.4L 4-Cylinder","2,400 cc",160,190,11,22500,"Petrol",5,214,"cc",2400
+"Hyundai","Equus","3.3L V6","3,300 cc",278,240,6.5,55000,"Petrol",5,400,"cc",3300
+"Mazda","RX-5","1.6L Inline-2 (Wankel)","1,588 cc",135,190,8,27500,"Petrol",4,210,"cc",1588
+"Lamborghini","HURACAN STO","V10","5,204 cc",640,325,3,327000,"Petrol",2,565,"cc",5204
+"Volkswagen","Passat Hybrid","1.4L I4 Turbo + Electric Motor","1395 cc",215,210,7.4,32000,"Hybrid",5,330,"cc",1395
+"Gmc","Sierra 1500 AT4","5.3L V8 Gasoline","5300 cc",355,180,7.4,53800,"Petrol",6,519,"cc",5300
+"Porsche","911 GT3 Cup","4.0L Naturally Aspirated Flat-6","3996 cc",510,290,3.4,245000,"Petrol",1,470,"cc",3996
+"Nissan","Murano","3.5L V6","3498 cc",260,210,7.5,39000,"Petrol",5,325,"cc",3498
+"Mazda","Millenia S","2.5L V6","2,500 cc",200,220,8,32500,"Petrol",5,250,"cc",2500
+"Porsche","Panamera GTS Sport Turismo","4.0L Twin-Turbo V8","3996 cc",473,300,3.9,136900,"Petrol",4,620,"cc",3996
+"Bmw","M8 GRAN COUPE","V8","4,395 cc",523,305,3.3,146000,"Petrol",5,750,"cc",4395
+"Mazda","T1500","1.5L Inline-4","1,500 cc",75,120,18,16500,"Petrol",2,105,"cc",1500
+"Mercedes","BENZ MAYBACH S 680","V12","5,980 cc",630,250,4.7,2e+05,"Petrol",5,1000,"cc",5980
+"Nissan","Skyline","3.0L V6 Twin-Turbo","2997 cc",400,250,5,50000,"Petrol",5,475,"cc",2997
+"Toyota","BZ3","ELECTRIC MOTOR","65 kWh",241,160,7.5,35000,"Electric",5,340,"kWh",65
+"Nissan","Elgrand","3.5L V6","3498 cc",280,200,8.5,50000,"Petrol",7,344,"cc",3498
+"Mercedes","BENZ GLE 350","I4","1,991 cc",255,250,6.1,53000,"Petrol",5,500,"cc",1991
+"Jaguar Land Rover","Jaguar F-PACE","I4 Petrol / V6 Petrol","1999 cc I4 / 2995 cc V6",295,230,6.3,60000,"Petrol",5,422.5,"cc",1251
+"Gmc","Sierra 2500HD AT4","6.6L V8 engine","6,600 cc",401,170,7.5,70000,"Petrol",5,629,"cc",6600
+"Nissan","MAXIMA","V6","3,498 cc",300,240,5.8,35000,"Petrol",5,354,"cc",3498
+"Mitsubishi","Pajero Final Edition","3.2L Diesel Turbo","3,200 cc",189,180,10.5,47500,"Diesel",7,441,"cc",3200
+"Porsche","Taycan Sport Turismo GTS","Dual Electric Motors","93.4 kWh",590,250,3.7,136700,"Electric",4,620,"kWh",93.4
+"Kia","SPORTAGE 2024(S TRIM)","I4","2,480 cc",187,200,8.2,28000,"Petrol",5,250,"cc",2480
+"Jeep","Wrangler 4xe","2.0L Turbo PHEV","17.3 kWh",375,180,6.4,50695,"Hybrid",5,637,"kWh",17.3
+"Bmw","116D EFFICIENTDYNAMICS","I3","1,496 cc",116,200,10.9,30000,"Diesel",5,270,"cc",1496
+"Maruti Suzuki","SWIFT","1.2L,4-CYLINDER,INLINE-4(I4)","1,197 cc",83,160,12.2,10400,"Petrol",5,113,"cc",1197
+"Jaguar Land Rover","Jaguar F-Type Coupe R","V8 Petrol","5000 cc V8",550,300,3.9,1e+05,"Petrol",2,680,"cc",2504
+"Mitsubishi","L200 Barbarian X","2.4L Diesel Turbo","2,400 cc",181,177,10.5,32500,"Diesel",5,430,"cc",2400
+"Volkswagen","Arteon Shooting Brake","2.0L I4 Turbo","1984 cc",235,250,5.6,50000,"Petrol",5,420,"cc",1984
+"Mercedes","BENZ E-CLASS E 63 S","V8","3,982 cc",603,250,3.4,104000,"Petrol",5,850,"cc",3982
+"Nissan","Patrol Y60","4.2L Inline-6","4169 cc",155,160,12,45000,"Diesel",7,330,"cc",4169
+"Kia","SPORTAGE EX","I4","2,480 cc",187,200,8,30000,"Petrol",5,250,"cc",2480
+"Kia","EV6 Light","Electric Motor","77.4 kWh",225,190,5.2,46000,"Electric",5,350,"kWh",77.4
+"Volvo","Volvo FH","13.0L I6 Turbo Diesel","13000 cc",540,120,15,120000,"Diesel",2,2600,"cc",13000
+"Mazda","Proceed Marvie","2.6L Inline-4","2,600 cc",120,160,12,22500,"Petrol",5,200,"cc",2600
+"Gmc","Canyon AT4X","3.6L V6 engine","3,564 cc",308,180,6.9,50000,"Petrol",5,373,"cc",3564
+"Chevrolet","Traverse Premier","3.6L V6 Gasoline","3600 cc",310,210,7,46600,"Petrol",7,360,"cc",3600
+"Audi","TT COUPE","I4","1,984 cc",248,250,5.3,49000,"Petrol",2,400,"cc",1984
+"Chevrolet","Silverado 1500 RST","5.3L V8 Gasoline","5300 cc",355,180,7.1,50895,"Petrol",6,519,"cc",5300
+"Nissan","NV350 Caravan","2.5L Inline-4 Diesel","2488 cc",129,155,12.5,28000,"Diesel",8,356,"cc",2488
+"Gmc","Sierra 3500HD AT4","6.6L V8 engine","6,600 cc",401,170,7.7,72000,"Petrol",5,629,"cc",6600
+"Nissan","Datsun 240Z","2.4L Inline-6","2393 cc",151,210,8,45000,"Petrol",2,198,"cc",2393
+"Aston Martin","DBX","V8","3,996 cc",542,291,4.5,189000,"Petrol",5,700,"cc",3996
+"Lamborghini","HURACAN EVO RWD SPYDER","V10","5,204 cc",610,325,3.3,273000,"Petrol",2,600,"cc",5204
+"Volkswagen","Multivan","Plug-in Hybrid / Diesel I4","1395 cc / 1968 cc",184,190,9.4,50000,"Petrol, Hybrid",7,350,"cc",1681.5
+"Chevrolet","Spark LS","1.4L Inline-4 Gasoline","1400 cc",98,180,10.9,14395,"Petrol",5,127,"cc",1400
+"Mercedes","BENZ A-CLASS A 45 S","I4","1,991 cc",416,250,3.9,53000,"Petrol",5,500,"cc",1991
+"Gmc","Canyon AT4","2.7L Turbo 4-cylinder","2700 cc",310,190,7.5,43900,"Petrol",5,583,"cc",2700
+"Nissan","Qashqai e-Power","1.5L Hybrid","1497 cc",187,200,7.5,40000,"Hybrid",5,330,"cc",1497
+"Bmw","116D","I3","1,496 cc",116,200,10.3,30000,"Diesel",5,280,"cc",1496
+"Gmc","Sierra 1500 Denali Ultimate","6.2L V8 engine","6,162 cc",420,200,5.8,80000,"Petrol",5,624,"cc",6162
+"Nissan","Note","1.2L Inline-3 Hybrid","1198 cc",109,170,11.5,16000,"Hybrid",5,150,"cc",1198
+"Peugeot","3008","Inline-4","1,598 cc",180,210,7.5,32000,"Petrol",5,400,"cc",1598
+"Peugeot","e-2008 GT","Electric Motor","50 kWh",136,200,8.5,40000,"Electric",5,260,"kWh",50
+"Nissan","Gloria Gran Turismo","3.0L V6 Turbo","2960 cc",255,220,6.5,50000,"Petrol",5,340,"cc",2960
+"Jaguar Land Rover","Jaguar XF Sportbrake","I4 Petrol / V6 Petrol","1999 cc I4 / 2995 cc V6",250,250,6.5,60000,"Petrol",5,400,"cc",1251
+"Mazda","RX-7 Spirit R","1.3L Inline-2 (Wankel)","1,308 cc",280,250,5.5,37500,"Petrol",2,290,"cc",1308
+"Cadillac","CT4-V","2.7L Turbo Inline-4 Gasoline","2700 cc",325,260,4.9,46595,"Petrol",5,500,"cc",2700
+"Volkswagen","T-Roc Cabriolet","1.0L I3 Turbo / 1.5L I4 Turbo","999 cc / 1498 cc",132.5,205,9.6,35000,"Petrol",4,250,"cc",1248.5
+"Cadillac","CT5","2.0L Turbo Inline-4 Gasoline","2000 cc",237,240,6.6,38195,"Petrol",5,350,"cc",2000
+"Rolls Royce","DAWN CONVERTIBLE","V12","6,592 cc",624,250,4.9,380000,"Petrol",4,870,"cc",6592
+"Nissan","Cedric Special Edition","3.0L V6","2960 cc",250,225,8.5,60000,"Petrol",5,330,"cc",2960
+"Nissan","NV2500","4.0L V6","3954 cc",261,160,10,36000,"Petrol",2,385,"cc",3954
+"Audi","AUDI R8 Gt","V10","5,204 cc",602,320,3.6,253290,"Petrol",2,560,"cc",5204
+"Bmw","120D EFFICIENTDYNAMICS","I4","1,995 cc",163,225,7.7,39000,"Diesel",5,400,"cc",1995
+"Nissan","NV3500","5.6L V8","5552 cc",375,170,9,42000,"Petrol",2,525,"cc",5552
+"Chevrolet","Spark Activ","1.4L Inline-4 Gasoline","1400 cc",98,180,11,17595,"Petrol",5,127,"cc",1400
+"Hyundai","IONIQ 5","ELECTRIC MOTOR","72.6 kWh",225,185,7.4,41000,"Electric",5,350,"kWh",72.6
+"Rolls Royce","GHOST COUPE","V12","6,592 cc",591,250,4.8,340000,"Petrol",4,850,"cc",6592
+"Kia","Seltos SX Turbo","1.6L Turbocharged 4-Cylinder","1591 cc",175,210,7.5,32000,"Petrol",5,264,"cc",1591
+"Volkswagen","ID.3","Electric","58 - 77 kWh",204,160,7.3,35000,"Electric",5,310,"kWh",67.5
+"Tata Motors","Tigor EV","Permanent Magnet Synchronous","26 kWh",74,120,5.7,14500,"Electric",5,114,"kWh",26
+"Volkswagen","ID.3 GTX","Electric","77 kWh",299,180,6.2,45000,"Electric",5,310,"kWh",77
+"Tata Motors","Safari","2.0L Kryotec Turbocharged Diesel","1956 cc",168,180,11,25500,"Diesel",7,350,"cc",1956
+"Ferrari","812 GTS","V12","6496 cc",789,340,2.9,350000,"Petrol",2,718,"cc",6496
+"Lamborghini","AVENTADOR SVJ XAGO","V12","6,498 cc",759,350,2.9,603000,"Petrol",2,720,"cc",6498
+"Jaguar Land Rover","Jaguar F-Type P300 Coupe","I4 Petrol","1999 cc I4",300,250,5.5,60000,"Petrol",2,400,"cc",1001.5
+"Gmc","Terrain","1.5L Turbo 4-cylinder","1500 cc",175,190,9.5,29900,"Petrol",5,275,"cc",1500
+"Volkswagen","Jetta GLI 35th","2.0L I4 Turbo","1984 cc",228,250,6.5,31000,"Petrol",5,350,"cc",1984
+"Porsche","Panamera 4 Executive","2.9L V6 Twin Turbo","2894 cc",330,270,5.6,95000,"Petrol",4,450,"cc",2894
+"Jaguar Land Rover","Jaguar F-Type P450 AWD","V8 Petrol","5000 cc V8",450,290,4,90000,"Petrol",2,600,"cc",2504
+"Bmw","430i COUPE","I4","1,998 cc",255,250,5.8,48000,"Petrol",4,400,"cc",1998
+"Bmw","M850i DRIVE COUPE","V8","4,935 cc",523,285,3.7,108000,"Petrol",4,750,"cc",4935
+"Nissan","Infiniti Q45*","4.5L V8","4494 cc",340,240,6.2,50000,"Petrol",5,450,"cc",4494
+"Peugeot","Partner","Diesel I4","1,560 cc",75,160,12,22500,"Diesel",5,200,"cc",1560
+"Peugeot","3008 GT Hybrid","Hybrid I4","1,598 cc petrol + Electric Motor",300,235,6,45000,"Hybrid",5,400,"cc",1598
+"Volkswagen","Arteon 4MOTION","2.0L Turbo I4","1984 cc",255,250,5.6,48000,"Petrol",5,350,"cc",1984
+"Chevrolet","Corvette","6.2L V8 Gasoline","6200 cc",495,312,3,65895,"Petrol",2,637,"cc",6200
+"Tata Motors","Altroz CNG","1.2L Revotron Bi-Fuel","1199 cc",86,165,12,11800,"CNG/Petrol",5,113,"cc",1199
+"Mazda","Revue","1.3L Inline-4","1,300 cc",75,130,15.5,11000,"Petrol",5,110,"cc",1300
+"Ford","Transit Connect","Inline-4 Gasoline Engine","2,000 cc",162,175,10.5,29365,"Petrol",4.5,200,"cc",2000
+"Mitsubishi","Galant Fortis","2.0L MIVEC","2,000 cc",154,200,10,20000,"Petrol",5,200,"cc",2000
+"Cadillac","XT5","3.6L V6 Gasoline","3600 cc",310,210,6.5,44195,"Petrol",5,366,"cc",3600
+"Kia","Sorento SX Prestige","2.5L Hybrid Turbocharged 4-Cylinder","1591 cc",227,200,7.9,48000,"Hybrid",7,352,"cc",1591
+"Lamborghini","AVENTADOR SVJ","V12","6,498 cc",759,350,2.8,518000,"Petrol",2,720,"cc",6498
+"Gmc","Sierra EV Denali","Electric motors with advanced AWD","200 kWh",754,170,4.5,108700,"Electric",5,1064,"kWh",200
+"Nissan","GT-R Egoist","3.8L Twin-Turbo V6","3799 cc",565,315,2.8,220000,"Petrol",2,637,"cc",3799
+"Volkswagen","Arteon","2.0L Turbo I4","1984 cc",215,250,5.6,46000,"Petrol",5,350,"cc",1984
+"Volkswagen","Polo GTI Clubsport","2.0L I4 Turbo","1984 cc",300,240,6.7,30000,"Petrol",5,320,"cc",1984
+"Mitsubishi","Outlander SE","2.5L 4-Cylinder","2,500 cc",181,190,9.5,30500,"Petrol",7,245,"cc",2500
+"Nissan","Gloria","2.5L V6","2498 cc",210,210,8.6,30000,"Petrol",5,250,"cc",2498
+"Mitsubishi","eK Space","0.7L 3-Cylinder","660 cc",52,130,15,11000,"Petrol",4,60,"cc",660
+"Volkswagen","Up!","Electric","32.3 kWh",82,160,13,15000,"Petrol",4,95,"kWh",32.3
+"Gmc","Yukon XL","6.2L V8 Gasoline","6200 cc",420,200,6.9,61100,"Petrol",8,624,"cc",6200
+"Volkswagen","Lupo","1.4L I3 Gas / 1.2L Diesel I3","1390 cc / 1199 cc",67.5,170,14.3,15000,"Petrol",4,120,"cc",1294.5
+"Jaguar Land Rover","Jaguar F-Type V8 R","V8 Petrol","5000 cc V8",550,300,3.9,1e+05,"Petrol",2,680,"cc",2504
+"Nissan","X-Trail Platinum Edition","1.5L Turbo Hybrid","1497 cc",204,190,8,46000,"Hybrid",5,305,"cc",1497
+"Nissan","370Z NISMO","3.7L V6","3696 cc",350,250,5.2,45790,"Petrol",2,374,"cc",3696
+"Mercedes","BENZ E-CLASS E 450","V6","2,996 cc",362,250,5.2,62000,"Petrol",5,500,"cc",2996
+"Nissan","FRONTIER","V6","3,799 cc",310,180,6.8,30000,"Petrol",5,381,"cc",3799
+"Volkswagen","Up! Cabriolet","1.0L I3 Turbo","999 cc",98.5,160,12.4,18000,"Petrol",4,95,"cc",999
+"Nissan","Terrano Regulus","3.3L V6","3275 cc",170,175,10,28000,"Petrol",5,290,"cc",3275
+"Peugeot","e-208","Electric Motor","50 kWh",136,150,8.1,35000,"Electric",5,260,"kWh",50
+"Nissan","Avenir","2.0L Inline-4","1998 cc",140,180,9.8,20000,"Petrol",5,186,"cc",1998
+"Ford","Escape Plug-in Hybrid (2024)","I4 Hybrid","2,500 cc petrol + Electric Motor",221,190,7.5,38000,"Hybrid",5,210,"cc",2500
+"Audi","RS6 AVANT","V8","3,993 cc",591,305,3.6,109000,"Petrol",5,800,"cc",3993
+"Mitsubishi","Triton (L200)","2.4L Diesel Turbo","2,400 cc",181,177,10.5,30000,"Diesel",5,430,"cc",2400
+"Mitsubishi","Triton Athlete","2.4L Diesel Turbo","2,400 cc",181,177,10.5,31000,"Diesel",5,430,"cc",2400
+"Chevrolet","Trax LT","1.2L Turbo Inline-3 Gasoline","1200 cc",137,200,9.2,24100,"Petrol",5,220,"cc",1200
+"Tesla","Model Y Long Range","Dual Electric Motors (AWD)","82 kWh",384,217,4.8,50490,"Electric",5,559,"kWh",82
+"Kia","Soul EX","2.0L 4-Cylinder","1999 cc",147,190,9.5,22000,"Petrol",5,179,"cc",1999
+"Toyota","LAND CRUISER 300","3.3L,V6,TWIN TURBO DIESEL","3,346 cc",305,210,6.8,58500,"Petrol/Diesel",7,650,"cc",3346
+"Toyota","ALPHARD EXECUTIVE LOUNGE","2.5L,INLINE-4,HYBRID,OR 3.5L,V6","HYBRID2,494 cc,V63,456 cc",296,180,8.5,60000,"Petrol",7,400,"cc",2975
+"Gmc","Sierra 1500 Pro","4.3L V6 engine","4,300 cc",285,180,7.5,37700,"Petrol",3,413,"cc",4300
+"Ford","F-150 Platinum","Turbocharged V6","3,500 cc",400,180,6.5,64695,"Petrol",5,678,"cc",3500
+"Acura","ILX Technology Plus","Inline-4","2,400 cc",201,200,6.6,28000,"Petrol",5,180,"cc",2400
+"Kia","Niro EX","1.6L 4-Cylinder Hybrid","1591 cc",139,180,10.5,30000,"Hybrid",5,265,"cc",1591
+"Toyota","CROWN","HYBRID","2,494 cc",236,200,7.6,38400,"Hybrid",5,400,"cc",2494
+"Porsche","Panamera 4 E-Hybrid","2.9L Twin-Turbo V6 + Electric Motor","2894 cc",462,280,4.4,113300,"Hybrid",4,700,"cc",2894
+"Rolls Royce","WRAITH EAGLE VIII","V12","6,592 cc",623,250,4.5,349000,"Petrol",4,800,"cc",6592
+"Peugeot","508 PSE","Hybrid I4","1,598 cc petrol + Electric Motor",360,250,5.2,60000,"Hybrid",5,520,"cc",1598
+"Toyota","PRIUS","I4","1,798 cc",121,180,10.5,26700,"Hybrid",5,142,"cc",1798
+"Ford","Puma","Turbocharged Inline-3","1,000 cc",123,191,9.6,28000,"Petrol",5,200,"cc",1000
+"Nissan","Infiniti QX55*","2.0L VC-Turbo Inline-4","1997 cc",268,230,6.5,50000,"Petrol",5,380,"cc",1997
+"Tata Motors","Indigo GLX","1.4L MPFI Petrol","1396 cc",85,160,15,7200,"Petrol",5,115,"cc",1396
+"Peugeot","308 PSE","Hybrid I4","1,598 cc petrol + Electric Motor",360,250,5,55000,"Hybrid",5,520,"cc",1598
+"Gmc","Sierra 2500HD Denali Black Edition","6.6L V8 engine","6,600 cc",401,170,7.5,75000,"Petrol",5,629,"cc",6600
+"Gmc","Yukon XL Denali Reserve","6.2L V8 engine","6,162 cc",420,210,6,82000,"Petrol",7,624,"cc",6162
+"Porsche","Macan S","2.9L Twin-Turbo V6","2894 cc",375,259,4.6,70400,"Petrol",5,520,"cc",2894
+"Ford","Escape Hybrid","2.5L Inline-4 + Electric","2,500 cc",200,180,7.7,33000,"Hybrid",5,210,"cc",2500
+"Audi","Q7","V6","2,995 cc",335,250,6.3,60000,"Petrol",7,600,"cc",2995
+"Tesla","Cybertruck","Tri Electric Motors","200 kWh",800,209,2.9,69900,"Electric",6,1355,"kWh",200
+"Porsche","Panamera 4 Sport Turismo","2.9L Twin-Turbo V6","2894 cc",325,265,5.5,101400,"Petrol",4,450,"cc",2894
+"Kia","Soul GT Designer Edition","2.0L 4-Cylinder","1999 cc",147,190,9.5,23000,"Petrol",5,179,"cc",1999
+"Honda","CIVIC","I4","1,996 cc",158,200,8.5,20400,"Petrol",5,400,"cc",1996
