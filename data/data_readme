@@ -1,0 +1,33 @@
+Ok semi final notes list of all the shit i did
+The file that contains the data cleaning and the data split is called clean4sorry.R
+I have a habit of creating new files when the old ones get messy so I am planning on trashing the other files that I wrote, but first I want to clean them all out and make sure I am not missing anything. 
+
+Load the Dataset:
+Self-explanatory
+
+
+
+Part 1: Early cleaning:
+Adjust the column names for cleaned_cars
+Standardize the column names: change them all into snake_case
+Rename the column “performance_0_100_km_h” to “performance”
+Adjust the column names for raw_cars: snake_case
+Remove duplicate rows from cleaned_cars
+4 duplicates were removed
+Part 2: Checking Data
+Categorical Columns: Variations
+Company Names
+Four issues were found in the company names. There were duplicate categories for Nissan, Toyota, Kia, and Volvo that were differentiated by capitalization. To fix this, I changed all company names to title case. 
+Fuel Types
+I just realized I did not come back to this. Honestly though, I don’t think there was much I could do to clean this part considering how it is formatted.
+Numeric Columns: Units, Strange Entries, Ranges, Outliers
+cc_battery_capacity
+horse_power
+total_speed
+performance
+cars_prices
+torque
+seats
+Units
+Confirm that the numeric categories (except seats) contains the correct units
+Cc_battery_capacity: measured in both cc and in 

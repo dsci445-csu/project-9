@@ -14,4 +14,4 @@ Fuel Types <chr>
 Seats <chr>
 Torque <chr>
 new names: clean_data
-company_names, cars_names, engines, cc_battery_capacity, horse_power, total_speed, performance_0_100_km_h, cars_prices, fuel_types, seats, torque
+company_names, cars_names, engines, cc_battery_capacity, horse_power, total_speed, performance_0_100_km_h, cars_prices, fuel_types, seats, torqueA
