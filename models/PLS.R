@@ -14,8 +14,8 @@ library(pls)
 set.seed(445)
 
 # Data Prep
-train <- read.csv("data/processed/train_data.csv", fileEncoding =  "latin1")
-test <- read.csv("data/processed/test_data.csv", fileEncoding =  "latin1")
+train <- read.csv("data/processed 2/train_data.csv", fileEncoding = "latin1")
+test <- read.csv("data/processed 2/test_data.csv", fileEncoding = "latin1")
 
 predictors <- c("company_names", "fuel_types", "capacity_unit",
                 "horse_power", "total_speed", "performance",
@@ -80,10 +80,21 @@ cvRMSE <- sqrt(plsCV[bestComp])
 testMSE <- mean((yTest - plsPred)^2)
 testRMSE <- sqrt(testMSE)
 
-bestComp
-cvRMSE
-testMSE
-testRMSE
+cat("\n========================\n")
+cat("PLS RESULTS\n")
+cat("========================\n")
+
+cat("\nBest Components:\n")
+print(bestComp)
+
+cat("\nCV RMSE:\n")
+print(cvRMSE)
+
+cat("\nTest MSE:\n")
+print(testMSE)
+
+cat("\nTest RMSE:\n")
+print(testRMSE)
 
 if (bestComp == maxComp) {
   cat("Note: PLS selected all available componets.\n")

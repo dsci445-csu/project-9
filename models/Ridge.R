@@ -14,8 +14,8 @@ library(glmnet)
 set.seed(445)
 
 # Data Prep
-train <- read.csv("data/processed/train_data.csv", fileEncoding =  "latin1")
-test <- read.csv("data/processed/test_data.csv", fileEncoding =  "latin1")
+train <- read.csv("data/processed 2/train_data.csv", fileEncoding = "latin1")
+test <- read.csv("data/processed 2/test_data.csv", fileEncoding = "latin1")
 
 predictors <- c("company_names", "fuel_types", "capacity_unit",
                 "horse_power", "total_speed", "performance",
@@ -79,9 +79,20 @@ cvRMSE <- sqrt(min(ridgeCV$cvm))
 testMSE <- mean((yTest - ridgePred)^2)
 testRMSE <- sqrt(testMSE)
 
-bestLambda
-cvRMSE
-testMSE
-testRMSE
+cat("\n========================\n")
+cat("RIDGE REGRESSION RESULTS\n")
+cat("========================\n")
+
+cat("\nBest Lambda:\n")
+print(bestLambda)
+
+cat("\nCV RMSE:\n")
+print(cvRMSE)
+
+cat("\nTest MSE:\n")
+print(testMSE)
+
+cat("\nTest RMSE:\n")
+print(testRMSE)
 
 plot(ridgeCV)

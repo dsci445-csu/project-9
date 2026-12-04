@@ -171,4 +171,4 @@ We will update the repository as we complete the data cleaning, exploratory anal
 - [DSCI 445 Course Website](https://dsci445-csu.github.io/)
 - [DSCI 445 Project Requirements](https://dsci445-csu.github.io/project/)
 - [Colorado State University](https://www.colostate.edu/)
-- [Used Car Price Prediction Challenge](https://www.kaggle.com/competitions/used-car-price-prediction-challenge/data?utm_source=chatgpt.com)
+- [Used Car Price Prediction Challenge](https://www.kaggle.com/competitions/used-car-price-prediction-challenge/data)
