@@ -511,19 +511,20 @@ nrow(test_data) / nrow(cleaned_cars)
 # write the final data
 write.csv(
   train_data,
-  "data/processed/train_data.csv",
+  "data/processed 2/train_data.csv",
   row.names = FALSE
 )
 
 write.csv(
   test_data,
-  "data/processed/test_data.csv",
+  "data/processed 2/test_data.csv",
   row.names = FALSE
 )
 
 # also write the cleaned (nonsplit) data
 write.csv(
   cleaned_cars,
-  "data/processed/cleaned_cars.csv",
+  "data/processed 2/cleaned_cars.csv",
   row.names = FALSE
 )
+
