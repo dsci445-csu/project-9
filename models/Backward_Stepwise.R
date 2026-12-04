@@ -1,6 +1,6 @@
 library(leaps)
-train <- read.csv("data/processed/train_data.csv", fileEncoding = "latin1")
-test <- read.csv("data/processed/test_data.csv", fileEncoding = "latin1")
+train <- read.csv("data/processed 2/train_data.csv", fileEncoding = "latin1")
+test <- read.csv("data/processed 2/test_data.csv", fileEncoding = "latin1")
 predictors <- c("company_names", "fuel_types", "capacity_unit",
                 "horse_power", "total_speed", "performance",
                 "seats", "torque", "capacity_value")
