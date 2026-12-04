@@ -47,29 +47,41 @@ We compare eight methods: linear regression, best subset selection, forward step
 
 The dataset contains vehicle listings with price information and a collection of vehicle specifications. The original dataset contains 1,218 observations and 11 variables. The response variable is `cars_prices`, which represents the listed price of a vehicle. The nine predictors used in the modeling process are:
 
-- `company_names`: vehicle manufacturer
-- `fuel_types`: vehicle fuel type
-- `capacity_unit`: unit associated with the vehicle's capacity measurement
-- `horse_power`: engine horsepower
-- `total_speed`: vehicle top speed
-- `performance`: acceleration performance, measured as the time from 0 to 100 km/h
-- `seats`: seating capacity
-- `torque`: vehicle torque
-- `capacity_value`: numeric capacity measurement
+- `Company Names`: the manufacturer or brand of the car
+- `Cars Names`: the specific name or series of the car
+- `Engines`: information on engine specifications
+- `CC/Battery Capacity`: engine displacement in cupic centimeters or battery capacity for electric cars
+- `HorsePower`: the power ouput of the car's engine or motor
+- `Total Speed`: the maximum speed the car can achieve
+- `Performance(0 - 100 )KM/H`: the time it takes for the car to accelerate from 0 to 100km/h (measured in seconds)
+- `Cars Prices`: the car's price listed in USD
+- `Fuel Types`: specifies whether the car uses petrol, diesel, electric, or hybrid systems
+- `Seats`: the number of passengers the car can accommodate
+- `Torque`: the rotational force the engine generates
 
-The predictors include both categorical and numerical variables. Manufacturer, fuel type, and capacity unit are categorical. The remaining predictors are numerical.
+The raw dataset contains only categorical data, despite the majority being measured as quantitative data. This was taken into consideration during the data cleaning portion of the project.
 
-[TEAM NOTE: Add the dataset source and a brief description of where it was collected. Confirm whether the original dataset size and variable descriptions above match the final data documentation.]
+Dataset is sourced from Kaggle.com and compiled by Abdul Malik.
+Citation: @misc{abdul_malik_2025,
+	title={Cars Datasets (2025)},
+	url={https://www.kaggle.com/dsv/12502275},
+	DOI={10.34740/KAGGLE/DSV/12502275},
+	publisher={Kaggle},
+	author={Abdul Malik},
+	year={2025}
+}
 
 ## Data Cleaning
 
-The raw data required cleaning before it could be used for modeling. The cleaning process included standardizing variable names and manufacturer labels, removing duplicate observations, correcting inconsistent entries, and converting several specification columns to numeric values. Some variables contained ranges or descriptive text rather than a single numeric value. Where appropriate, ranges were converted to their averages so that the variables could be used in statistical models. The capacity information was separated into a numeric value and a unit indicator.
+The raw data required cleaning before it could be used for modeling. The cleaning process included standardizing all variable names as well as manufactorer labels, removing four duplicate observations, correcting inconsistent entries, and converting several specification columns to numeric values. Some variables contained ranges or descriptive text rather than a single numeric value. Where appropriate, ranges were converted to their averages so that the variables could be used in statistical models. The capacity information (CC/Battery Capcity) was separated into a numeric value and a unit indicator.
 
-Rows with missing values were excluded from the modeling dataset. The resulting data were divided into training and test sets using a 75/25 split with a random seed of 445. The final split contains 903 training observations and 301 test observations.
+There were 10 rows with missing values that were excluded from the modeling dataset. The resulting data were divided into training and test sets using a 75/25 split with a random seed of 445. The final split contains 903 training observations and 301 test observations.
 
 One data-cleaning limitation concerns hybrid vehicles. For five hybrid observations, engine displacement measured in cubic centimeters and battery capacity measured in kilowatt-hours were combined into a single capacity value. Because these units measure different things, averaging them does not produce a directly interpretable measure of vehicle capacity. The dataset retains a separate capacity-unit variable, but this does not fully resolve the comparability issue. This limitation should be considered when interpreting the capacity coefficient and the models' predictions.
 
 [TEAM NOTE: Confirm the exact number of observations removed during duplicate removal and missing-value handling. Also confirm that the 903/301 split was generated from the final cleaned dataset and that the cleaning script's output paths point to the same `data/processed 2/` files used by the modeling scripts.]
+[Halle: 4 duplicates were removed and 10 NA rows were removed. 
+       "the cleaning script's output paths point to the same `data/processed 2/` files used by the modeling scripts." Yep!! Looks good.]
 
 ## Exploratory Data Analysis
 
