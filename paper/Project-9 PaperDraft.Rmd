@@ -81,7 +81,7 @@ One data-cleaning limitation concerns hybrid vehicles. For five hybrid observati
 
 [TEAM NOTE: Confirm the exact number of observations removed during duplicate removal and missing-value handling. Also confirm that the 903/301 split was generated from the final cleaned dataset and that the cleaning script's output paths point to the same `data/processed 2/` files used by the modeling scripts.]
 [Halle: 4 duplicates were removed and 10 NA rows were removed. 
-       "the cleaning script's output paths point to the same `data/processed 2/` files used by the modeling scripts." Yep!! Looks good.]
+       "the cleaning script's output paths point to the same `data/processed 2/` files used by the modeling scripts." Yep!! Looks good. ]
 
 ## Exploratory Data Analysis
 
