@@ -520,3 +520,10 @@ write.csv(
   "data/processed/test_data.csv",
   row.names = FALSE
 )
+
+# also write the cleaned (nonsplit) data
+write.csv(
+  cleaned_cars,
+  "data/processed/cleaned_cars.csv",
+  row.names = FALSE
+)
