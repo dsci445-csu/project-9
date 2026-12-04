@@ -61,9 +61,18 @@ lm_fit <- lm(
 
 # 10-fold CV
 
+set.seed(445)
+
+foldID <- sample(rep(1:10, length.out = nrow(train)))
+
+index <- lapply(1:10, function(i) {
+  which(foldID != i)
+})
+
 ctrl <- trainControl(
   method = "cv",
-  number = 10
+  number = 10,
+  index = index
 )
 
 cv_fit <- train(

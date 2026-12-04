@@ -1,0 +1,253 @@
+---
+title: "Predicting Vehicle Prices Using Statistical Learning Methods"
+author:
+  - "Harrison Eaton"
+  - "Halle Hablutzel"
+  - "Abdul Alenazi"
+  - "Joey Huggins"
+date: "December 2026"
+output:
+  pdf_document:
+    toc: false
+    number_sections: true
+  html_document:
+    toc: true
+    number_sections: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  message = FALSE,
+  warning = FALSE
+)
+
+# Load packages used for tables and figures, if needed.
+# install.packages(c("knitr", "kableExtra"))
+library(knitr)
+```
+
+# Abstract
+
+This project compares eight statistical learning methods for predicting vehicle prices from vehicle specifications and performance characteristics. The methods include linear regression, best subset selection, forward stepwise selection, backward stepwise selection, ridge regression, lasso regression, principal components regression (PCR), and partial least squares (PLS). The dataset contains vehicle information such as manufacturer, fuel type, horsepower, top speed, acceleration performance, seating capacity, torque, and engine or battery capacity. The data were divided into training and test sets, and cross-validation was used during model fitting and selection. Final model performance was compared using root mean squared error (RMSE) on a common held-out test set. Ridge regression achieved the lowest test RMSE at approximately $407,757, followed by lasso regression at approximately $409,873. These results suggest that regularization methods provided the strongest predictive performance among the methods considered. [TEAM NOTE: Update this abstract after the final data description and discussion are confirmed.]
+
+# Introduction
+
+Vehicle prices vary considerably across manufacturers, vehicle classes, and performance levels. Specifications such as horsepower, torque, engine capacity, fuel type, and acceleration may help explain these differences, but it is not immediately clear which characteristics provide the most useful information for predicting price. Statistical learning methods offer several ways to model these relationships, ranging from ordinary linear regression to variable selection and regularization techniques.
+
+The goal of this project is to compare several statistical learning methods and determine which provides the most accurate predictions of vehicle prices using vehicle specifications and performance characteristics. The research question is:
+
+**Which statistical learning method provides the most accurate predictions of vehicle prices using vehicle specifications and performance characteristics?**
+
+We compare eight methods: linear regression, best subset selection, forward stepwise selection, backward stepwise selection, ridge regression, lasso regression, principal components regression, and partial least squares. We evaluate the methods using cross-validation during model development and use a separate test set to compare their final predictive performance.
+
+# Data and Preprocessing
+
+## Dataset
+
+The dataset contains vehicle listings with price information and a collection of vehicle specifications. The original dataset contains 1,218 observations and 11 variables. The response variable is `cars_prices`, which represents the listed price of a vehicle. The nine predictors used in the modeling process are:
+
+- `company_names`: vehicle manufacturer
+- `fuel_types`: vehicle fuel type
+- `capacity_unit`: unit associated with the vehicle's capacity measurement
+- `horse_power`: engine horsepower
+- `total_speed`: vehicle top speed
+- `performance`: acceleration performance, measured as the time from 0 to 100 km/h
+- `seats`: seating capacity
+- `torque`: vehicle torque
+- `capacity_value`: numeric capacity measurement
+
+The predictors include both categorical and numerical variables. Manufacturer, fuel type, and capacity unit are categorical. The remaining predictors are numerical.
+
+[TEAM NOTE: Add the dataset source and a brief description of where it was collected. Confirm whether the original dataset size and variable descriptions above match the final data documentation.]
+
+## Data Cleaning
+
+The raw data required cleaning before it could be used for modeling. The cleaning process included standardizing variable names and manufacturer labels, removing duplicate observations, correcting inconsistent entries, and converting several specification columns to numeric values. Some variables contained ranges or descriptive text rather than a single numeric value. Where appropriate, ranges were converted to their averages so that the variables could be used in statistical models. The capacity information was separated into a numeric value and a unit indicator.
+
+Rows with missing values were excluded from the modeling dataset. The resulting data were divided into training and test sets using a 75/25 split with a random seed of 445. The final split contains 903 training observations and 301 test observations.
+
+One data-cleaning limitation concerns hybrid vehicles. For five hybrid observations, engine displacement measured in cubic centimeters and battery capacity measured in kilowatt-hours were combined into a single capacity value. Because these units measure different things, averaging them does not produce a directly interpretable measure of vehicle capacity. The dataset retains a separate capacity-unit variable, but this does not fully resolve the comparability issue. This limitation should be considered when interpreting the capacity coefficient and the models' predictions.
+
+[TEAM NOTE: Confirm the exact number of observations removed during duplicate removal and missing-value handling. Also confirm that the 903/301 split was generated from the final cleaned dataset and that the cleaning script's output paths point to the same `data/processed 2/` files used by the modeling scripts.]
+
+## Exploratory Data Analysis
+
+[TEAM NOTE: Insert the final EDA figures and summarize the patterns visible in them. At minimum, consider including the distribution of vehicle prices, price by manufacturer, relationships between price and numerical predictors, and a correlation plot for numerical variables. Describe only patterns that are supported by the final figures.]
+
+The exploratory analysis should help describe the range and distribution of vehicle prices and show how price varies across manufacturers and vehicle specifications. It can also identify skewness, unusual observations, and relationships among predictors that may affect model fitting.
+
+# Statistical Learning Methods
+
+We evaluated eight statistical learning methods. Each method used the same response variable and the same nine candidate predictors. Categorical predictors were converted to factors or indicator variables as required by the modeling method. In the modeling scripts, categorical levels with fewer than 10 observations in the training data were grouped into an "Other" category to reduce problems caused by rare levels. The test data were processed using the levels established from the training data.
+
+## Linear Regression
+
+Linear regression models vehicle price as a linear combination of the available predictors. It provides a baseline for comparison and estimates the association between each predictor and vehicle price while holding the other predictors constant. Categorical variables are represented using indicator variables.
+
+## Best Subset Selection
+
+Best subset selection evaluates possible combinations of predictors and identifies the subset that performs best according to the model-selection criterion used in the analysis. This approach can produce a more compact model by excluding predictors that do not improve the selected criterion.
+
+## Forward Stepwise Selection
+
+Forward stepwise selection begins with an intercept-only model and adds predictors one at a time. At each step, the predictor that provides the greatest improvement according to the selection criterion is added. The process continues until the selected model size is reached.
+
+## Backward Stepwise Selection
+
+Backward stepwise selection begins with a model containing all candidate predictors and removes predictors sequentially. At each step, the variable whose removal is most favorable under the selection criterion is eliminated. The final model is selected from the sequence of models.
+
+## Ridge Regression
+
+Ridge regression is a regularized linear regression method that adds a penalty to the sum of squared coefficient estimates. The penalty shrinks coefficients toward zero, which can reduce variance and help address multicollinearity. Ridge regression generally retains all predictors, although their estimated coefficients may become smaller.
+
+## Lasso Regression
+
+Lasso regression also uses a penalty on the coefficient estimates, but its penalty can shrink some coefficients exactly to zero. As a result, lasso can perform variable selection while controlling model complexity. The penalty parameter determines the amount of shrinkage.
+
+## Principal Components Regression
+
+Principal components regression first transforms the predictor variables into a smaller set of uncorrelated principal components. A regression model is then fit using a selected number of these components. The number of components controls the complexity of the model and the amount of predictor information retained.
+
+## Partial Least Squares
+
+Partial least squares constructs components using both the predictors and their relationship with the response variable. Unlike PCR, which selects components based only on variation in the predictors, PLS creates components intended to explain variation relevant to predicting vehicle price.
+
+# Model Evaluation
+
+## Cross-Validation
+
+Ten-fold cross-validation was used during model development and selection. In this procedure, the training data are divided into ten groups. Models are fit using nine groups and evaluated on the remaining group, repeating the process until each group has served as the validation set.
+
+Cross-validation RMSE was recorded for each method as a supplementary measure of model performance. However, the modeling scripts use different implementations and calculation conventions for cross-validation across some methods. For that reason, the cross-validation RMSE values should not be interpreted as a perfectly standardized comparison across all eight methods.
+
+## Test-Set Evaluation
+
+The final comparison uses the same held-out test set of 301 observations for every method. This provides a common basis for comparing predictions on observations that were not used to fit the models.
+
+We use mean squared error (MSE) and root mean squared error (RMSE) to evaluate test-set predictions. MSE is the average squared difference between observed and predicted prices:
+
+\[
+\text{MSE} = \frac{1}{n}\sum_{i=1}^{n}(y_i-\hat{y}_i)^2
+\]
+
+RMSE is the square root of MSE:
+
+\[
+\text{RMSE} = \sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat{y}_i)^2}
+\]
+
+Because RMSE is expressed in the same units as the response variable, it can be interpreted as a measure of the typical size of prediction errors, with greater weight placed on larger errors. Lower test RMSE indicates better predictive performance on the held-out data.
+
+# Results
+
+## Model Comparison
+
+Table 1 summarizes the cross-validation and test-set results for all eight methods. Models are ranked by test RMSE because all methods were evaluated on the same held-out test observations.
+
+```{r model-comparison}
+results <- data.frame(
+  Model = c(
+    "Ridge Regression",
+    "Lasso Regression",
+    "Partial Least Squares",
+    "Principal Components Regression",
+    "Linear Regression",
+    "Best Subset",
+    "Backward Stepwise",
+    "Forward Stepwise"
+  ),
+  CV_RMSE = c(
+    622473.8,
+    622290.8,
+    623584.3,
+    623617.1,
+    491320.0,
+    621272.6,
+    622105.2,
+    622639.8
+  ),
+  Test_MSE = c(
+    166265636625,
+    167995426008,
+    172590131815,
+    172825196122,
+    172825196122,
+    175332537854,
+    175332537854,
+    177756218347
+  ),
+  Test_RMSE = c(
+    407756.8,
+    409872.5,
+    415439.7,
+    415722.5,
+    415722.5,
+    418727.3,
+    418727.3,
+    421611.5
+  )
+)
+
+kable(
+  results,
+  caption = "Model performance comparison. Models are ranked by test RMSE.",
+  col.names = c("Model", "CV RMSE", "Test MSE", "Test RMSE"),
+  digits = 1,
+  format.args = list(big.mark = ",")
+)
+```
+
+Ridge regression achieved the lowest test RMSE, approximately $407,757, making it the best-performing method in this comparison. Lasso regression ranked second with a test RMSE of approximately $409,873. The difference between the two methods was about $2,116, or roughly 0.5% of the ridge model's test RMSE.
+
+Partial least squares, principal components regression, and linear regression produced relatively similar test RMSE values, ranging from approximately $415,440 to $415,723. Best subset and backward stepwise selection also produced identical test-set results, with RMSE values of approximately $418,727. Forward stepwise selection had the highest test RMSE at approximately $421,612.
+
+Overall, the regularization methods performed best on the held-out test set. However, the difference between ridge and lasso was relatively small, so the results do not indicate an overwhelming advantage for ridge regression.
+
+## Model-Specific Findings
+
+The best subset and backward stepwise procedures selected the same six terms: horsepower, acceleration performance, torque, capacity value, a Porsche manufacturer indicator, and a kilowatt-hour capacity-unit indicator. These two methods consequently produced identical test MSE and RMSE values in this run. Forward stepwise selection selected a larger 12-term model and had a somewhat higher test RMSE.
+
+The PCR model selected all 35 available components. Since all available components were retained, PCR did not provide a reduction in the number of dimensions for the final model. Its test RMSE was identical to that of linear regression in this evaluation.
+
+The lasso model retained many of the available indicator and numerical predictors at its selected penalty value. Although lasso can set coefficients to zero, it did not produce a particularly sparse model in this run.
+
+[TEAM NOTE: Verify the descriptions of selected predictors and component counts against the final model scripts before submission. If any scripts or results change, update the table and this section together.]
+
+# Discussion
+
+The results indicate that ridge regression provided the most accurate predictions among the eight methods evaluated, although lasso regression performed nearly as well. Both methods use regularization to control coefficient size, which may help when predictors are correlated or when a model with many indicator variables is fit. Their performance suggests that shrinkage was useful for this dataset.
+
+The results also show that more complex variable-selection procedures did not necessarily improve prediction accuracy. Best subset and backward stepwise selection selected the same six terms and had identical test performance, while forward stepwise selection selected more terms but produced the largest test RMSE. This illustrates that selecting a smaller or more interpretable set of predictors does not automatically lead to the most accurate predictions.
+
+There are several limitations to consider. First, the dataset contains a relatively small number of observations for a problem with substantial variation in vehicle prices. Expensive or unusual vehicles may have a large influence on squared-error metrics. Second, manufacturer and vehicle specifications may not capture all factors that affect price, such as model year, mileage, trim, condition, location, and optional equipment. Third, the capacity variable is not fully comparable across all vehicles because some hybrid observations combine engine displacement and battery capacity into one numeric value. Finally, cross-validation RMSE was calculated using different implementations across some modeling methods. Therefore, the held-out test RMSE is the primary basis for the model ranking in this report.
+
+The test RMSE values are also large in absolute terms. This indicates that vehicle prices are difficult to predict precisely using the available variables. The best model should therefore be understood as the strongest method among those tested on this dataset, not as a highly precise vehicle-pricing system.
+
+[TEAM NOTE: Add any additional limitations revealed by the final EDA or model diagnostics. If the team investigates influential observations or residual patterns, summarize those findings here.]
+
+# Conclusion
+
+This project compared eight statistical learning methods for predicting vehicle prices from vehicle specifications and performance characteristics. Using a common held-out test set, ridge regression achieved the lowest RMSE at approximately $407,757, with lasso regression close behind at approximately $409,873. The remaining methods had somewhat higher test errors.
+
+Based on these results, ridge regression provided the most accurate predictions among the methods considered. The small difference between ridge and lasso suggests that both regularization approaches were competitive. More broadly, the comparison demonstrates the value of evaluating multiple statistical learning methods on unseen data rather than relying only on model fit or variable-selection results from the training data.
+
+# References
+
+James, G., Witten, D., Hastie, T., and Tibshirani, R. (2021). *An Introduction to Statistical Learning: With Applications in R* (2nd ed.). Springer. https://www.statlearning.com/
+
+[TEAM NOTE: Add the full citation and URL for the dataset source. Add citations for any external sources used to describe the dataset or methods.]
+
+# Finalization Checklist
+
+The following items are drafting reminders and should be removed from the submitted version.
+
+- [ ] Confirm the dataset source and final observation counts.
+- [ ] Confirm the cleaning and missing-value removal counts.
+- [ ] Confirm that the final cleaning script writes to the same processed-data directory used by the modeling scripts.
+- [ ] Insert and discuss the final exploratory data analysis figures.
+- [ ] Verify all model results against the final evaluation output.
+- [ ] Confirm model-specific selected variables and component counts.
+- [ ] Add the dataset citation and any additional references.
+- [ ] Remove all `[TEAM NOTE: ...]` comments and this checklist.
+- [ ] Knit the final R Markdown document and check page count, tables, figures, and formatting.
