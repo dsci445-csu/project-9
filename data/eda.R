@@ -141,6 +141,15 @@ ggplot( # this one is complicated
 
 
 # Price by Manufacturer
+cleaned_cars %>%
+  ggplot(
+    aes(
+      reorder(company_names, cars_prices, median),
+      cars_prices
+    )
+  ) +
+  geom_boxplot() +
+  coord_flip()
 
 # Pair Plot
 

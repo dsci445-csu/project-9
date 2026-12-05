@@ -88,7 +88,32 @@ One data-cleaning limitation concerns hybrid vehicles. For five hybrid observati
 [TEAM NOTE: Insert the final EDA figures and summarize the patterns visible in them. At minimum, consider including the distribution of vehicle prices, price by manufacturer, relationships between price and numerical predictors, and a correlation plot for numerical variables. Describe only patterns that are supported by the final figures.]
 
 The exploratory analysis should help describe the range and distribution of vehicle prices and show how price varies across manufacturers and vehicle specifications. It can also identify skewness, unusual observations, and relationships among predictors that may affect model fitting.
-
+```{r}
+library(knitr)
+numeric_columns <- c(
+  "capacity_value",
+  "horse_power",
+  "total_speed",
+  "performance",
+  "cars_prices",
+  "torque",
+  "seats"
+)
+numeric_cols %>%
+  summarise(
+    across(
+      everything(),
+      list(
+        mean = mean,
+        median = median,
+        sd = sd,
+        min = min,
+        max = max
+      )
+    )
+  ) %>%
+  kable()
+```
 # Statistical Learning Methods
 
 We evaluated eight statistical learning methods. Each method used the same response variable and the same nine candidate predictors. Categorical predictors were converted to factors or indicator variables as required by the modeling method. In the modeling scripts, categorical levels with fewer than 10 observations in the training data were grouped into an "Other" category to reduce problems caused by rare levels. The test data were processed using the levels established from the training data.
