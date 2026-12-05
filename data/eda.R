@@ -98,8 +98,61 @@ round(cor_matrix, 2)
 
 # ------Relationship with Price
 ggplot(
-  cleaned_cars,
-  aes(horse_power, cars_prices)
-) +
-  geom_point(alpha = 0.6) +
-  geom_smooth(method = "lm")
+    cleaned_cars,
+    aes(horse_power, cars_prices)
+    ) +
+    geom_point(alpha = 0.6) +
+    geom_smooth(method = "lm")
+
+ggplot(
+    cleaned_cars,
+    aes(total_speed, cars_prices)
+    ) +
+    geom_point(alpha = 0.6) +
+    geom_smooth(method = "lm")
+
+ggplot(
+    cleaned_cars,
+    aes(performance, cars_prices)
+    ) +
+    geom_point(alpha = 0.6) +
+    geom_smooth(method = "lm")
+
+ggplot(
+    cleaned_cars,
+    aes(seats, cars_prices)
+    ) +
+    geom_point(alpha = 0.6) +
+    geom_smooth(method = "lm")
+
+ggplot(
+    cleaned_cars,
+    aes(torque, cars_prices)
+    ) +
+    geom_point(alpha = 0.6) +
+    geom_smooth(method = "lm")
+
+ggplot( # this one is complicated
+    cleaned_cars,
+    aes(capacity_value, cars_prices)
+    ) +
+    geom_point(alpha = 0.6) +
+    geom_smooth(method = "lm")
+
+
+# Price by Manufacturer
+
+# Pair Plot
+
+# Price Distribution (Target Variable)
+
+# Final EDA Summary
+
+
+#[TEAM NOTE: Insert the final EDA figures and summarize 
+#the patterns visible in them. At minimum, consider 
+#including the distribution of vehicle prices, 
+#price by manufacturer, relationships between price 
+#and numerical predictors, and a correlation plot for 
+#numerical variables. Describe only patterns that are 
+#supported by the final figures
