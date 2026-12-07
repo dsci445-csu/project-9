@@ -12,7 +12,7 @@ num_removed <- nrow(raw_cars) - nrow(cleaned_cars)
 
 
 # ------Summary Statistics
-numeric_cols %>%
+numeric_columns %>%
   summarise(across(
     everything(),
     list(
