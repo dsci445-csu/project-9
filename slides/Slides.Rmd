@@ -13,6 +13,8 @@ output:
     fonttheme: "structurebold"
 ---
 
+----------------------------------------------------
+
 # Abstract
 
 ## Getting up
@@ -24,6 +26,8 @@ output:
 
 - Eat eggs
 - Drink coffee
+
+----------------------------------------------------
 
 # Data Overview
 
@@ -40,13 +44,15 @@ output:
 
 - Drink Beer
 
----
+----------------------------------------------------
 
 # This is How you Wriite a plot
 
 ```{r, cars, fig.cap="A scatterplot.", echo=FALSE}
 plot(cars)
 ```
+
+----------------------------------------------------
 
 # Evaluation of Statisitical Learning Methods
 
