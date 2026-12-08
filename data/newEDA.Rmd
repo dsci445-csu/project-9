@@ -1,20 +1,69 @@
-```{r}
+---
+title: "EDA Report"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
 library(tidyverse)
-library(janitor)
+
+knitr::opts_chunk$set(
+  echo = FALSE,
+  warning = FALSE,
+  message = FALSE
+)
 ```
-# ============================================
+
 #           LOAD THE DATASET
-# ============================================
 ```{r}
-raw_cars <- read_csv("data/raw/unclean_cars.csv")
+raw_cars <- read_csv("raw/unclean_cars.csv")
+cleaned_cars <- read_csv("processed 2/cleaned_cars.csv")
 ```
 
 
-# ============================================
 #           PART 1: EARLY CLEANING
-# ============================================
+## Columns
 Original Column Names:
 ```{r}
-# Original Column Names:
 colnames(raw_cars)
+```
+New Column Names:
+```{r}
+colnames(cleaned_cars)
+```
+```{r, include=FALSE}
+adj_raw_cars <- raw_cars %>%
+    # Standardize column names
+    clean_names() %>%
+    # Rename performance column
+    rename(performance = performance_0_100_km_h)
+```
+I simplified the name for the performance column for clarity.
+The biggest change is in CC/Battery Capacity. I split this category into two new columns: $capacity\_unit$ and $capacity\_value$.
+I chose to make this change because the original column had two different units: cc and kWh.
+For future analysis, the $capacity\_value$ category must be placed through a filter first that distinguishes the unit.
+
+Column Data Types:
+```{r}
+sapply(raw_cars, class)
+```
+All columns began as character classes. Some of these need to be changed to numerical after some cleaning.
+
+## Observations
+The raw dataset contains 1218 observations.
+```{r, include=FALSE}
+nrow(raw_cars)
+```
+
+## Duplicates
+There were 4 duplicate rows removed.
+```{r, include=FALSE}
+adj_raw_no_dup <- adj_raw_cars %>%
+    distinct()
+nrow(adj_raw_cars) - nrow(adj_raw_no_dup)
+```
+
+## NA Values
+There were 11 N/A values removed. i think i hope lol
+```{r}
+nrow(adj_raw_no_dup) - nrow(cleaned_cars)
 ```
