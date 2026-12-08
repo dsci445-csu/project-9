@@ -1,0 +1,20 @@
+```{r}
+library(tidyverse)
+library(janitor)
+```
+# ============================================
+#           LOAD THE DATASET
+# ============================================
+```{r}
+raw_cars <- read_csv("data/raw/unclean_cars.csv")
+```
+
+
+# ============================================
+#           PART 1: EARLY CLEANING
+# ============================================
+Original Column Names:
+```{r}
+# Original Column Names:
+colnames(raw_cars)
+```
