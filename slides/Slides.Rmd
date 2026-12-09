@@ -15,38 +15,46 @@ output:
 
 ----------------------------------------------------
 
-# Abstract
+# Research Question
 
-## Getting up
-
-- Turn off alarm
-- Get out of bed
-
-## Breakfast
-
-- Eat eggs
-- Drink coffee
+- tryna estimate price
 
 ----------------------------------------------------
 
-# Data Overview
+# Statistical Learning Methods
 
-## DataSet
+- traditional
 
-- Eat spaghetti
-- Drink wine
+- model
 
-## Data Cleaning
+- regular
 
-- Drink more wine
+- dim red
 
-## EDA
+
+----------------------------------------------------
+
+# DataSet
+
+## Data Info: 
+
+- rows, variables, data origin (kaggle)
+
+## Preprocess/Cleaning
+
+- removed cc_battery_capacity changed to unit and value
+- removed 4 dupes
+- removed 10 na
+
+----------------------------------------------------
+
+# EDA
 
 - Drink Beer
 
 ----------------------------------------------------
 
-# This is How you Wriite a plot
+# This is How you Wriite a plot - leaving this here for everyone's future reference
 
 ```{r, cars, fig.cap="A scatterplot.", echo=FALSE}
 plot(cars)
@@ -54,11 +62,79 @@ plot(cars)
 
 ----------------------------------------------------
 
-# Evaluation of Statisitical Learning Methods
+# Model Evaluation
 
-## Going to sleep
+## 10-fold CV
 
-## Going to sleep
+- used ten fold lmao
 
-- Get in bed
-- Count sheep
+----------------------------------------------------
+
+# Model Evaluation
+
+## Test-Set Evaluation
+
+- mse and rMSE
+- why did we use these ^^
+
+----------------------------------------------------
+
+# Joey Talk About One Model that Stood Out
+
+- ridge or lasso
+
+----------------------------------------------------
+
+# Abdul Talk About One Model that Stood Out
+
+- best subset
+
+----------------------------------------------------
+
+# Results: Model Comparison
+
+## RMSE Comparison
+
+- Table 1 summarizes the cross validation and test-set results. ranked by test RMSE
+Table 1: Model Performance comparison. Models are ranked by test RMSe
+
+----------------------------------------------------
+
+# Results: Model Comparison
+
+## explanation of the table above
+
+----------------------------------------------------
+
+# Results: Model-Specific Findings
+
+- The best subset and backward stepwise procedures selected the
+
+----------------------------------------------------
+
+# Results: Model-Specific Findings
+
+- graph! make make graph
+
+----------------------------------------------------
+
+# Our Thoughts
+
+- the parts from Discussion
+
+----------------------------------------------------
+
+# Conclusion
+
+- the parts from the conclusion
+
+----------------------------------------------------
+
+# References
+
+- James, G., Witten, D., Hastie, T., and Tibshirani, R. (2021). An Introduction to Statistical Learning: With
+Applications in R (2nd ed.). Springer. https://www.statlearning.com/
+
+- Citation: @misc{abdul_malik_2025, title={Cars Datasets (2025)}, url={https://www.kaggle.com/dsv
+/12502275}, DOI={10.34740/KAGGLE/DSV/12502275}, publisher={Kaggle}, author={Abdul Malik},
+year={2025} }
