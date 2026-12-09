@@ -91,7 +91,7 @@ plot(cars)
 
 ----------------------------------------------------
 
-# Results: Model Comparison
+# Results: Model Comparison - halle
 
 ## RMSE Comparison
 
@@ -100,19 +100,19 @@ Table 1: Model Performance comparison. Models are ranked by test RMSe
 
 ----------------------------------------------------
 
-# Results: Model Comparison
+# Results: Model Comparison - halle
 
 ## explanation of the table above
 
 ----------------------------------------------------
 
-# Results: Model-Specific Findings - halle
+# Results: Model-Specific Findings
 
 - The best subset and backward stepwise procedures selected the
 
 ----------------------------------------------------
 
-# Results: Model-Specific Findings - halle
+# Results: Model-Specific Findings
 
 - graph! make make graph
 
