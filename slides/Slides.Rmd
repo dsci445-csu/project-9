@@ -15,13 +15,13 @@ output:
 
 ----------------------------------------------------
 
-# Research Question
+# Research Question - harrison?
 
 - tryna estimate price
 
 ----------------------------------------------------
 
-# Statistical Learning Methods
+# Statistical Learning Methods - harrison?
 
 - traditional
 
@@ -62,7 +62,7 @@ plot(cars)
 
 ----------------------------------------------------
 
-# Model Evaluation
+# Model Evaluation - harrison
 
 ## 10-fold CV
 
@@ -70,7 +70,7 @@ plot(cars)
 
 ----------------------------------------------------
 
-# Model Evaluation
+# Model Evaluation - harrison
 
 ## Test-Set Evaluation
 
@@ -106,25 +106,25 @@ Table 1: Model Performance comparison. Models are ranked by test RMSe
 
 ----------------------------------------------------
 
-# Results: Model-Specific Findings
+# Results: Model-Specific Findings - joey
 
 - The best subset and backward stepwise procedures selected the
 
 ----------------------------------------------------
 
-# Results: Model-Specific Findings
+# Results: Model-Specific Findings - joey
 
 - graph! make make graph
 
 ----------------------------------------------------
 
-# Our Thoughts
+# Our Thoughts - abdul
 
 - the parts from Discussion
 
 ----------------------------------------------------
 
-# Conclusion
+# Conclusion - abdul
 
 - the parts from the conclusion
 
