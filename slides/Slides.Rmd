@@ -34,7 +34,7 @@ output:
 
 ----------------------------------------------------
 
-# DataSet
+# DataSet - halle
 
 ## Data Info: 
 
@@ -48,7 +48,7 @@ output:
 
 ----------------------------------------------------
 
-# EDA
+# EDA - halle
 
 - Drink Beer
 
@@ -106,13 +106,13 @@ Table 1: Model Performance comparison. Models are ranked by test RMSe
 
 ----------------------------------------------------
 
-# Results: Model-Specific Findings
+# Results: Model-Specific Findings - halle
 
 - The best subset and backward stepwise procedures selected the
 
 ----------------------------------------------------
 
-# Results: Model-Specific Findings
+# Results: Model-Specific Findings - halle
 
 - graph! make make graph
 
