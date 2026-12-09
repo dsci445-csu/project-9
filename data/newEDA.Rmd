@@ -29,6 +29,8 @@ colnames(raw_cars)
 New Column Names:
 ```{r}
 colnames(cleaned_cars)
+# "company_names", "cars_names", "engines", "cc_battery_capacity", "horse_power", "total_speed", "performance", "cars_prices", "fuel_types", "seats", "torque", "capacity_unit", "capacity_value"    
+# this is for future copy and paste reference. delete it before final submission
 ```
 ```{r, include=FALSE}
 adj_raw_cars <- raw_cars %>%

@@ -13,6 +13,135 @@ output:
     fonttheme: "structurebold"
 ---
 
+```{r setup, include=FALSE}
+# R Setup
+library(tidyverse)
+library(here)
+library(knitr)
+
+knitr::opts_chunk$set(
+  echo = FALSE,
+  warning = FALSE,
+  message = FALSE
+)
+
+raw_cars <- read_csv(here("data", "raw", "unclean_cars.csv"))
+cleaned_cars <- read_csv(here("data", "processed 2", "cleaned_cars.csv"))
+```
+
+```{r}
+# Halle- 
+# Code for EDA Page
+# -----------------
+
+# EDA: Summary Statistics
+# Vars that don't need to be grouped
+regular_summary <- cleaned_cars %>%
+  summarise(
+    across(c(horse_power, total_speed, performance, seats, torque),
+      list(
+        Mean = ~mean(.x, na.rm = TRUE),
+        Median = ~median(.x, na.rm = TRUE),
+        SD = ~sd(.x, na.rm = TRUE),
+        Min = ~min(.x, na.rm = TRUE),
+        Max = ~max(.x, na.rm = TRUE)
+      )
+    )
+  ) %>%
+  pivot_longer(
+    everything(),
+    names_to = c("Variable", "Statistic"),
+    names_pattern = "^(.*)_(Mean|Median|SD|Min|Max)$"
+  ) %>%
+  pivot_wider(
+    names_from = Statistic,
+    values_from = value
+  )
+# Capacity values
+capacity_summary <- cleaned_cars %>%
+  group_by(capacity_unit) %>%
+  summarise(
+    Mean = mean(capacity_value, na.rm = TRUE),
+    Median = median(capacity_value, na.rm = TRUE),
+    SD = sd(capacity_value, na.rm = TRUE),
+    Min = min(capacity_value, na.rm = TRUE),
+    Max = max(capacity_value, na.rm = TRUE),
+    .groups = "drop"
+  ) %>%
+  mutate(
+    Variable = paste("capacity_value(", capacity_unit, ")", sep = "")
+  ) %>%
+  select(Variable, Mean, Median, SD, Min, Max)
+
+# Merge summaries into one table
+summary_table <- bind_rows(regular_summary, capacity_summary)
+# Make the table nicer
+summary_table <- summary_table %>%
+  mutate(
+    Variable = recode(
+      Variable,
+      "horse_power" = "Horsepower",
+      "total_speed" = "Top Speed (km/h)",
+      "performance" = "0-100 km/h Time (s)",
+      "seats" = "Seats",
+      "torque" = "Torque (Nm)",
+      "capacity_value(cc)" = "Engine Capacity (cc)",
+      "capacity_value(kWh)" = "Battery Capacity (kWh)"
+    )
+  ) %>%
+  mutate(
+    across(where(is.numeric), ~ round(.x, 1))
+  )
+```
+```{r}
+# Halle- 
+# Code for Model Comparison Page
+# -----------------
+
+results <- data.frame(
+  Model = c(
+    "Ridge Regression",
+    "Lasso Regression",
+    "Partial Least Squares",
+    "Principal Components Regression",
+    "Linear Regression",
+    "Best Subset",
+    "Backward Stepwise",
+    "Forward Stepwise"
+  ),
+  CV_RMSE = c(
+    622473.8,
+    622290.8,
+    623584.3,
+    623617.1,
+    491320.0,
+    621272.6,
+    622105.2,
+    622639.8
+  ),
+  Test_MSE = c(
+    166265636625,
+    167995426008,
+    172590131815,
+    172825196122,
+    172825196122,
+    175332537854,
+    175332537854,
+    177756218347
+  ),
+  Test_RMSE = c(
+    407756.8,
+    409872.5,
+    415439.7,
+    415722.5,
+    415722.5,
+    418727.3,
+    418727.3,
+    421611.5
+  )
+)
+```
+
 ----------------------------------------------------
 
 # Research Question - harrison
@@ -53,17 +182,25 @@ using vehicle specifications and performance characteristics?
 
 ## Preprocess/Cleaning
 
-- Removed cc_battery_capacity, and changed it to capacity_unit and capacity_value
-- Removed 4 duplicate rows and 11 NA rows
+- Added capacity_unit and capacity_value to account for the different units in CC/Battery Capacity
+- Removed 4 duplicate rows and 10 NA rows
 - For the values containing ranges, the data was replaced with the median of the range
 
 ----------------------------------------------------
 
 # EDA - halle
 
-### Summary Statistics
-
-- Drink Beer
+```{r}
+# Show Table
+kable(
+  summary_table,
+  caption = "Summary Statistics for Numeric Variables",
+  digits = 2,
+  col.names = c("Variable", "Mean", "Med", "SD", "Min", "Max"),
+  align = c("l", rep("r",5)),
+  booktabs=TRUE
+)
+```
 
 ----------------------------------------------------
 
@@ -106,16 +243,30 @@ plot(cars)
 
 # Results: Model Comparison - halle
 
-## RMSE Comparison
-
-- Table 1 summarizes the cross validation and test-set results. ranked by test RMSE
-Table 1: Model Performance comparison. Models are ranked by test RMSe
+```{r}
+kable(
+  results,
+  caption = "Model performance comparison. Models are ranked by test RMSE.",
+  col.names = c("Model", "CV RMSE", "Test MSE", "Test RMSE"),
+  digits = 1,
+  format.args = list(big.mark = ",")
+)
+```
 
 ----------------------------------------------------
 
 # Results: Model Comparison - halle
 
-## explanation of the table above
+## Lowest Test RMSE:
+
+1. Ridge Regression: $407,757
+2. Lasso Regression: $409,873
+- The difference between these two is $2,116, or roughly 0.5% of the ridge model's test RMSE.
+
+## Other Models' Test RMSE
+3. PLS, PCR, & Lin Reg: relatively similar, ranging from $415,440 to $415,723
+4. Best Subset and Backwards Stepwise Selection: identical results, $418,727
+5. Forward Stepwise Selection: highest value, $421,612
 
 ----------------------------------------------------
 

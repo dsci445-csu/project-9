@@ -1,0 +1,7 @@
+https://pkg.yihui.org/rmarkdown-book/beamer-presentation
+check here for information
+
+download pandoc if you're having trouble knitting on VSCode (will be useful for other Rmd documents too)
+
+using "#" creates a new slide and the title is whatever follows
+
