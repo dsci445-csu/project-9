@@ -15,22 +15,30 @@ output:
 
 ----------------------------------------------------
 
-# Research Question - harrison?
+# Research Question - harrison
 
-- tryna estimate price
+- Which statistical learning method provides the most accurate predictions of vehicle prices
+using vehicle specifications and performance characteristics?
 
 ----------------------------------------------------
 
-# Statistical Learning Methods - harrison?
+# Statistical Learning Methods - harrison
 
-- traditional
+### Traditional Regression
+- Linear Regression
 
-- model
+### Model Selection
+- Best Subset Selection
+- Forward Stepwise Selection
+- Backward Stepwise Selection
 
-- regular
+### Regularization
+- Ridge Regression
+- Lasso Regression
 
-- dim red
-
+### Dimension Reduction
+- Principal Components Regression (PCR)
+- Partial Least Squares (PLS)
 
 ----------------------------------------------------
 
@@ -38,17 +46,22 @@ output:
 
 ## Data Info: 
 
-- rows, variables, data origin (kaggle)
+- Variables: Company Names, Cars Names, Engines, Fuel Types, CC/Battery Capacity, HorsePower, Total Speed, Performance(0 - 100 )KM/H, Seats, Torque
+- Respones Variable: Cars Prices
+- 1218 rows
+- Data comes from Abdul Malik, posted to Kaggle.com
 
 ## Preprocess/Cleaning
 
-- removed cc_battery_capacity changed to unit and value
-- removed 4 dupes
-- removed 10 na
+- Removed cc_battery_capacity, and changed it to capacity_unit and capacity_value
+- Removed 4 duplicate rows and 11 NA rows
+- For the values containing ranges, the data was replaced with the median of the range
 
 ----------------------------------------------------
 
 # EDA - halle
+
+### Summary Statistics
 
 - Drink Beer
 
