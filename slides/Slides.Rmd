@@ -144,26 +144,28 @@ results <- data.frame(
 
 ----------------------------------------------------
 
-# Research Question - harrison
+# Research Question - Harrison
 
-- Which statistical learning method provides the most accurate predictions of vehicle prices
-using vehicle specifications and performance characteristics?
+**Which statistical learning method most accurately predicts vehicle prices using vehicle specifications and performance characteristics?**
+
+### Our Goals
+
+- Compare eight statistical learning methods.
+- Evaluate how accurately each model predicts vehicle prices.
+- Identify which vehicle characteristics are most important.
 
 ----------------------------------------------------
 
-# Statistical Learning Methods - harrison
+# Statistical Learning Methods - Harrison
 
 ### Traditional Regression
 - Linear Regression
 
 ### Model Selection
-- Best Subset Selection
-- Forward Stepwise Selection
-- Backward Stepwise Selection
+- Best Subset, Forward Stepwise, Backward Stepwise
 
 ### Regularization
-- Ridge Regression
-- Lasso Regression
+- Ridge Regression, Lasso Regression
 
 ### Dimension Reduction
 - Principal Components Regression (PCR)
@@ -212,20 +214,29 @@ plot(cars)
 
 ----------------------------------------------------
 
-# Model Evaluation - harrison
+# Model Evaluation: 10-Fold Cross-Validation - Harrison
 
-## 10-fold CV
+- Split the training data into 10 roughly equal groups.
+- Train the model using 9 groups and validate it on the remaining group.
+- Repeat the process 10 times, using a different validation group each time.
+- Average the errors to estimate model performance.
 
-- used ten fold lmao
+**Purpose:** Select model settings without using the test data.
 
 ----------------------------------------------------
 
-# Model Evaluation - harrison
+# Model Evaluation: Test-Set Evaluation - Harrison
 
-## Test-Set Evaluation
+### Training and Testing
+- 75% of observations used for training.
+- 25% held out for final testing.
+- All eight models were evaluated using the same 301 test observations.
 
-- mse and rMSE
-- why did we use these ^^
+### Evaluation Metrics
+- **MSE:** Average squared difference between predicted and actual prices.
+- **RMSE:** Square root of MSE, expressed in the same units as price.
+
+**Lower RMSE indicates better predictive accuracy.**
 
 ----------------------------------------------------
 
