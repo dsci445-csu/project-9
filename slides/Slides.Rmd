@@ -6,11 +6,24 @@ author:
   - "Abdul Alenazi"
   - "Joey Huggins"
 date: December 10, 2026
+classoption: aspectratio=169
 output:
   beamer_presentation:
-    theme: "AnnArbor"
+    theme: "Madrid"
     colortheme: "dolphin"
-    fonttheme: "structurebold"
+    fonttheme: "professionalfonts"
+header-includes:
+  - \definecolor{DeepBlue}{HTML}{17365D}
+  - \definecolor{AccentBlue}{HTML}{3478A5}
+  - \setbeamercolor{structure}{fg=DeepBlue}
+  - \setbeamercolor{frametitle}{bg=DeepBlue,fg=white}
+  - \setbeamercolor{title}{bg=DeepBlue,fg=white}
+  - \setbeamercolor{palette primary}{bg=DeepBlue,fg=white}
+  - \setbeamercolor{palette secondary}{bg=AccentBlue,fg=white}
+  - \setbeamercolor{palette tertiary}{bg=DeepBlue,fg=white}
+  - \setbeamertemplate{navigation symbols}{}
+  - \setbeamertemplate{footline}[frame number]
+  - \setbeamertemplate{headline}{}
 ---
 
 ```{r setup, include=FALSE}
@@ -148,11 +161,13 @@ results <- data.frame(
 
 **Which statistical learning method most accurately predicts vehicle prices using vehicle specifications and performance characteristics?**
 
-### Our Goals
+```{r car-image, out.width="40%", fig.align="center"}
+knitr::include_graphics(here("slides", "images", "cars.png"))
+```
 
 - Compare eight statistical learning methods.
-- Evaluate how accurately each model predicts vehicle prices.
-- Identify which vehicle characteristics are most important.
+- Identify important vehicle characteristics.
+- Evaluate prediction accuracy.
 
 ----------------------------------------------------
 
@@ -206,11 +221,18 @@ kable(
 
 ----------------------------------------------------
 
-# This is How you Wriite a plot - leaving this here for everyone's future reference
+# Vehicle Price Distribution
 
-```{r, cars, fig.cap="A scatterplot.", echo=FALSE}
-plot(cars)
+```{r price-distribution, fig.width=8, fig.height=3.5, out.width="85%", fig.align="center"}
+ggplot(cleaned_cars, aes(x = cars_prices)) +
+  geom_histogram(bins = 30, fill = "#17365D", color = "white") +
+  scale_x_log10(labels = scales::label_dollar()) +
+  labs(x = "Vehicle Price (Log Scale)", y = "Number of Vehicles") +
+  theme_minimal(base_size = 14)
 ```
+
+- Vehicle prices vary widely.
+- Extremely expensive vehicles may influence prediction errors.
 
 ----------------------------------------------------
 
@@ -246,9 +268,19 @@ plot(cars)
 
 ----------------------------------------------------
 
-# Abdul Talk About One Model that Stood Out
+# Best Subset Selection - Abdul
 
-- best subset
+- Compares different combinations of predictors.
+- Used 10-fold cross-validation to select the best model size.
+- Selected 6 terms out of the available model terms.
+- Achieved a test RMSE of \$418,727.
+
+### Selected Terms
+
+- Horsepower, acceleration time, torque, and capacity value.
+- Porsche and kWh indicators.
+
+**Main finding:** Best subset achieved the same test RMSE as backward stepwise with the same six terms.
 
 ----------------------------------------------------
 
@@ -293,15 +325,29 @@ kable(
 
 ----------------------------------------------------
 
-# Our Thoughts - abdul
+# Discussion - Abdul
 
-- the parts from Discussion
+- Ridge and lasso had the lowest test prediction errors.
+- Best subset and backward stepwise selected the same six terms.
+- Forward stepwise selected more terms but had a higher test RMSE.
+
+### Limitations
+
+- Extreme vehicle prices may increase prediction errors.
+- Important factors such as mileage, condition, and model year were unavailable.
+- Engine and battery capacity use different measurement units.
 
 ----------------------------------------------------
 
-# Conclusion - abdul
+# Conclusion - Abdul
 
-- the parts from the conclusion
+- We compared eight statistical learning methods.
+- Ridge regression achieved the lowest test RMSE of \$407,757.
+- Lasso regression performed almost as well.
+- Best subset and backward stepwise produced simpler models with identical test errors.
+- Better data and additional vehicle features could improve future predictions.
+
+**Main takeaway:** Regularization provided the best predictive performance on our dataset.
 
 ----------------------------------------------------
 
