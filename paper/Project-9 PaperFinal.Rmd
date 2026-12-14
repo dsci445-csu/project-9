@@ -1,0 +1,137 @@
+---
+title: "Predicting Vehicle Prices Using Statistical Learning Methods"
+author:
+  - "Harrison Eaton"
+  - "Halle Hablutzel"
+  - "Abdul Alenazi"
+  - "Joey Huggins"
+date: "December 2026"
+output:
+  pdf_document:
+    toc: false
+    number_sections: true
+    fig_caption: true
+geometry: margin=0.85in
+fontsize: 10pt
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo=FALSE, message=FALSE, warning=FALSE, fig.align="center")
+library(knitr)
+library(ggplot2)
+library(here)
+# Knit from the project root (open project-9.Rproj first).
+cleaned_cars <- read.csv(here("data", "processed 2", "cleaned_cars.csv"), fileEncoding="latin1")
+results <- read.csv(here("evaluation", "results", "model_comparison.csv"), check.names=FALSE)
+stopifnot(all(c("Model", "CV_RMSE", "Test_MSE", "Test_RMSE") %in% names(results)))
+results <- results[order(results$Test_RMSE), ]
+```
+
+# Abstract
+
+We compared nine statistical learning methods for predicting vehicle prices using manufacturer, fuel type, horsepower, top speed, acceleration performance, seating capacity, torque, and engine or battery capacity. After cleaning the data, we used 903 observations for training and 301 for testing. Models were developed using cross-validation and evaluated on the same held-out test set. Ridge regression had the lowest test root mean squared error (RMSE), approximately \$407,757, followed by lasso regression (\$409,872). In response to presentation feedback, we also evaluated a nonlinear random forest model, which achieved a test RMSE of approximately \$413,984. Although ridge performed best among the methods considered, errors remained large, highlighting the challenges of modeling prices across ordinary and very expensive vehicles using a limited set of specifications.
+
+# Introduction
+
+Vehicle prices vary widely across manufacturers and performance levels. Horsepower, torque, engine or battery capacity, top speed, and acceleration may help explain price differences, but it is not obvious which characteristics are most useful or which statistical learning method predicts prices most accurately. Our research question was: **Which statistical learning method most accurately predicts vehicle prices using vehicle specifications and performance characteristics?**
+
+We compared ordinary linear regression, best subset selection, forward and backward stepwise selection, ridge regression, lasso regression, principal components regression (PCR), partial least squares (PLS), and random forest regression. Random forest was added after presentation feedback to investigate whether nonlinear relationships and interactions could improve predictions. We evaluated the final models on the same held-out observations, rather than relying on training accuracy alone.
+
+# Data and Preprocessing
+
+## Dataset
+
+We used *Cars Datasets (2025)*, compiled by Abdul Malik and published on Kaggle [1]. The original dataset contained 1,218 rows and 11 columns. The response was listed vehicle price (`cars_prices`, in US dollars). The original fields included manufacturer, car name, engine description, engine displacement or battery capacity, horsepower, top speed, 0–100 km/h acceleration time, fuel type, seats, and torque. This dataset describes vehicle specifications and listed prices; it does **not** contain mileage, model year, or vehicle condition, so it is not a full used-car resale-price dataset.
+
+For modeling, the team used nine candidate predictor fields: `company_names`, `fuel_types`, `capacity_unit`, `horse_power`, `total_speed`, `performance`, `seats`, `torque`, and `capacity_value`. Car name and free-text engine descriptions were not included. Categorical variables were encoded as indicator variables when required by a model.
+
+## Cleaning and split
+
+The data-cleaning workflow standardized column names, corrected manufacturer capitalization, removed four duplicate rows, and converted specification fields stored as text into numeric values. Some fields contained ranges; where appropriate, these were replaced with their arithmetic midpoint. The original mixed engine/battery capacity field was separated into `capacity_value` and `capacity_unit` (`cc` or `kWh`). Ten additional rows with missing values were excluded. This left 1,204 observations, split with `set.seed(445)` into 903 training observations (75%) and 301 held-out test observations (25%).
+
+A limitation is that five hybrid vehicles had engine displacement (cc) and battery capacity (kWh) combined during cleaning. These are fundamentally different units, so those derived values are difficult to interpret physically. The modeling scripts also grouped manufacturer, fuel, and capacity-unit categories with fewer than ten training observations into an `Other` category, applying training-derived categories to the test set.
+
+# Exploratory Data Analysis
+
+The cleaned dataset was examined to understand the price distribution and relationships between price and vehicle specifications. Prices span a broad range, including relatively affordable vehicles and a smaller number of very expensive performance and luxury vehicles. This makes the response strongly right-skewed and raises the possibility that a few large prediction errors substantially influence RMSE.
+
+```{r price-distribution, fig.width=6.6, fig.height=3.0, fig.cap="Distribution of listed vehicle prices on a log-scaled horizontal axis."}
+ggplot(cleaned_cars, aes(x=cars_prices)) +
+  geom_histogram(bins=35, fill="#3973A8", color="white") +
+  scale_x_log10(labels=scales::label_dollar()) +
+  labs(x="Vehicle price (USD, log scale)", y="Number of vehicles") +
+  theme_minimal(base_size=10)
+```
+
+```{r horsepower-price, fig.width=6.6, fig.height=3.0, fig.cap="Horsepower and vehicle price; the price axis is log-scaled to show the wide range."}
+ggplot(cleaned_cars, aes(x=horse_power, y=cars_prices)) +
+  geom_point(alpha=0.35, color="#3973A8") +
+  scale_y_log10(labels=scales::label_dollar()) +
+  labs(x="Horsepower", y="Vehicle price (USD, log scale)") +
+  theme_minimal(base_size=10)
+```
+
+The scatterplot provides a visual check of the relationship between horsepower and price. Other relevant numerical characteristics include torque, top speed, acceleration time, and capacity. These variables may be correlated, which motivates comparing regularized regression with ordinary least squares. The plots describe associations and do not establish that a specification causes a price difference.
+
+# Statistical Learning Methods
+
+**Linear regression** served as the baseline, modeling price as an additive linear function of the candidate predictors. **Best subset selection** compared combinations of terms, while **forward stepwise selection** added terms and **backward stepwise selection** removed terms. These methods tested whether simpler predictor sets could perform competitively.
+
+**Ridge regression** penalizes squared coefficient magnitudes, shrinking coefficients to reduce variance; **lasso regression** penalizes absolute coefficient magnitudes and can set some coefficients to zero. Their penalty parameters were selected by cross-validation. **PCR** uses principal components of the predictors before regression, whereas **PLS** constructs components using information about the response as well. The number of components was chosen using cross-validation.
+
+Finally, **random forest regression** was added following feedback that the original comparison lacked nonlinear methods. A random forest averages predictions from many regression trees and can model nonlinearities and interactions. We used 500 trees for the final model and selected `mtry` (the number of candidate columns considered at each split) from a small grid using ten-fold cross-validation on the training data. Because manufacturer and fuel categories were dummy encoded, `mtry` counts encoded columns rather than nine original predictor fields.
+
+# Model Evaluation
+
+The data were split into a 75% training set and 25% held-out test set. Ten-fold cross-validation was used within the training set for tuning or model selection. Each final model then predicted prices for the same 301 test vehicles. Test mean squared error (MSE) and RMSE were calculated as
+
+$$
+\mathrm{MSE}=\frac{1}{n}\sum_{i=1}^n(y_i-\hat y_i)^2,
+\qquad \mathrm{RMSE}=\sqrt{\mathrm{MSE}}.
+$$
+
+RMSE is expressed in dollars, but it is not the average absolute dollar error; large misses receive extra weight because errors are squared. Lower test RMSE means better performance on this particular held-out set. The CV RMSE figures were generated using different implementations and folds for some models, so we do not treat the CV column as a perfectly standardized head-to-head ranking. The common test RMSE is our main comparison metric.
+
+# Results
+
+## Nine-model comparison
+
+```{r model-comparison}
+display_results <- results[, c("Model", "CV_RMSE", "Test_MSE", "Test_RMSE")]
+display_results$CV_RMSE <- format(round(display_results$CV_RMSE), big.mark=",", scientific=FALSE, trim=TRUE)
+display_results$Test_MSE <- format(round(display_results$Test_MSE), big.mark=",", scientific=FALSE, trim=TRUE)
+display_results$Test_RMSE <- format(round(display_results$Test_RMSE), big.mark=",", scientific=FALSE, trim=TRUE)
+knitr::kable(display_results, col.names=c("Model", "CV RMSE", "Test MSE", "Test RMSE"),
+             caption="Model comparison ranked by held-out test RMSE.", booktabs=TRUE)
+```
+
+Ridge regression achieved the lowest test RMSE, approximately **\$407,757**, with lasso second at approximately **\$409,872**. The difference was about \$2,116 (roughly 0.5% of ridge's RMSE), so the advantage was small. The added random forest achieved approximately **\$413,984**, better than linear regression (approximately **\$415,723**) but not better than ridge. PLS achieved approximately **\$415,440**, and PCR and linear regression tied at approximately **\$415,723**. Best subset and backward stepwise selection tied at approximately **\$418,727**; forward stepwise had the highest test RMSE, approximately **\$421,611**.
+
+## Selected predictors and model details
+
+Best subset and backward stepwise selected the same six terms: horsepower, 0–100 km/h time, torque, capacity value, a Porsche manufacturer indicator, and a kWh capacity-unit indicator. Their predictions and test errors were identical. Forward stepwise selected twelve terms, including additional brand indicators and top speed, without improving held-out performance.
+
+Lasso retained many numeric predictors and brand/fuel indicators at its selected penalty rather than yielding a particularly sparse model. PCR selected all 35 available components and matched the ordinary linear regression test RMSE, so in this run PCR provided no effective dimensionality reduction. PLS selected 12 components.
+
+For random forest, ten-fold CV selected `mtry = 3`, with CV RMSE about **\$564,896** and test RMSE about **\$413,984**. Its five largest individual permutation-importance scores (`%IncMSE`) were for acceleration performance, top speed, horsepower, torque, and capacity value. These scores indicate sensitivity of prediction error to those variables; they are not percentages of price explained. Brand dummy indicators should not be interpreted individually as the total importance of manufacturer.
+
+# Discussion
+
+The nine-model comparison shows that ridge regression was the strongest method on the held-out test set, though lasso was close. Regularization may help when specifications are correlated and categorical predictors create many indicator columns. More flexible methods did not necessarily outperform simpler approaches: random forest improved slightly over ordinary linear regression but did not beat ridge, and PCR using all components effectively matched the linear baseline.
+
+**The absolute prediction errors remain substantial.** The price distribution includes many comparatively inexpensive vehicles and a small number of very expensive ones. Because RMSE squares residuals, large mistakes on high-priced vehicles could dominate the result. We have not quantified each price group's contribution to squared error, so this remains a plausible explanation rather than a demonstrated cause. A model can rank first among candidates and still be insufficiently accurate for practical pricing.
+
+The dataset also lacks variables likely to matter for real-world vehicle prices, including model year, mileage, condition, trim, location, and vehicle history. These omissions are especially important if the intended application is used-car resale pricing. Another concern is the mixed-unit capacity field for a few hybrid vehicles. We also recognize that the random forest tuning grid was limited and that the CV implementations were not identical across methods. The common test set provides a consistent final comparison, but results from a single split have sampling uncertainty.
+
+In future work, we would evaluate predictions separately for ordinary and high-priced vehicles, examine residuals and squared-error contributions by price range, and report mean absolute error (MAE) alongside RMSE. We would also test log-transformed prices, converting predictions back to dollars before comparing dollar-scale errors, and consider datasets with mileage, model year, condition, and more complete vehicle information. A wider random forest tuning search and additional nonlinear approaches such as boosted trees or generalized additive models could also be explored. None of these changes guarantees lower error; they are concrete next steps to test.
+
+# Conclusion
+
+We compared nine statistical learning approaches for predicting vehicle prices from available specifications. Ridge regression had the lowest held-out test RMSE at approximately \$407,757, followed closely by lasso. Adding random forest in response to presentation feedback showed that nonlinear modeling was feasible but did not improve on ridge for this test set. Across model-selection methods and random forest importance scores, horsepower, acceleration performance, torque, and capacity value repeatedly appeared useful, with top speed also important in random forest.
+
+The project demonstrates how different methods can be evaluated using a common test set, but it also highlights the limits of the dataset and the relatively large prediction errors. Our main conclusion is that ridge was the best of the nine methods tested, **not** that the resulting predictions are precise enough for general vehicle valuation.
+
+# References
+
+1. Malik, A. (2025). *Cars Datasets (2025).* Kaggle. <https://www.kaggle.com/dsv/12502275>.
+2. James, G., Witten, D., Hastie, T., and Tibshirani, R. (2021). *An Introduction to Statistical Learning: With Applications in R* (2nd ed.). Springer. <https://www.statlearning.com/>.
