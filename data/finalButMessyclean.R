@@ -79,28 +79,6 @@ cols_with_ranges <- raw_cars %>%
 cat("Columns that contain ranges:", paste(cols_with_ranges, collapse = ", "), "\n\n")
 
 #   4. Outliers
-# capacity_value
-cleaned_cars %>%
-  arrange(desc(capacity_value)) %>%
-  select(
-    company_names,
-    cars_names,
-    capacity_value,
-    capacity_unit
-  ) %>%
-  head(10) %>%
-  print(width = Inf)
-
-cleaned_cars %>%
-  arrange(capacity_value) %>%
-  select(
-    company_names,
-    cars_names,
-    capacity_value,
-    capacity_unit
-  ) %>%
-  head(10) %>%
-  print(width = Inf)
 
 # horse_power
 cleaned_cars %>%

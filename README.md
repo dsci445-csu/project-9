@@ -81,6 +81,29 @@ The combined cleaned dataset is:
 
 `data/processed 2/cleaned_cars.csv`
 
+### Reproducibility Note
+
+The repository includes the cleaned training and testing datasets
+used for all final model results.
+
+The original data cleaning script documents the preprocessing
+workflow. However, some individual cleaned values differ between
+the current cleaning script and the saved modeling datasets due
+to revisions made during data preparation.
+
+For exact reproduction of the reported model results, use the
+committed train_data.csv and test_data.csv files located in:
+
+- data/processed 2/train_data.csv
+- data/processed 2/test_data.csv
+
+All nine modeling scripts were successfully tested using these
+files from a fresh GitHub clone, and their reported test errors
+were reproduced.
+
+The final paper and presentation were also successfully knitted
+from the fresh clone.
+
 ## Statistical Learning Methods
 
 We evaluated nine statistical learning methods.
