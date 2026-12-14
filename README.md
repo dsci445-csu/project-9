@@ -170,12 +170,12 @@ Contains the original dataset, cleaning scripts, and processed datasets.
 Important files:
 
 - `data/raw/unclean_cars.csv`
-- `data/finalButMessyclean.R`
+- `data/Data_Cleaning.R`
 - `data/processed 2/cleaned_cars.csv`
 - `data/processed 2/train_data.csv`
 - `data/processed 2/test_data.csv`
-- `data/newEDA.Rmd`
-- `data/newEDA.pdf`
+- `data/EDA.Rmd`
+- `data/EDA.pdf`
 
 The `data/cleaning drafts/` folder contains earlier development versions
 of the cleaning scripts.
