@@ -1,174 +1,414 @@
-# DSCI 445 - Predicting Vehicle Prices Using Statistical Learning Methods
+# DSCI 445 - Vehicle Price Prediction
 
 ## Project Overview
 
-For our DSCI 445 Statistical Machine Learning project at Colorado State University, we are using vehicle specifications and performance characteristics to predict vehicle prices.
+This project was completed for DSCI 445: Statistical Machine Learning
+at Colorado State University.
 
-Our main goal is to compare several statistical learning methods covered throughout the semester and determine which model provides the most accurate predictions. We also want to see which vehicle characteristics have the strongest relationship with price.
+Our goal was to compare statistical learning methods for predicting
+vehicle prices using vehicle specifications and performance characteristics.
+
+We also investigated which vehicle characteristics were most useful
+for predicting price.
 
 ## Group Members
 
-- **Harrison Eaton**
-- **Joey Huggins**
-- **Halle Hablutzel**
-- **Abdul Alenazi**
+- Harrison Eaton
+- Halle Hablutzel
+- Abdul Alenazi
+- Joey Huggins
 
 ## Research Question
 
-Which statistical learning method provides the most accurate predictions of vehicle prices using vehicle specifications and performance characteristics?
+Which statistical learning method provides the most accurate predictions
+of vehicle prices using vehicle specifications and performance characteristics?
 
 ## Dataset
 
-Our selected dataset contains **1,218 observations and 11 variables**, with very little missing data.
+We used the Cars Datasets (2025) dataset by Abdul Malik, available on Kaggle.
 
-**Response Variable:** Cars Prices
+Dataset source:
+https://www.kaggle.com/dsv/12502275
 
-**Predictor Variables:**
-- Company Names
-- Cars Names
-- Engines
-- CC/Battery Capacity
-- HorsePower
-- Total Speed
-- Performance (0-100 km/h)
-- Fuel Types
-- Seats
-- Torque
+The original dataset contained 1,218 observations and 11 variables.
 
-We chose this dataset because it contains both numerical and categorical variables, requires relatively little cleaning, and gives us a good opportunity to apply the methods we have learned in class.
+Our response variable was:
 
-We expect characteristics such as horsepower, engine size, torque, vehicle performance, and manufacturer to have strong relationships with price.
+`cars_prices`
+
+The nine predictors used in our models were:
+
+- company_names
+- fuel_types
+- capacity_unit
+- horse_power
+- total_speed
+- performance
+- seats
+- torque
+- capacity_value
+
+The dataset includes both numerical and categorical vehicle characteristics.
+
+## Data Cleaning
+
+The original dataset required preprocessing before modeling.
+
+Cleaning steps included:
+
+1. Standardizing column names.
+2. Removing four duplicate observations.
+3. Standardizing manufacturer names.
+4. Converting numerical variables stored as text.
+5. Handling values containing ranges.
+6. Separating engine and battery capacity into numeric values and units.
+7. Removing observations with missing values.
+
+The final cleaned dataset contained 1,204 observations.
+
+We used a reproducible 75/25 train-test split with a random seed of 445.
+
+- Training observations: 903
+- Testing observations: 301
+
+The prepared datasets are located in:
+
+`data/processed 2/train_data.csv`
+
+`data/processed 2/test_data.csv`
+
+The combined cleaned dataset is:
+
+`data/processed 2/cleaned_cars.csv`
 
 ## Statistical Learning Methods
 
-We plan to compare eight statistical learning methods.
+We evaluated nine statistical learning methods.
 
 ### Traditional Regression
-- Linear Regression
+
+1. Linear Regression
 
 ### Model Selection
-- Best Subset Selection
-- Forward Stepwise Selection
-- Backward Stepwise Selection
+
+2. Best Subset Selection
+3. Forward Stepwise Selection
+4. Backward Stepwise Selection
 
 ### Regularization
-- Ridge Regression
-- Lasso Regression
+
+5. Ridge Regression
+6. Lasso Regression
 
 ### Dimension Reduction
-- Principal Components Regression (PCR)
-- Partial Least Squares (PLS)
 
-Each model will use the same training and testing split so our results can be compared fairly.
+7. Principal Components Regression (PCR)
+8. Partial Least Squares (PLS)
+
+### Nonlinear Regression
+
+9. Random Forest Regression
+
+Random Forest was added following feedback from our presentation
+to investigate whether nonlinear relationships could improve
+prediction accuracy.
 
 ## Model Evaluation
 
-We will use **10-fold cross-validation** on the training data to select and tune our models.
+We used 10-fold cross-validation during model development and tuning.
 
-Once each model has been trained, we will evaluate its performance using **Test Mean Squared Error (MSE)**.
+Final model performance was evaluated using the same 301 held-out
+test observations.
 
-Our goal is to compare test MSE across all eight models and determine which method performs best on our dataset. We will also examine which predictors appear to be most important and discuss any differences between the methods.
+Our evaluation metrics were:
+
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
+
+Lower test RMSE indicates better predictive performance.
+
+The model comparison results are located in:
+
+`evaluation/results/model_comparison.csv`
+
+Ridge Regression achieved the lowest test RMSE of approximately $407,757.
+
+Random Forest achieved a test RMSE of approximately $413,984.
+
+Although Random Forest improved slightly over ordinary linear regression,
+it did not outperform Ridge Regression.
 
 ## Repository Structure
 
-The repository is organized into separate folders so that everyone in the group can work on different parts of the project.
+### data/
 
-### `models/`
+Contains the original dataset, cleaning scripts, and processed datasets.
 
-Contains the R scripts for our eight statistical learning models.
+Important files:
 
-| File | Purpose |
-|---|---|
-| `linear_regression.R` | Multiple linear regression |
-| `best_subset.R` | Best subset selection |
-| `forward_stepwise.R` | Forward stepwise selection |
-| `backward_stepwise.R` | Backward stepwise selection |
-| `ridge.R` | Ridge regression |
-| `lasso.R` | Lasso regression |
-| `pcr.R` | Principal components regression |
-| `pls.R` | Partial least squares |
+- `data/raw/unclean_cars.csv`
+- `data/finalButMessyclean.R`
+- `data/processed 2/cleaned_cars.csv`
+- `data/processed 2/train_data.csv`
+- `data/processed 2/test_data.csv`
+- `data/newEDA.Rmd`
+- `data/newEDA.pdf`
 
-### `scripts/`
+The `data/cleaning drafts/` folder contains earlier development versions
+of the cleaning scripts.
 
-Contains the scripts used to prepare the dataset before training our models.
+### models/
 
-- `data_cleaning.R` - Data cleaning and preprocessing
-- `data_split.R` - Creating our training and testing datasets
+Contains the nine statistical learning models:
 
-### `evaluation/`
+- `Linear_Regression.R`
+- `Best_Subset.R`
+- `Forward_Stepwise.R`
+- `Backward_Stepwise.R`
+- `Ridge.R`
+- `Lasso.R`
+- `PCR.R`
+- `PLS.R`
+- `Random_Forest.R`
 
-Contains code for evaluating model performance.
+### evaluation/
 
-- `10F_CV.py` - Planned 10-fold cross-validation and model comparison
+Contains model evaluation and comparison materials.
 
-We will use our evaluation results to compare the models and determine which one has the lowest test MSE.
+Important files:
 
-### `final_unclean_data/`
+- `evaluation/Cross_Validation.R`
+- `evaluation/results/model_comparison.csv`
 
-Contains our selected vehicle dataset and its cleaning script.
+### paper/
 
-- `unclean_cars.csv` - Original dataset before preprocessing
-- `clean_the_data.py` - Python script for cleaning and preparing the dataset
+Contains the project paper written in R Markdown.
 
-### `dont_use_this_data/`
+- `Project-9 PaperDraft.Rmd`
+- `Project-9 PaperFinal.Rmd`
 
-Contains datasets we considered earlier in the project but are not currently planning to use.
+### slides/
 
-These files are kept for reference.
+Contains the reproducible presentation.
 
-### `second_data/`
+- `Slides.Rmd`
+- `Slides.pdf`
 
-Contains additional data exploration work from another dataset we considered.
+## Software Requirements
 
-### `paper/`
+The project was developed using R and RStudio.
 
-Will contain our final project paper written in R Markdown, including our motivation, methodology, results, and conclusions.
+The following R packages are used across the project:
 
-### `presentation/` and `slides/`
+- tidyverse
+- janitor
+- caret
+- glmnet
+- leaps
+- pls
+- randomForest
+- knitr
+- rmarkdown
+- here
+- ggplot2
+- scales
 
-Reserved for our final presentation and reproducible R Markdown slides.
+Install missing packages in the R console:
 
-## Project Workflow
+```r
+install.packages(c(
+  "tidyverse",
+  "janitor",
+  "caret",
+  "glmnet",
+  "leaps",
+  "pls",
+  "randomForest",
+  "knitr",
+  "rmarkdown",
+  "here",
+  "ggplot2",
+  "scales"
+))
+```
 
-We plan to complete the project in five main steps.
+A working LaTeX installation is also required to produce PDF documents
+from R Markdown.
 
-1. **Data Cleaning and Preprocessing:** Prepare the dataset, handle missing values, and make sure all variables are ready for modeling.
-2. **Exploratory Data Analysis (EDA):** Explore relationships between vehicle characteristics and prices through summary statistics and visualizations.
-3. **Model Building:** Implement and train each of our eight statistical learning methods.
-4. **Cross-Validation and Model Comparison:** Tune our models using 10-fold cross-validation and compare their final test MSE.
-5. **Final Paper and Presentation:** Summarize our methodology, findings, and conclusions in a reproducible paper and presentation.
+## Reproducing the Project
 
-## Project Timeline
+### Step 1: Clone the Repository
 
-| Date | Milestone |
-|---|---|
-| October 27, 2026 | Groups formed and proposal meeting scheduling |
-| November 10, 2026 | Project proposal meeting deadline |
-| December 4, 2026 | First draft of paper due |
-| December 8, 2026 | In-class presentations |
-| December 10, 2026 | In-class presentations |
-| December 14, 2026 | Final paper and presentation due by 4:00 PM |
+Clone the GitHub repository:
 
-## Project Deliverables
+https://github.com/dsci445-csu/project-9
 
-Our final project should include:
+### Step 2: Open the RStudio Project
 
-- A **5-10 page paper** written in R Markdown with references.
-- An **8-10 minute in-class presentation** with participation from all four group members.
-- Reproducible presentation slides written in R Markdown.
-- Our project code, datasets, and results maintained through GitHub.
+Open:
 
-We need to use GitHub throughout the project to track contributions and make sure our work can be reproduced.
+`project-9.Rproj`
 
-## Project Status
+This establishes the project directory for running the scripts.
 
-This project is currently in development. Our group has selected a project topic, organized the repository, and started preparing our dataset and model implementations.
+All commands below should be run from the project root.
 
-We will update the repository as we complete the data cleaning, exploratory analysis, statistical models, and final deliverables.
+### Step 3: Load the Prepared Data
 
-## Resources
+The cleaned training and testing datasets are included in the repository.
 
-- [DSCI 445 Course Website](https://dsci445-csu.github.io/)
-- [DSCI 445 Project Requirements](https://dsci445-csu.github.io/project/)
-- [Colorado State University](https://www.colostate.edu/)
-- [Used Car Price Prediction Challenge](https://www.kaggle.com/competitions/used-car-price-prediction-challenge/data)
+They can be loaded using:
+
+```r
+train <- read.csv(
+  "data/processed 2/train_data.csv",
+  fileEncoding = "latin1"
+)
+
+test <- read.csv(
+  "data/processed 2/test_data.csv",
+  fileEncoding = "latin1"
+)
+```
+
+These are the datasets used for the final model comparisons.
+
+The original cleaning workflow is documented in:
+
+`data/finalButMessyclean.R`
+
+The prepared datasets are provided so that the modeling analysis can
+be reproduced without rerunning the exploratory cleaning drafts.
+
+### Step 4: Run the Models
+
+From the project root, run:
+
+```r
+source("models/Linear_Regression.R")
+
+source("models/Best_Subset.R")
+
+source("models/Forward_Stepwise.R")
+
+source("models/Backward_Stepwise.R")
+
+source("models/Ridge.R")
+
+source("models/Lasso.R")
+
+source("models/PCR.R")
+
+source("models/PLS.R")
+
+source("models/Random_Forest.R")
+```
+
+Each script fits its respective model and calculates evaluation results.
+
+The scripts should be run individually to keep each model's output clear.
+
+Some scripts use the same R variable names, so running another model
+may overwrite objects from a previous model.
+
+### Step 5: Review Model Results
+
+The final model comparison table is stored in:
+
+`evaluation/results/model_comparison.csv`
+
+The table contains:
+
+- Model name
+- Cross-validation RMSE
+- Test MSE
+- Test RMSE
+- Model ranking
+
+The models are ranked according to test RMSE.
+
+### Step 6: Reproduce the Exploratory Analysis
+
+Open:
+
+`data/newEDA.Rmd`
+
+Knit the document to reproduce the exploratory analysis.
+
+The existing PDF is available at:
+
+`data/newEDA.pdf`
+
+### Step 7: Reproduce the Final Paper
+
+Open:
+
+`paper/Project-9 PaperFinal.Rmd`
+
+Knit the document to PDF using RStudio.
+
+The paper includes:
+
+- Research question and motivation
+- Dataset description
+- Data preprocessing
+- Exploratory analysis
+- Statistical learning methods
+- Model evaluation
+- Results comparison
+- Discussion and limitations
+- Conclusion
+- References
+
+### Step 8: Reproduce the Presentation
+
+Open:
+
+`slides/Slides.Rmd`
+
+Knit the document using RStudio.
+
+The existing presentation PDF is available at:
+
+`slides/Slides.pdf`
+
+## Results and Limitations
+
+Ridge Regression produced the lowest test RMSE among the nine methods.
+
+However, prediction errors remained relatively large.
+
+One important limitation was the wide range of vehicle prices in the
+dataset, including extremely expensive luxury and performance vehicles.
+
+Because RMSE squares prediction errors, large mistakes on expensive
+vehicles can have a substantial effect on the overall result.
+
+The dataset also lacked potentially useful predictors such as:
+
+- Model year
+- Mileage
+- Vehicle condition
+- Trim level
+- Vehicle history
+
+Future improvements could include:
+
+- Log-transforming vehicle prices
+- Investigating prediction errors by price range
+- Comparing models using mean absolute error
+- Adding more vehicle characteristics
+- Testing additional nonlinear methods
+
+These improvements would need to be evaluated rather than assumed
+to improve prediction accuracy.
+
+## References
+
+Malik, A. (2025). Cars Datasets (2025). Kaggle.
+https://www.kaggle.com/dsv/12502275
+
+James, G., Witten, D., Hastie, T., and Tibshirani, R. (2021).
+An Introduction to Statistical Learning: With Applications in R.
+Springer.
+https://www.statlearning.com/
